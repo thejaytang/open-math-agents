@@ -1,0 +1,549 @@
+{
+ "A01": [
+  {
+   "id": "Erdos1052.erdos_1052.R2.H1.R3.H2.R3.H3.R1.H2.R1.H1",
+   "blockers": 5,
+   "root": "Erdos1052.erdos_1052",
+   "h": "∀ p e : ℕ, Nat.Coprime (1 + p ^ e) (p ^ e)",
+   "sub": false
+  },
+  {
+   "id": "Erdos1052.erdos_1052.R2.H2.R1.H2.R1.H1.R2.H1.R1.H1",
+   "blockers": 7,
+   "root": "Erdos1052.erdos_1052",
+   "h": "∀ p e : ℕ, Nat.Coprime (1 + p ^ e) (p ^ e)",
+   "sub": false
+  },
+  {
+   "id": "Erdos1052.erdos_1052.R2.H2.R1.H2.R1.H1.R2.H1.R2.H1",
+   "blockers": 6,
+   "root": "Erdos1052.erdos_1052",
+   "h": "∀ p e : ℕ, Nat.Coprime (1 + p ^ e) (p ^ e)",
+   "sub": false
+  },
+  {
+   "id": "Erdos1052.erdos_1052.R2.H2.R1.H2.R1.H2.R3.H1.R2.H1",
+   "blockers": 6,
+   "root": "Erdos1052.erdos_1052",
+   "h": "∀ p e : ℕ, Nat.Coprime (1 + p ^ e) (p ^ e)",
+   "sub": false
+  },
+  {
+   "id": "Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H1.R3.H2.R2.H1",
+   "blockers": 6,
+   "root": "Erdos1052.erdos_1052",
+   "h": "∀ p e : ℕ, Nat.Coprime (1 + p ^ e) (p ^ e)",
+   "sub": false
+  },
+  {
+   "id": "Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H2.R2.H1.R2.H1",
+   "blockers": 6,
+   "root": "Erdos1052.erdos_1052",
+   "h": "∀ p e : ℕ, Nat.Coprime (1 + p ^ e) (p ^ e)",
+   "sub": false
+  },
+  {
+   "id": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H1.R3.H2.R1.H1",
+   "blockers": 6,
+   "root": "Erdos1052.erdos_1052",
+   "h": "∀ p e : ℕ, Nat.Coprime (1 + p ^ e) (p ^ e)",
+   "sub": false
+  },
+  {
+   "id": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H1.R3.H2.R2.H1",
+   "blockers": 6,
+   "root": "Erdos1052.erdos_1052",
+   "h": "∀ p e : ℕ, Nat.Coprime (1 + p ^ e) (p ^ e)",
+   "sub": false
+  },
+  {
+   "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H1.R2.H2.R2.H1",
+   "blockers": 6,
+   "root": "Erdos1052.erdos_1052",
+   "h": "∀ p e : ℕ, Nat.Coprime (1 + p ^ e) (p ^ e)",
+   "sub": false
+  },
+  {
+   "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H1.R3.H1.R2.H1",
+   "blockers": 5,
+   "root": "Erdos1052.erdos_1052",
+   "h": "∀ p e : ℕ, Nat.Coprime (1 + p ^ e) (p ^ e)",
+   "sub": false
+  }
+ ],
+ "A02": [
+  {
+   "id": "Erdos396.erdos_396.R1.H2.R1.H3.R1.H1.R1.H2.R1.H2.R1.H1",
+   "blockers": 1,
+   "root": "Erdos396.erdos_396",
+   "h": "∀ X p : ℕ, 0 < X % p → ¬ p ∣ X",
+   "sub": false
+  }
+ ],
+ "A03": [
+  {
+   "id": "Erdos396.erdos_396.R2.H2.R1.H2.R1.H2.R2.H2.R2.H2.R3.H1",
+   "blockers": 3,
+   "root": "Erdos396.erdos_396",
+   "h": "∀ n p i : ℕ, n % p = i → (n - i) / p = n / p",
+   "sub": false
+  },
+  {
+   "id": "Erdos396.erdos_396.R2.H2.R2.H2.R2.H2.R2.H2.R1.H2.R2.H1",
+   "blockers": 3,
+   "root": "Erdos396.erdos_396",
+   "h": "∀ n p i : ℕ, n % p = i → (n - i) / p = n / p",
+   "sub": false
+  },
+  {
+   "id": "Erdos396.erdos_396.R2.H2.R3.H2.R1.H3.R1.H2.R1.H2.R3.H2",
+   "blockers": 3,
+   "root": "Erdos396.erdos_396",
+   "h": "∀ n p i : ℕ, n % p = i → (n - i) / p = n / p",
+   "sub": false
+  }
+ ],
+ "A04": [
+  {
+   "id": "Erdos396.erdos_396.R2.H2.R2.H2.R2.H2.R2.H2.R2.H2.R3.H3",
+   "blockers": 3,
+   "root": "Erdos396.erdos_396",
+   "h": "∀ n p i : ℕ, i < p → i ≤ n → n % p = i → p ∣ n - i",
+   "sub": false
+  }
+ ],
+ "A05": [
+  {
+   "id": "Erdos396.erdos_396.R2.H2.R3.H2.R1.H3.R1.H2.R1.H2.R3.H3",
+   "blockers": 3,
+   "root": "Erdos396.erdos_396",
+   "h": "∀ n p i : ℕ, i < p → i ≤ n → p ∣ n - i → n % p = i",
+   "sub": false
+  },
+  {
+   "id": "Erdos396.erdos_396.R2.H2.R3.H2.R4.H2.R1.H2.R1.H2.R1.H1",
+   "blockers": 1,
+   "root": "Erdos396.erdos_396",
+   "h": "∀ n p i : ℕ, i < p → i ≤ n → p ∣ n - i → n % p = i",
+   "sub": false
+  }
+ ],
+ "A06": [
+  {
+   "id": "Erdos396.erdos_396.R3.H2.R2.H2.R3.H3.R2.H3.R3.H3",
+   "blockers": 1,
+   "root": "Erdos396.erdos_396",
+   "h": "∀ p m : ℕ, p.Prime → ¬ p ∣ m → padicValNat p m = 0",
+   "sub": false
+  },
+  {
+   "id": "Erdos396.erdos_396.R3.H2.R2.H2.R3.H3.R3.H3.R3.H3",
+   "blockers": 1,
+   "root": "Erdos396.erdos_396",
+   "h": "∀ p m : ℕ, p.Prime → ¬ p ∣ m → padicValNat p m = 0",
+   "sub": false
+  }
+ ],
+ "A07": [
+  {
+   "id": "Erdos396.erdos_396.R1.H2.R1.H3.R1.H1.R1.H2.R3.H2.R3.H2",
+   "blockers": 2,
+   "root": "Erdos396.erdos_396",
+   "h": "∀ p m : ℕ, p.Prime → ¬ p ∣ m → m.factorization p = 0",
+   "sub": false
+  },
+  {
+   "id": "Erdos396.erdos_396.R1.H2.R2.H2.R1.H2.R2.H3.R2.H4.R3.H3",
+   "blockers": 2,
+   "root": "Erdos396.erdos_396",
+   "h": "∀ p m : ℕ, p.Prime → ¬ p ∣ m → m.factorization p = 0",
+   "sub": false
+  }
+ ],
+ "A08": [
+  {
+   "id": "Erdos396.erdos_396.R1.H2.R1.H3.R1.H1.R1.H2.R3.H2.R3.H3",
+   "blockers": 2,
+   "root": "Erdos396.erdos_396",
+   "h": "∀ p m : ℕ, p.Prime → padicValNat p m = m.factorization p",
+   "sub": false
+  },
+  {
+   "id": "Erdos396.erdos_396.R3.H2.R1.H2.R1.H2.R4.H2.R1.H1",
+   "blockers": 1,
+   "root": "Erdos396.erdos_396",
+   "h": "∀ p m : ℕ, p.Prime → m.factorization p = padicValNat p m",
+   "sub": false
+  },
+  {
+   "id": "Erdos396.erdos_396.R3.H2.R2.H2.R1.H2.R3.H2.R3.H3.R2.H2.R1.H1",
+   "blockers": 1,
+   "root": "Erdos396.erdos_396",
+   "h": "∀ p m : ℕ, p.Prime → padicValNat p m = m.factorization p",
+   "sub": false
+  },
+  {
+   "id": "Erdos396.erdos_396.R3.H2.R2.H2.R1.H2.R3.H2.R3.H3.R3.H2.R1.H1",
+   "blockers": 1,
+   "root": "Erdos396.erdos_396",
+   "h": "∀ p m : ℕ, p.Prime → m.factorization p = padicValNat p m",
+   "sub": false
+  },
+  {
+   "id": "Erdos396.erdos_396.R3.H2.R2.H2.R1.H2.R4.H2.R1.H1",
+   "blockers": 1,
+   "root": "Erdos396.erdos_396",
+   "h": "∀ p m : ℕ, p.Prime → m.factorization p = padicValNat p m",
+   "sub": false
+  },
+  {
+   "id": "Erdos396.erdos_396.R3.H2.R3.H2.R1.H2.R4.H2.R1.H1",
+   "blockers": 1,
+   "root": "Erdos396.erdos_396",
+   "h": "∀ p m : ℕ, p.Prime → m.factorization p = padicValNat p m",
+   "sub": false
+  }
+ ],
+ "A09": [
+  {
+   "id": "Erdos142.erdos_142.variants.lower.R1.H2.R2.H1.R4.H1.R1.H2.R2.H1",
+   "blockers": 2,
+   "root": "Erdos142.erdos_142.variants.lower",
+   "h": "∀ (n : ℕ) (x : ℝ), x ≤ (n : ℝ) ↔ ⌈x⌉₊ ≤ n",
+   "sub": false
+  },
+  {
+   "id": "Erdos142.erdos_142.variants.lower.R1.H2.R2.H1.R4.H1.R2.H2.R2.H1",
+   "blockers": 2,
+   "root": "Erdos142.erdos_142.variants.lower",
+   "h": "∀ (n : ℕ) (x : ℝ), x ≤ (n : ℝ) ↔ ⌈x⌉₊ ≤ n",
+   "sub": false
+  },
+  {
+   "id": "Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R4.H1.R2.H1.R1.H2.R2.H1",
+   "blockers": 2,
+   "root": "Erdos142.erdos_142.variants.lower",
+   "h": "∀ (n : ℕ) (x : ℝ), x ≤ (n : ℝ) ↔ ⌈x⌉₊ ≤ n",
+   "sub": false
+  },
+  {
+   "id": "Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R4.H1.R2.H1.R2.H2.R2.H1",
+   "blockers": 2,
+   "root": "Erdos142.erdos_142.variants.lower",
+   "h": "∀ (n : ℕ) (x : ℝ), x ≤ (n : ℝ) ↔ ⌈x⌉₊ ≤ n",
+   "sub": false
+  },
+  {
+   "id": "Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R4.H1.R3.H2.R1.H2.R3.H1",
+   "blockers": 3,
+   "root": "Erdos142.erdos_142.variants.lower",
+   "h": "∀ (n : ℕ) (x : ℝ), x ≤ (n : ℝ) ↔ ⌈x⌉₊ ≤ n",
+   "sub": false
+  },
+  {
+   "id": "Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R4.H1.R3.H2.R2.H2.R3.H1",
+   "blockers": 2,
+   "root": "Erdos142.erdos_142.variants.lower",
+   "h": "∀ (n : ℕ) (x : ℝ), x ≤ (n : ℝ) ↔ ⌈x⌉₊ ≤ n",
+   "sub": false
+  },
+  {
+   "id": "Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R4.H2.R1.H1.R1.H2.R2.H1",
+   "blockers": 3,
+   "root": "Erdos142.erdos_142.variants.lower",
+   "h": "∀ (n : ℕ) (x : ℝ), x ≤ (n : ℝ) ↔ ⌈x⌉₊ ≤ n",
+   "sub": false
+  }
+ ],
+ "A10": [
+  {
+   "id": "Erdos142.erdos_142.variants.lower.R1.H2.R1.H1.R1.H2.R3.H2.R1.H2.R2.H1",
+   "blockers": 4,
+   "root": "Erdos142.erdos_142.variants.lower",
+   "h": "∀ (n : ℕ) (x : ℝ), 0 ≤ x → ((n : ℝ) ≤ x ↔ n ≤ ⌊x⌋₊)",
+   "sub": false
+  },
+  {
+   "id": "Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R2.H1.R1.H2.R2.H2.R1.H2.R2.H1",
+   "blockers": 2,
+   "root": "Erdos142.erdos_142.variants.lower",
+   "h": "∀ (n : ℕ) (x : ℝ), 0 ≤ x → ((n : ℝ) ≤ x ↔ n ≤ ⌊x⌋₊)",
+   "sub": false
+  },
+  {
+   "id": "Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R1.H1.R2.H1.R3.H2.R1.H1.R1.H1",
+   "blockers": 1,
+   "root": "Erdos142.erdos_142.variants.lower",
+   "h": "∀ (n : ℕ) (x : ℝ), 0 ≤ x → ((n : ℝ) ≤ x ↔ n ≤ ⌊x⌋₊)",
+   "sub": false
+  },
+  {
+   "id": "Erdos142.erdos_142.variants.lower.R2.H1.R2.H3.R2.H2.R1.H2.R2.H1",
+   "blockers": 3,
+   "root": "Erdos142.erdos_142.variants.lower",
+   "h": "∀ (n : ℕ) (x : ℝ), 0 ≤ x → ((n : ℝ) ≤ x ↔ n ≤ ⌊x⌋₊)",
+   "sub": false
+  },
+  {
+   "id": "Erdos142.erdos_142.variants.lower.R4.H1.R13.H3.R2.H2.R2.H2.R1.H1",
+   "blockers": 1,
+   "root": "Erdos142.erdos_142.variants.lower",
+   "h": "∀ (n : ℕ) (x : ℝ), 0 ≤ x → ((n : ℝ) ≤ x ↔ n ≤ ⌊x⌋₊)",
+   "sub": false
+  }
+ ],
+ "A11": [
+  {
+   "id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R3.H2.R3.H3.R1.H4.R2.H2",
+   "blockers": 14,
+   "root": "Erdos1052.erdos_1052",
+   "h": "∀ a B : ℕ, 2 ^ a + 1 ≤ B → a ≤ Nat.log 2 B",
+   "sub": false
+  }
+ ],
+ "A12": [
+  {
+   "id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R3.H2.R3.H3.R1.H1.R1.H2",
+   "blockers": 13,
+   "root": "Erdos1052.erdos_1052",
+   "h": "∀ n B : ℕ, 0 < n → 2 ^ n.factorization 2 ≤ B → n.factorization 2 ≤ Nat.log 2 B",
+   "sub": false
+  },
+  {
+   "id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H4.R1.H2.R2.H3.R1.H2",
+   "blockers": 14,
+   "root": "Erdos1052.erdos_1052",
+   "h": "∀ n B : ℕ, 0 < n → 2 ^ n.factorization 2 ≤ B → n.factorization 2 ≤ Nat.log 2 B",
+   "sub": false
+  },
+  {
+   "id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H4.R1.H2.R2.H4.R1.H2",
+   "blockers": 13,
+   "root": "Erdos1052.erdos_1052",
+   "h": "∀ n B : ℕ, 0 < n → 2 ^ n.factorization 2 ≤ B → n.factorization 2 ≤ Nat.log 2 B",
+   "sub": false
+  }
+ ],
+ "A13": [
+  {
+   "id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R3.H2.R3.H3.R1.H3.R3.H1",
+   "blockers": 14,
+   "root": "Erdos1052.erdos_1052",
+   "h": "∀ n : ℕ, 0 < n → 2 ^ padicValNat 2 n ∣ n ∧ 2 ^ padicValNat 2 n ≤ n",
+   "sub": false
+  },
+  {
+   "id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H4.R1.H2.R2.H1.R3.H1",
+   "blockers": 14,
+   "root": "Erdos1052.erdos_1052",
+   "h": "∀ n : ℕ, 0 < n → 2 ^ padicValNat 2 n ∣ n ∧ 2 ^ padicValNat 2 n ≤ n",
+   "sub": false
+  },
+  {
+   "id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H4.R1.H2.R2.H2.R3.H1",
+   "blockers": 14,
+   "root": "Erdos1052.erdos_1052",
+   "h": "∀ n : ℕ, 0 < n → 2 ^ padicValNat 2 n ∣ n ∧ 2 ^ padicValNat 2 n ≤ n",
+   "sub": false
+  }
+ ],
+ "A14": [
+  {
+   "id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H4.R1.H2.R2.H3.R1.H1",
+   "blockers": 14,
+   "root": "Erdos1052.erdos_1052",
+   "h": "∀ n : ℕ, 0 < n → 2 ^ padicValNat 2 n ∣ n ∧ padicValNat 2 n = n.factorization 2",
+   "sub": false
+  },
+  {
+   "id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H4.R1.H2.R2.H4.R1.H1",
+   "blockers": 13,
+   "root": "Erdos1052.erdos_1052",
+   "h": "∀ n : ℕ, 0 < n → 2 ^ padicValNat 2 n ∣ n ∧ padicValNat 2 n = n.factorization 2",
+   "sub": false
+  }
+ ],
+ "A15": [
+  {
+   "id": "Erdos1052.erdos_1052.R2.H1.R2.H1.R1.H2.R1.H3.R2.H3",
+   "blockers": 5,
+   "root": "Erdos1052.erdos_1052",
+   "h": "∀ a : ℕ, 1 ≤ a → (1 + 2 ^ a).factorization 2 = 0 ∧ Odd (2 ^ a + 1)",
+   "sub": false
+  },
+  {
+   "id": "Erdos1052.erdos_1052.R2.H1.R3.H2.R1.H1.R2.H3.R2.H3",
+   "blockers": 6,
+   "root": "Erdos1052.erdos_1052",
+   "h": "∀ a : ℕ, 1 ≤ a → (1 + 2 ^ a).factorization 2 = 0 ∧ Odd (2 ^ a + 1)",
+   "sub": false
+  },
+  {
+   "id": "Erdos1052.erdos_1052.R2.H1.R3.H2.R3.H3.R1.H2.R2.H3",
+   "blockers": 5,
+   "root": "Erdos1052.erdos_1052",
+   "h": "∀ a : ℕ, 1 ≤ a → (1 + 2 ^ a).factorization 2 = 0 ∧ Odd (2 ^ a + 1)",
+   "sub": false
+  }
+ ],
+ "A16": [
+  {
+   "id": "oeis-a002981.R1.H1",
+   "blockers": 1,
+   "root": "oeis-a002981",
+   "h": "∀ p : ℕ, p.Prime → p ∣ Nat.factorial (p - 1) + 1",
+   "sub": false
+  },
+  {
+   "id": "oeis-a087564.R1.H2",
+   "blockers": 1,
+   "root": "oeis-a087564",
+   "h": "∀ p : ℕ, p.Prime → ((p - 1).factorial : ZMod p) = -1",
+   "sub": false
+  }
+ ],
+ "A17": [
+  {
+   "id": "mo-235733.R1.H2",
+   "blockers": 1,
+   "root": "mo-235733",
+   "h": "∀ S T : Set ℕ, S.Finite → T ⊆ S → T.Finite",
+   "sub": false
+  }
+ ],
+ "A18": [
+  {
+   "id": "mo-207236.R1.H1",
+   "blockers": 1,
+   "root": "mo-207236",
+   "h": "∀ a b c : ℕ, b ^ 2 < a * c → 2 * b < c + a",
+   "sub": false
+  }
+ ],
+ "A19": [
+  {
+   "id": "Erdos393.erdos_393.variants.infinitely_often_one.R1.H2.R1.H2",
+   "blockers": 1,
+   "root": "Erdos393.erdos_393.variants.infinitely_often_one",
+   "h": "∀ a b : ℕ, a < b → a.Coprime b → (b - a).Coprime (a * b)",
+   "sub": false
+  }
+ ],
+ "A20": [
+  {
+   "id": "RiemannZetaMoments.moment_isEquiv-115.R1.H2",
+   "blockers": 1,
+   "root": "RiemannZetaMoments.moment_isEquiv-115",
+   "h": "(∏ j ∈ Finset.range 4, (j ! : ℝ) / (j + 4) !) = (24024 : ℝ) / 16 !",
+   "sub": false
+  }
+ ],
+ "A21": [
+  {
+   "id": "Erdos723.erdos_723.variants.leq_11.R2.H1",
+   "blockers": 2,
+   "root": "Erdos723.erdos_723.variants.leq_11",
+   "h": "∀ n : ℕ, 1 < n → n ≤ 11 → IsPrimePow n ∨ n = 6 ∨ n = 10",
+   "sub": false
+  }
+ ],
+ "A22": [
+  {
+   "id": "WeierstrassCurve.Affine.Rat.weakBSD.R3.H3.R2.H3.R1.H1.R1.H2",
+   "blockers": 7,
+   "root": "WeierstrassCurve.Affine.Rat.weakBSD",
+   "h": "∀ (A : Type) [AddCommGroup A] [Finite A], Module.rank ℤ A = 0",
+   "sub": false
+  }
+ ],
+ "A23": [
+  {
+   "id": "WeierstrassCurve.Affine.Rat.weakBSD.R1.H2.R1.H2.R3.H2.R1.H3.R1.H2",
+   "blockers": 4,
+   "root": "WeierstrassCurve.Affine.Rat.weakBSD",
+   "h": "∀ (s : ℕ → ℕ), (∀ j, ∃ q : ℕ, s j = q^2 * s (j+1)) → ∀ n, ∃ t : ℕ, s 0 = t^2 * s n",
+   "sub": false
+  }
+ ],
+ "A24": [
+  {
+   "id": "Erdos396.erdos_396.R3.H2.R3.H2.R3.H3.R1.H2.R2.H2.R1.H2.R1.H1",
+   "blockers": 1,
+   "root": "Erdos396.erdos_396",
+   "h": "∀ p n j : ℕ, p.Prime → 1 ≤ j → p ^ j ≤ 2 * (n % p ^ j) → j ≤ Nat.log p (2 * n)",
+   "sub": false
+  }
+ ],
+ "A25": [
+  {
+   "id": "oeis-a253647.R1.H1",
+   "blockers": 2,
+   "root": "oeis-a253647",
+   "h": "∀ n : ℕ, 5 ∣ n → n ^ 4 % 10000 = 0 ∨ n ^ 4 % 10000 = 625",
+   "sub": false
+  }
+ ],
+ "A26": [
+  {
+   "id": "Erdos470.erdos_470.parts.i.R2.H2.R3.H1",
+   "blockers": 1,
+   "root": "Erdos470.erdos_470.parts.i",
+   "h": "∀ n : ℕ, Odd n → ∀ s ⊆ n.divisors, ∑ d ∈ s, d ≠ 2",
+   "sub": false
+  }
+ ],
+ "A27": [
+  {
+   "id": "oeis-a214922.R1.H2",
+   "blockers": 1,
+   "root": "oeis-a214922",
+   "h": "¬ ∃ x y z w : ℕ, 23 = x ^ 2 + y ^ 2 + z ^ 3 + w ^ 3",
+   "sub": false
+  }
+ ],
+ "A28": [
+  {
+   "id": "Erdos1052.erdos_1052.R2.H2.R11.H2.R2.H1.R1.H1",
+   "blockers": 4,
+   "root": "Erdos1052.erdos_1052",
+   "h": "∀ a p : ℕ, p.Prime → p ∣ 2^a+1 → ¬ 8 ∣ 1+p",
+   "sub": false
+  }
+ ],
+ "A29": [
+  {
+   "id": "Erdos1052.erdos_1052.R2.H1.R1.H1.R2.H1.R1.H3.R1.H2.R3.H1",
+   "blockers": 7,
+   "root": "Erdos1052.erdos_1052",
+   "h": "∀ s p : ℕ, p.Prime → p ∣ 2 ^ (2 ^ s) + 1 → s ≤ p",
+   "sub": false
+  }
+ ],
+ "A30": [
+  {
+   "id": "mo-435208.R1.H1.R1.H2",
+   "blockers": 1,
+   "root": "mo-435208",
+   "h": "∀ n : ℕ, ¬ IsSquare n → ∃ p : ℕ, p.Prime ∧ Odd (n.factorization p)",
+   "sub": false
+  }
+ ],
+ "A31": [
+  {
+   "id": "Erdos393.erdos_393.R1.H2.R1.H2",
+   "blockers": 2,
+   "root": "Erdos393.erdos_393",
+   "h": "∀ k : ℕ, ∃ N : ℕ, ∀ n : ℕ, N ≤ n → primorial n ^ k < n !",
+   "sub": false
+  }
+ ],
+ "A32": [
+  {
+   "id": "Erdos142.erdos_142.variants.lower.R60.H3.R1.H1.R1.H2",
+   "blockers": 3,
+   "root": "Erdos142.erdos_142.variants.lower",
+   "h": "∀ C : ℕ, ∃ m₀ : ℕ, ∀ m ≥ m₀, (3 * m + C) ^ C ≤ 2 ^ m",
+   "sub": false
+  }
+ ]
+}

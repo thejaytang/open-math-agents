@@ -1,0 +1,424 @@
+None	None	arxiv-2603.17434	49	False	
+None	None	arxiv-1807.00908	52	False	
+None	None	arxiv-2506.01830	52	False	
+None	None	arxiv-1809.04421	55	False	
+None	None	arxiv-1810.01210	69	False	
+None	None	arxiv-1907.01249	75	False	
+None	None	arxiv-2608.27058	77	False	
+None	None	arxiv-1801.04770	109	False	
+None	None	arxiv-2010.08023	110	False	
+None	None	arxiv-2601.04431	114	False	
+None	None	arxiv-2610.32789	122	False	
+None	None	arxiv-1908.11300	124	False	
+None	None	arxiv-2304.14167	130	False	
+None	None	arxiv-2604.17847	133	False	
+None	None	arxiv-2209.09843	144	False	
+None	None	arxiv-2609.04980	148	False	
+None	None	arxiv-2007.06066	154	False	
+None	None	arxiv-2606.30287	154	False	
+None	None	arxiv-1812.06288	155	False	
+None	None	arxiv-2603.15098	167	False	
+None	None	arxiv-2609.05358	196	False	
+None	None	arxiv-1807.06436	207	False	
+None	None	arxiv-1810.06660	209	False	
+None	None	arxiv-2412.15179	211	False	
+None	None	arxiv-1907.10896	216	False	
+None	None	arxiv-2409.19103	222	False	
+None	None	arxiv-2603.18802	226	False	
+None	None	arxiv-2107.09838	234	False	
+None	None	arxiv-2509.18788	239	False	
+None	None	arxiv-2003.09162	240	False	
+None	None	arxiv-2410.10147	241	False	
+None	None	arxiv-1909.07141	248	False	
+None	None	arxiv-1811.10503	274	False	
+None	None	arxiv-1805.05736	293	False	
+None	None	arxiv-2609.15591	293	False	
+None	None	arxiv-1803.05008	360	False	
+None	None	arxiv-2601.00291	406	False	
+None	None	arxiv-2603.08510	412	False	
+None	None	arxiv-2604.14639	471	False	
+None	None	arxiv-1809.08324	505	False	
+None	None	arxiv-1812.05930	511	False	
+None	None	arxiv-2411.07234	590	False	
+known	50	mse-3040258	173	False	Is there any functionf:Bbb R²→Bbb R which has no representation of the form below? f(x,y)=∑_(n=1)^(∞) gₙ(x)hₙ(y) (x,y∈ Bbb R).Editor's note: A possibl
+known	53	mse-511808	84	False	I recently stumbled across MIT OCW for analytic number theory. As a budding number theorist, my ears perked up and I looked through some of the materi
+known	55	mo-415812	84	False	What are (a) integer, (b) rational solutions to the equation y³ = x⁴ + x + 1 ? There are obvious solutions (x,y)=(-1,1) and (0,1), are they the only o
+known	60	mo-1973	121	False	
+open	50	mse-5153990	51	False	Definition. A positive integer N is a Pythagorean number if it is the area of a right triangle whose three sides are positive integers, i.e. N=ab/2 wi
+open	50	mse-4984647	85	False	In a forum post the following conjecture was proposed with no background information. For all positive non-perfect-square number a, there exists integ
+open	50	mse-1854187	86	False	Could someone please give me a proof (or counter example) for this (I believe it is true): For any x (Whole Number) there exists some m (Also Whole) s
+open	50	mse-2161989	100	True	For every positive integer n, not being a perfect square, denote the fundamental solution of the Pell equation x²-ny²=1 with (a,b). In other words, b 
+open	50	mse-3325995	149	True	e^(π√163) is almost an integer about 262537412640768744. Let δ = -log₁₀|[x] -x|, where [x] means round x. δ(e^(π√163)) ≈ 12.125, I searched for intege
+open	50	mse-4781942	156	False	I made up the following family of sequences: a₁∈ℤ and aₙ=sec (aₙ₋₁) for n>1. I conjecture that, for any a₁∈ℤ, the proportion of positive terms approac
+open	50	mse-922134	156	True	I realise that Gram points can approximate the imaginary part on the xth zeta zero (γₓ) accurately, and indeed, Guilherme França, André LeClair give a
+open	50	mse-3196785	157	False	While discussing prime powers and divisors, I came up with the following problem. Examples → prime p=3 • digit sum (in base ten) of p³=27 is p²=9, a p
+open	50	mse-3200433	157	False	Are there any nontrivial identical binomial coefficients found other than: 16 choose 2=10 choose 3=120 \ 21 choose 2=10 choose 4=210 \ 56 choose 2=22 
+open	50	mse-3198101	204	True	While discussing about prime numbers with other users, I noticed that: (1) There are very few pairs of palindromic prime numbers that do not contain t
+open	50	mse-1264972	225	True	This is a curiosity question: Question Given two positive integers a and b do we have the following equivalence: ∑_(n=0)^(∞)(1)/(n²+2an+b)∈ Bbb Q ⇔ ∃ 
+open	50	mse-3043380	869	False	A Fermat Curve of degree n is the set of solutions to xⁿ+yⁿ=zⁿ, x,y,z∈ ℝ. In this question, the OP provides a substitution which relates a Fermat Curv
+open	51	mse-4941096	55	False	I'm wondering if there exists a digraph on the vertex set ℤ satisfying these conditions: • Each vertex has first outdegree equal to second outdegree •
+open	51	mse-263131	81	False	Background: the Belgian Lottery switched its main game this year to a draw of 6 balls out of a pool of 45, plus a bonus number which doesn't matter fo
+open	51	mse-3336724	85	True	Suppose k is a positive integer and N:=k⁴+1 is composite. Can N be a 3-Fermat-pseudoprime; that is, can the congruence 3^(N-1)≡ 1 mod N hold ? I check
+open	51	mse-1416221	88	True	How to prove that this conjecture about a new primality test for Mersenne numbers is true ? Definition: Let M_q=2^q-1, S₀ = 3² + 1/3², and: Sᵢ₊₁ = Sᵢ²
+open	51	mse-3257373	92	True	I searched for primes of the form of ⌊ ζ(-n) ⌋, where n ∈ Bbb N, for a range of n ≤ 10⁴ on PARI/GP and found ⌊ ζ(-n) ⌋ is only prime for n=23. My PARI
+open	51	mse-49627	93	True	Let p#=2·3·5… p denote the primorial and N(x) the smallest prime greater than or equal to x. Then Fortune's conjecture is that N(p#+2)-p# is prime for
+open	51	mse-5100758	95	True	Is it true that the sequence {n sin(nⁿ/2)} is unbounded but does not tend to infinity? The question was from an introductory calculus class. Here, in 
+open	51	mse-4632595	108	True	I'm curious to see if this conjecture is true: if m > 4 is a positive integer not divisible by 2 or 3, it's possible to find a positive integer n such
+open	51	mse-3286093	115	True	Today, I came up with the following problem when trying to solve this. Are there distinct integers a,b,m,n>1 such that the equation a^b+b^a=mⁿ+n^m hol
+open	51	mse-4769164	127	False	If we use the Euclidean metric on ℝ², (unit) circles are circles; if we use the Manhattan distance or ℓ¹ distance, (unit) circles are squares. We can 
+open	51	mse-4173323	145	False	Other than the trivial case of an ellipse with equivalent major and minor axes (a circle) or the degenerate case where one axis is 0, is there any kno
+open	51	mse-23945	177	False	Reconstruction conjecture says that graphs (with at least three vertices) are determined uniquely by their vertex deleted subgraphs. This conjecture i
+open	51	mse-3369746	206	True	Let φ(x) be the Euler totient function. For k = 1,2,3,… I calculated the number of solutions of φ(x) = φ(x+k). I observed that we have very few soluti
+open	51	mse-1855226	213	False	Let Φ denote the set of all identities satisfied by (ℕ,0,1,+,×,gcd,lcm). Question. Is Φ finitely axiomatizable? If so, I'd like to see a list of ident
+open	51	mse-4815847	244	True	Consider Pascal's triangle with n rows, without the 1s, with each number corresponding to a vertex on a pyramid of equilateral triangles, as shown bel
+open	51	mse-3531282	394	False	This question has now been cross-posted at mathoverflow. While working on a variational problem, I have reached to the following question. Let 0<σ₁<σ₂
+open	52	mse-2674160	61	True	For already some time I am slightly bothered by the following question about endofunctors of the category of sets: Is there an endofunctor of set whic
+open	53	mse-3925067	56	False	I know the classic theorem that (ℚ,+) cannot be expressed as an automorphism group, i.e. there is no group G such that Aut(G)≃ (ℚ,+). Theorem A. If L 
+open	54	mse-2621776	75	True	PROBLEM. Show that the sequence aₙ=⌊ eⁿ⌋ contains infinitely many odd and infinitely many even terms. It suffices to show that the terms of the sequen
+open	55	mse-2689843	42	True	
+open	55	mo-433862	46	False	
+open	55	mo-314643	48	False	I was told once that there is a theory consisting of just a pairing function that is stable, although I cannot find a reference for it. This motivated
+open	55	mse-2021539	49	True	
+open	55	mo-62548	51	False	
+open	55	mse-3261953	53	False	
+open	55	mo-289840	54	False	Is there non-zero integer N such that a⁴+b⁴-c⁴=N (1) has infinitely many integer solutions (a,b,c) with a,b ≠ ± c? (1) is a surface, so possible appro
+open	55	mse-468037	57	True	
+open	55	mo-225929	59	False	By a theorem of Mills, 1947, there is a real number c such that for every n, [c^(3ⁿ)] is a prime number. Is there a real number d such that [dⁿ] is pr
+open	55	mo-460928	59	False	We call a set of natural numbers S to be a Sidon Set if a+b=c+d for a,b,c,d∈ S implies {a,b}={c,d}. In other words, all pairwise sums are distinct. Er
+open	55	mo-212985	60	False	Is the following conjecture true ? {∑limits _begin arrayck=1\k ∈ℤend arrayⁿk | n∈Bbb Z} ∩ lbrace ∑limits _begin arrayck=1\k ∈ℤ∖ℙend arrayⁿk | n∈ℤ∖ℙrbr
+open	55	mo-516909	61	False	
+open	55	mse-3897185	61	True	
+open	55	mse-453261	62	True	
+open	55	mse-2700254	63	True	
+open	55	mo-467751	64	False	For every positive integer n, τ(n) is the number of divisors of n. If we list the ratio of each positive integer n to τ(n)，they form a rational sequen
+open	55	mo-366273	65	False	
+open	55	mse-1803721	65	True	
+open	55	mo-473763	69	False	Let (M,g) be a Riemannian manifold. So TM has a natural structure of a symplectic manifold. The zero section is denoted by Z. We define a Hamiltonian 
+open	55	mo-507809	69	False	For the sequence of sets {Aₙ}_(n=0)^(∞) defined by the formula begin equation A₀ = {1}, Aₙ = {δ(3x + 1), δ(3x + 3), δ(3x + 5): x ∈ Aₙ₋₁}, n ≥ 1, %labe
+open	55	mse-2749067	69	True	
+open	55	mo-13444	70	False	
+open	55	mo-470571	70	False	
+open	55	mo-280192	72	False	
+open	55	mo-235733	73	False	Given a positive integer n, let σ(n) denote the sum of divisors of n. We say that a positive integer n is a near-perfect number if σ(n) - 2n is greate
+open	55	mo-468790	73	False	Let N denote the set of all products of (powers of) 2,3 and 5: N = { 2^a 3^b 5^c: a,b,c ≥ 0 } ⊂ ℕ. We use the elements of N to partition ℕ into interv
+open	55	mse-95119	74	True	
+open	55	mo-268929	75	True	
+open	55	mo-348005	75	False	See also Math StackExchange: Is there a prime of the form (9n)!+n!+1? Recently, user Peter from Math StackExchange asked for a prime of the form (9n)!
+open	55	mo-44865	75	False	Let d(n) be the number of divisors of n. Let p(n) be the product of the divisors of n. Ramanujan called a number n largely composite if d(n) ≥ d(m) fo
+open	55	mse-1973585	75	True	
+open	55	mse-4549942	75	True	
+open	55	mo-515540	76	False	I have a conjecture that I'm trying to prove, and I cannot quite find a lead. Suppose that aₙ=⌊(n)/(ln(n))⌋·(n mod ln(n)) The first few elements in aₙ
+open	55	mo-418927	77	False	Are there infinitely many postive integers n satisfying φ(n)| σ(n) where φ(n) is Euler’s totient function, and σ(n) is the sum of divisors of n? If ye
+open	55	mse-3099983	77	False	
+open	55	mse-3587363	77	False	
+open	55	mse-3779447	77	True	
+open	55	mo-462321	78	False	
+open	55	mo-250504	79	False	Helfgott proved that any odd number greater than 5 is the sum of three primes. Cilleruelo and Luca proved that every positive integer is the sum of th
+open	55	mo-439892	79	False	
+open	55	mo-45742	79	False	
+open	55	mo-404209	81	False	
+open	55	mo-450771	81	False	Brocard's Problem asks whether there are any squares of the form n!+1 other than 25, 121 and 5041. It's not even known whether there are only finitely
+open	55	mo-499750	81	False	I conjecture that For every integer k>78, there exists an odd prime p such that the sum of last two base-p digits of k is ≥ p. We may additionally ass
+open	55	mse-3219050	81	False	
+open	55	mo-145084	82	False	
+open	55	mo-315828	82	False	Recall that the perfect powers are those integers mᵏ with k,m∈{2,3,…}. I don't consider 0 or 1 as a perfect power. Y. Bugeaud, M. Mignotte and S. Siks
+open	55	mo-294527	83	False	
+open	55	mo-331984	84	False	Let φ be Euler's totient function. If p is a prime, then φ(1+n)=n for n=p-1. Question. Is it true that for each integer m>1 there is a positive intege
+open	55	mo-207565	85	False	Let dₖ be the k^(th) difference sequence of the primes; that is, dₖ = ∑_(i=0)ᵏ (-1)ⁱ k choose i Pₖ₊₁₋ᵢ, where Pᵢ denotes the i-th prime number. Let (s
+open	55	mo-513120	85	False	Here's a game I've been playing around with: A token sits on an integer n≥ 0. A move replaces n by n-p, where p is any prime divisor of n. Normal play
+open	55	mo-515053	85	False	
+open	55	mo-226001	86	False	
+open	55	mo-281938	86	False	It is stated in several places, as wikipedia, or oeis, or MathWorld that the ratio of two consecutive superior highly composite numbers is a prime, an
+open	55	mo-315770	86	False	Recall that a positive integer n is a perfect number if and only if frac σ(n)n=∑_(d| n)1/d=2. QUESTION: Is my following conjecture true? Conjecture. (
+open	55	mse-4745174	86	True	
+open	55	mo-509519	87	False	Question: Among the 84 known maximal prime gaps, consecutive records only occur for p=2 and p=3. Is it possible that for all p > 3, record-breaking ga
+open	55	mo-65487	87	False	While working a special case of mathoverflow.net/questions/65195, I got the equation on the title; (σ(h) denotes as usual the sum of all positive divi
+open	55	mse-1022617	87	False	
+open	55	mse-3720724	87	True	
+open	55	mo-144080	88	False	
+open	55	mo-452005	88	False	A cyclic number (or cyclic order) is a number m such that the only group of order m is the cyclic group ℤ/mℤ. The set of cyclic numbers admits a coupl
+open	55	mse-3534503	88	True	
+open	55	mse-5042058	88	False	
+open	55	mo-131973	89	False	
+open	55	mo-396438	89	False	This question is related to a family of sequences. I have a simple definition as below and I have a question based on my limited observations for i≤20
+open	55	mo-46445	89	False	
+open	55	mo-417511	90	True	Conjecture If φ(m)<φ(n) for all m<n,then n is a prime number. I tried to find a counterexample when n=pq (p,q are prime), then we have to find a prime
+open	55	mo-446469	90	False	For a ≤ 10⁷, the equation over integers 4a+1=x²+y²+z⁴+t⁴ has solutions. Q1 Is it true that all integers of the form 4a+1 are also of the form x²+y²+z⁴
+open	55	mse-5099977	90	False	
+open	55	mo-214595	91	False	Let me start with a curiosity. The integers 11,13,17,19 are prime numbers, and 101,103,107,109 are prime as well. One might wonder whether there is an
+open	55	mo-454946	91	False	For a finite S ⊂ ℤ^d, let dₚ(S) be its optimal packing density. That is, the maximal lower asymptotic density of A+S, where A ⊂ ℤ^d is such that (a₁+S
+open	55	mo-269080	92	False	A positive integer n is called powerful (OEIS: A001694) if p² divides n whenever p is a prime that divides n. Equivalently, n is powerful if n = a²b³,
+open	55	mo-504184	92	True	Consider the polynomial f(x)= x²+1. Can you prove that there are infinitely many integers x such that f(x) has no prime divisor congruent to 1 mod 3? 
+open	55	mo-509919	92	False	Question: For given k∈ℕ, is it true that there are only finitely many n∈ℕ such that k≤ τ(n) and n=∑_(i=1)ᵏdᵢ² where τ(n) denotes the number of divisor
+open	55	mo-352195	93	False	Let S denote the set of positive integers n with n a quadratic nonresidue modulo the nth prime pₙ. The first 20 elements of S are 2, 3, 6, 7, 8, 10, 1
+open	55	mse-5135958	94	False	
+open	55	mse-1595838	95	False	
+open	55	mse-419004	95	False	
+open	55	mo-316298	96	True	As odd squares are congruent to 1 modulo 8, any integer of the form 4ᵏ(8m+7) with k,m∈ℕ={0,1,2,…} cannot be written as the sum of three squares. To av
+open	55	mo-269814	97	False	The Goldbach's conjecture says that: "Every even integer greater than 2 is the sum of two prime numbers". Let φ denote the Euler's totient function. I
+open	55	mse-403786	97	True	
+open	55	mo-300962	98	False	Recall that the triangular numbers are those integers Tₙ=n(n+1)/2 (n=0,1,2,…). In 1796 Gauss proved that each n∈ℕ={0,1,2,…} is the sum of three triang
+open	55	mo-415268	98	False	Let ℚ_(≥0) be the set of all nonnegative rational numbers. I have the following conjecture based on my computation. 4-3-2 Conjecture. Each r∈ℚ_(≥0) ca
+open	55	mse-5154430	98	True	
+open	55	mo-135608	100	False	
+open	55	mo-509908	100	False	By the twin prime conjecture, there are infinitely many primes of the form p+2, a sum of a prime and a primorial. In the opposite direction, one might
+open	55	mo-83550	101	False	
+open	55	mse-4887134	101	False	
+open	55	mo-208042	102	False	The sequence A023042 on the OEIS website shows that a large percentage of N³ are a sum of three positive cubes. OEIS lists only N<1770, but we can ext
+open	55	mse-2751881	102	True	
+open	55	mo-146359	103	False	Start with the product for unrestricted partitions: (1+x+x²+...)(1+x²+x⁴+...)(1+x³+x⁶+...)... Now replace some of the plus signs with minus signs and 
+open	55	mo-296166	103	False	A strong probable prime is a positive integer m either 2, or such that when expressed as m=d 2^s with d odd, it holds that 2^d≡1pmod m, or that 2^((d 
+open	55	mo-139058	104	False	Let p and q be two distinct primes. The set A(p,q) ={m+n: mp+nq=1 and m,n ∈ ℤ} is an arithmetic progression. Its step size p-q is coprime to a fixed m
+open	55	mo-239499	106	False	Conjecture: Let n ∈ ℕ and n odd. Then the number N=2² + n² is prime, if and only if N divides 2^((N-1)/2) + 1. Thanks.
+open	55	mo-510668	106	False	Is ∑_(n=1)^(+∞)(| sin(n) |ⁿ)/(n) irrational ? This question is inspired by this MO question Is the series ∑ₙ|sin n|ⁿ/n convergent? where Terry Tao pro
+open	55	mo-515744	106	False	
+open	55	mse-3206134	106	True	
+open	55	mo-230473	107	False	I have already asked this question here. No answers despite the bounty (which has now ended) Let p be a prime number, p > 3. Does there always exist k
+open	55	mse-4877902	107	False	
+open	55	mo-332255	108	False	Let p be a prime. For each k=1,…,p-1 there is a unique bar k∈{1,…,p-1} with kbar k≡1pmod p, and we call bar k the inverse of k modulo p. In 2014 I inv
+open	55	mo-441001	108	False	
+open	55	mo-258097	109	False	
+open	55	mo-301581	110	False	Those integers binom 2nn (n=0,1,2,…) are called central binomial coefficients. By Stirling's formula, binom 2nn∼ (4ⁿ)/(√(nπ)) (n→+∞). Of course, the c
+open	55	mo-350784	110	False	For each prime p, let us define wₚ:=|{kᵏ⁺¹+(k+1)ᵏpmod p: k=0,…,p-1}|, where apmod p denotes the residue class a+pℤ. Based on my computation, I conject
+open	55	mo-337981	111	False	The variance vₙ of a natural number n is defined as the variance of its divisors. There are distinct integer whose variances are equal e,g. v₆₉₁ = v₈₁
+open	55	mo-338963	111	False	Fix an integer n≥ 8. For each integer i≤ n/2, denote by Xᵢ the set Xᵢ = { (n-i+1-k)/(n-i+1)binom nkC(k-1, i-1) ~middle |~~ i≤ k≤ n-i}. The question: A
+open	55	mo-302465	112	False	Lagrange's four-square theorem states that each nonnegative integer is the sum of four squares. Here I ask the following question concerning a refinem
+open	55	mse-5150791	112	True	
+open	55	mo-501564	113	False	
+open	55	mo-138368	114	False	
+open	55	mo-306760	114	False	It appears that all numbers n such that the sum of the nonunitary divisors of n equals itself are in the form 4k where k is an even perfect number. Fo
+open	55	mse-4644698	114	True	
+open	55	mo-485166	115	False	The phrase Goldbach number is related to the famous (binary) Goldbach Conjecture, which asserts that every even number at least 4 is the sum of two pr
+open	55	mse-4373284	115	True	
+open	55	mo-334474	116	False	Lagrange's four-square theorem states that every nonnegative integer can be written as the sum of four squares. My following conjecture is much strong
+open	55	mse-4977548	116	True	
+open	55	mo-506281	117	False	A positive integer n is weird if it is abundant and not semiperfect, i.e., it cannot be expressed as a sum of distinct proper divisors of n. A trivial
+open	55	mo-514729	117	False	
+open	55	mo-297601	118	False	True or false? (I don't know.) Every positive integer is the difference of two powers. Examples: 1 = 3² - 2³ 2 = 3³ - 5² 3 = 2⁷-5³ 4 = 2³-2² = 5³-11² 
+open	55	mo-497324	119	False	Conjecture: there are infinitely many primes q such that gcd(ord_q(2), ord_q(3)) = 1 where ord_q(n) is the smallest positive integer d such that n^d ≡
+open	55	mse-1838931	120	True	
+open	55	mo-490214	122	False	I asked this question on MSE here Let fₙ be the n -th Faulhaber polynomial. In this question, I observed the following divisibility properties: • If n
+open	55	mo-509684	122	False	This problem arised in a local forum, proposed by a user named zxt. Let f(n) be the number of nonnegative integer k not greater than n such that n | C
+open	55	mo-380153	123	False	The Mersenne prime Mₚ=2^p-1 can be expressed as Mₚ=Φₚ(2) where Φₘ(x) is a cyclotomic polynomial. It seems useful to generalize the Mersenne prime sear
+open	55	mse-5153000	123	False	
+open	55	mo-94765	124	False	To complete my answer to this question, one needs to prove the following conjecture that seems to be true: • For every two natural numbers a lt b, a,b
+open	55	mo-144081	126	False	
+open	55	mo-382047	126	False	Does there exist a smooth embedding φ: Sᵏ→ Sⁿ such that φ(Sᵏ) has non-trivial normal bundle? I looked at some of the old papers by Kervaire, Haefliger
+open	55	mo-235576	128	False	
+open	55	mo-435208	128	False	
+open	55	mo-161095	129	False	The triple (a,b,c) with a ≥ b ≥ 1 is an HT (Hikorski Triple) if c = (a b+1)/(a+b) is an integer. The triples (n,1,1) are the trivial HTs. Conjecture: 
+open	55	mo-461219	129	False	This question was previously posted to MSE here. I noticed something with the totient function φ(n) and sum of divisors function σ(n) when n > 1. It s
+open	55	mo-220902	130	False	The question is the following: • Question: Does there exist infinitely many primes of the form (2m+1)²-2^(2s+1) with m,s≥ 1 ? • Why this could be true
+open	55	mo-513787	130	True	Let S=(sₙ) be the sequence of numbers of the form x²+y², x,y integers. I have the following questions regarding S: a) is It true that for every l, the
+open	55	mse-4987006	130	True	
+open	55	mse-1088563	131	False	
+open	55	mo-336569	132	False	Let μ(n) be the Möbius function and S(x) be the number of positive integers n ≤ x such that ∑_(r = 1)ⁿ⁻¹ μ(r)gcd(n,r) = 0 My experimental data for n ≤
+open	55	mo-506803	133	False	I have been investigating the existence of non-trivial integer solutions to the Diophantine equation: A⁴+B⁴+C⁴=2n²D⁴ where n is a square-free positive
+open	55	mo-432432	134	False	In 1976, Schinzel and Tijdeman proved that if a polynomial P(z) with integer coefficients has at least 3 simple zeros, then there may be at most finit
+open	55	mo-509825	134	False	Question: For a given integer n>2, do there always exist positive integers a,b<n such that both an+b and bn+a are primes and (a,b)≠(1,1) ? The motivat
+open	55	mo-320354	135	False	I would like to ask you about the following question. It is conjectured that every algebraic irrational number is normal (absolutely normal). I know t
+open	55	mo-105613	136	False	Wikipedia's article on the Reconstruction Conjecture mentions that the conjecture is false for digraphs, and refers to two papers by Stockmeyer. As fa
+open	55	mo-487119	136	False	• Let a(n) be A174734 (i.e., prime numbers n such that 2n-1 and 3n-2 are prime). • Let b(n) = B after n-1 iterations where we start with A=n, B=1 and 
+open	55	mo-181683	137	False	Is the following conjecture true? Conjecture. If r > s ≥ 1 are relatively prime integers such that begin equation (r-s)⁴-1 ≡ 0 (mod 4r²s), tag 1 end e
+open	55	mo-504280	138	True	This is a followup to this question which in turn follows this post on Puzzling SE. Say a positive integer is b-cute (or just cute if the base b is cl
+open	55	mo-26330	139	False	
+open	55	mo-47956	139	False	The question: Consider two norms N1 and N2 on the space of n-by-n complex matrices. N1 and N2 have the same isometry group and computing N1 is NP-HARD
+open	55	mse-833507	141	False	
+open	55	mo-516513	142	False	
+open	55	mse-5097283	142	False	
+open	55	mo-496788	143	False	The question is related to Wieferich primes. Q1 Is φ(2ⁿ-1)/n divisible by arbitrary large primes with exponent one for squarefree n? n is natural and 
+open	55	mse-2931716	144	False	
+open	55	mse-1148543	145	False	
+open	55	mse-2410720	145	True	
+open	55	mo-211283	146	False	This is a (rephrased) repost of a question I asked on MSE about 6 months ago, but didn't receive a definitive answer. Let S(n) be the sum of the digit
+open	55	mse-4649148	146	True	
+open	55	mo-74932	147	False	Sums of four fourth powers reminded me of this: among many similar items, I have a conjecture that this 16-variable polynomial begin arrayrrc & w₁⁴ + 
+open	55	mse-3202090	148	True	
+open	55	mo-334162	149	False	It is well-known that for f ∈ L¹(ℝⁿ),μ(x ∈ ℝⁿ | Mf(x) > λ) ≤ (Cₙ)/(λ) ∫_(ℝⁿ) |f| dμ, where Cₙ is a constant only depends on n. It is easy to see Cₙ ≤ 
+open	55	mo-433154	149	False	Let us consider two transcendental numbers whose decimal representation is 0.a_1a_2a_3a₄... 0.b_1b_2b_3b₄... Is 0.a_1b_1a_2b_2a_3b_3a_4b₄... also a tr
+open	55	mo-360496	150	False	For each positive integer n let Pₙ=∏_(k=1)ⁿ pₖ, where pₖ is the kth prime. Question. Is my following conjecture true? Conjecture. For any integer n>1,
+open	55	mse-2392150	150	True	
+open	55	mse-4571438	150	True	
+open	55	mo-144208	153	True	Question: Is the following conjecture true? Conjecture: Let a,b(≥ 2),c,n(≥ 2) be natural numbers. If (∑_(k=1)ⁿk^a)^b=∑_(k=1)ⁿk^c …(⋆) for some n, then
+open	55	mo-301662	153	False	For x>0 let π(x) denote the number of primes not exceeding x. A well-known conjecture of Legendre states that π(n²)<π((n+1)²) for any positive integer
+open	55	mo-267017	154	False	
+open	55	mo-297655	154	False	
+open	55	mo-149326	155	False	
+open	55	mo-21125	155	False	Is anyone aware of the history of the following conjecture on the p-divisibility of (the numerators) of Bernoulli numbers? CONJECTURE: For p an odd pr
+open	55	mo-342353	156	True	In 1895 Morley showed that C(p-1, (p-1)/2)≡(-1)^frac p-124^(p-1) (mod p³) for any prime p>3. In 2009, I formulated the following conjecture concerning
+open	55	mo-303141	157	False	
+open	55	mo-491563	160	False	For n∈ℕ={0,1,2,…}, the central binomial coefficient binom 2nn is the coefficient of xⁿ in the expansion of (x²+2x+1)ⁿ. Similarly, the central trinomia
+open	55	mse-2615963	160	False	
+open	55	mo-481310	161	False	Let aₙ be a sequence such that a₁=1 and for each n ≥ 1 aₙ₊₁ is the smallest positive integer distinct from a₁,a₂,...,aₙ such that gcd(aₙ₊₁aₙ+1,aᵢ)=1 f
+open	55	mse-1688329	163	True	
+open	55	mo-512119	164	False	
+open	55	mse-217774	166	True	
+open	55	mo-342377	167	False	In this post I consider the following equation involving Pochhammer symbols, (n)ₘ-(k)_l=2tag 1 for positive integers n≥ 2 and k≥ 2, and positive integ
+open	55	mo-509986	175	False	Is there a finite bound B for which one can prove that there are infinitely many consecutive numbers n,n+1, such that one of them is B-smooth and the 
+open	55	mo-474015	177	False	Consider a prime p such that the polynomial X³-2 splits into linear factors over 𝔽ₚ: X³-2 = (X-αₚ)(X-βₚ)(X-γₚ). It seems reasonable to expect that (id
+open	55	mo-301039	181	True	The central binomial coefficients are those integers binom 2nn=((2n)!)/((n!)²) (n=0,1,2,…). QUESTION: Does each odd prime p have a primitive root g<p 
+open	55	mse-2490483	181	True	
+open	55	mo-423115	182	False	Two players A and B play this game: There are n items, where the ith item is of value aᵢ to player A and is of value bᵢ to player B. Two players take 
+open	55	mse-3271457	182	False	
+open	55	mo-437849	184	False	Is the following Open question or Conjecture already known, or eventually settled ? Open question: For sufficiently large x there is at least a positi
+open	55	mo-302095	187	False	Let μ be the well-known Mobius function. QUESTION: Are the Hankel-type determinants det[μ(i+j-1)]_(1≤ i,j≤ n) and det[μ(i+j)²]_(1≤ i,j≤ n) always nonz
+open	55	mo-350448	187	False	Suppose G is a group, S ⊂ G. Let’s call S a Sidon subset iff ∀ quadruples (a, b, c, d) of distinct elements of S we have ab ≠ cd (named after Simon Si
+open	55	mo-478169	187	False	Welcome to my first MathOverflow posting! This is a question about rings, all of them assumed to be both unital and associative. Let f: R→ S be a map 
+open	55	mo-515645	189	False	Let [n] = {1, 2, …, n}. An ordered partition (or composition of a set / preferential arrangement) of [n] is a sequence (A₁, A₂, …, Aₖ) of pairwise dis
+open	55	mo-507228	193	False	For any positive integer k, let us define S(k) as the set of x₁+…+xₖ with x₁,…,xₖ positive integers such that [x₁,…,xₖ] (the least common multiple of 
+open	55	mo-393113	196	False	The Oldenburger-Kolakoski sequence, OK, is the unique sequence of 1s and 2s that starts with 1 and is its own runlength sequence: OK = (1,2,2,1,1,2,1,
+open	55	mo-368734	197	False	Let Q∈ ℤ[x] be a non-linear polynomial. Can there exist infinitely many primes p such that Q(mod p) induces a permutation ℤ/pℤ→ℤ/pℤ of order p?
+open	55	mo-332147	198	False	Bertrand's postulate proved by Chebyshev states that for any x>1 there is a prime p in the interval (x,2x). In 2012 I considered some refinements of t
+open	55	mo-438166	199	False	As I understand it, the finitistic dimension conjecture says that if a ring A is finitely generated over a commutative artinian ring K, then the finit
+open	55	mse-1426354	200	False	
+open	55	mo-464253	202	False	DeclareMathOperator SO SOThe smallest degree of a nontrivial complex representation of the monster group M is 196883. This irrep has Schur indicator 1
+open	55	mo-468145	203	False	Consider four n× n matrices a,b,c,d over finite field F_q (or Fₚ for simplicity), such that they satisfy three equations: ac=ca,bd=db, ad-da=cb-bc. Th
+open	55	mo-297054	207	False	
+open	55	mo-363834	207	False	In 2013 I formulated the following conjecture in additive combinatorics. Conjecture. Let G be an additive abelian group of odd order, and let A be a s
+open	55	mse-4756846	208	True	
+open	55	mse-5049175	208	True	
+open	55	mo-503999	209	False	I made a computational search for over all integers N < 10²⁷. Method: • Generate a list of primes up to 10⁹ • Iterate over consecutive prime triples a
+open	55	mo-121961	214	False	This question comes out of REU research from this past summer. Unfortunately weeks of thought led to only trivial observations and the conclusion that
+open	55	mo-264127	219	False	Consider a graph G with a particular node i labeled as “infected”. Other nodes start uninfected, and will become infected over time according to the f
+open	55	mo-121010	222	False	
+open	55	mo-485037	222	False	The well-known Fibonacci sequence (Fₙ)_(n≥0) and Lucas sequence (Lₙ)_(n≥0) are defined by F₀=0, F₁=1, and Fₙ₊₁=Fₙ+Fₙ₋₁ for n=1,2,3,…, and L₀=2, L₁=1, 
+open	55	mo-23163	223	False	Let ⌊·⌋ denote the floor function. Is it true that for every positive integer n, there are real algebraic numbers α₁…αₙ such that for every non-zero p
+open	55	mo-315679	223	False	In 1973 the Chinese mathematician J.-R. Chen proved that there are infinitely many primes p such that p+2 is a product of at most two primes. Nowadays
+open	55	mo-243771	236	False	
+open	55	mo-425917	237	False	Consider a random variable Y that follows the Beta distribution with parameters α and β: Y ∼ rm Beta(x | α,β) Is it possible to decompose Y as Y = X₁ 
+open	55	mo-424812	242	False	Let Ω⊂ℂⁿ be any C^(∞) bounded domain. Let S(.,.) denotes the Szego Kenel of Holomorphic Hardy Space H²(∂Ω). Then for w∈Ω do S(.,w) is a bounded functi
+open	55	mse-2431879	252	True	
+open	55	mo-261273	262	False	A graph is uniquely hamiltonian if it has exactly one hamiltonian cycle. According to a conjecture there are no r-regular uniquely hamiltonian graphs 
+open	55	mo-13394	263	False	
+open	55	mo-153842	265	False	My question is very simple: Given d≥ 3, does there exist s∈ (0,1) and an embedding f:S^(d-1)→ ℝ^d such that |f(x)-f(y)| ≥ |x-y|^s if |x-y|<r, for some
+open	55	mo-478297	266	False	Let H be a Hilbert space and X⊆ B(H) be an operator space. We denote d(T,X)=inf_X∈X\|T-X\|, T∈B(H) and r_X(T)=sup{|⟨T ξ,η⟩|: \|ξ\|=\|η\|=1, ⟨X ξ,η⟩=0,
+open	55	mo-490051	270	False	Inspired by this question, and in particular by the first part of it: Let F be a union-closed family of subsets of [n]={1,2,...n} and n real numbers x
+open	55	mo-350730	274	False	The Fibonacci numbers F₀,F₁,F₂,… and the Lucas numbers L₀,L₁,L₂,… are given by F₀=0, F₁=1, and Fₙ₊₁=Fₙ+Fₙ₋₁ (n=1,2,3,…) and L₀=2, L₁=1, and Lₙ₊₁=Lₙ+Lₙ
+open	55	mo-342609	294	False	In this post I add two equations involving the sum of divisors σ(n) and the Euler's totient function, denoted in this post as φ(n), and after I ask ab
+open	55	mo-26890	295	False	This is an old question of Aradhana Narula-Tam and Philip Lin that I think deserves wider circulation. It appeared in Discrete Math. 257 (2002), page 
+open	55	mo-316709	295	False	Motivated by my negative solutions (see this paper published in Chinese Ann. Math. 13A(1992)) to two open problems on disjoint residue classes posed b
+open	55	mo-376777	298	False	Let φ be Euler's totient function, and let σ(n)=∑_(d| n)d for n=1,2,3,…. Both φ and σ are multiplicative functions. It is easy to see that the numbers
+open	55	mo-450079	302	False	DeclareMathOperator SL SLDoes there exist a free and discrete subgroup Γ < SL ₂(ℝ) × SL ₂(ℝ) such that neither π₁(Γ) nor π₂(Γ) is free and discrete (w
+open	55	mo-416103	303	False	It is well-known that the primes are uniformly distributed in residue classes modulo any fixed integer. More precisely, for each integer q and each re
+open	55	mo-149560	305	False	Fix n∈ℕ and a starting polynomial (or seed) pₙ=a₀+a_1x+…+a_nxⁿ with aₖ∈ℤ ∀ k and a_0aₙ≠0. Define pₙ₊₁,pₙ₊₂,… recursively by pᵣ = pᵣ₋₁+a_rx^r such that
+open	55	mo-322271	306	False	Let ℕ={0,1,2,…}. By the Gauss-Legendre theorem on sums of three squares, any n∈ℕ with n≡1,2pmod 4 can be written as x²+y²+z² with x,y,z∈ℕ. Clearly, on
+open	55	mo-108404	309	False	
+open	55	mo-199797	309	False	Given a nondeterministic finite automaton A (or a regular expression, or a regular grammar), can we efficiently compute the number |Lₖ(A)| of accepted
+open	55	mo-232574	312	False	Let f(x) ∈ ℤ[x] be a degree d>1 polynomial with integer coefficients. Define r(n):= | {x,y ∈ ℤ: f(x)+f(y) = n }|. My question is: Is it true that r(n)
+open	55	mo-334123	322	False	Let f:ℕ→ ℂ be some arithmetical function. Define φ_f(n) by the following formula: φ_f(n)=∑_substack k≤ n \ (k,n)=1f(k). In other words, φ_f(n) is the 
+open	55	mo-358940	324	False	
+open	55	mo-331192	326	False	The finitistic dimension of an algebra is defined as the supremum of all projective dimensions of modules having finite projective dimension. For fini
+open	55	mo-221720	327	False	If λ is a cardinal, then let E_(λ) be the set of all elementary embeddings from V_(λ) to V_(λ). If j,k∈E_(λ), then define jk=⋃_(α<λ)j(k|_(V_(α))). The
+open	55	mo-110985	328	False	On 2010 AKHMEDOV and PARK claimed there are infinitely many exotic smooth structures on S²× S², see http://arxiv.org/abs/1005.3346 Then Rasmussen post
+open	55	mo-479618	334	False	This question was posted on MSE. It received some interesting responses, but no definite answer. Let's build a variation of Pascal's triangle. We writ
+open	55	mo-104415	344	False	One nice identity is that tr(A³)/6 counts the number of triangles of a graph with adjacency matrix A. It also implies that triangle counting in a grap
+open	55	mo-514705	353	False	
+open	55	mo-223642	355	False	The question is formulated in the title. More precisely, if P is an origin-symmetric convex polytope in ℝ^d, and f is a bijective transform of the set
+open	55	mo-462681	363	False	Let f(x)∈ ℤ[x] be a nonconstant polynomial with no rational roots (in particular, deg(f)≥ 2). By the Chebotarev density theorem, there exist infinitel
+open	55	mo-486250	368	False	By the uniqueness of the hyperfinite rm II₁ factor [Co76], the group von Neumann algebra L(G) is isomorphic to L(S_(∞)) for every ICC amenable group G
+open	55	mo-468250	373	False	Consider integer polynomials p of degree ≤ d and height ≤ H, irreducible over ℚ. The separation sep(p) of p is defined as the minimum absolute differe
+open	55	mo-501356	374	False	Goldbach's conjecture asserts that for any integer n>1 we have 2n=p+q for some primes p and q. A similar conjecture of Lemoine states that for any int
+open	55	mo-484949	382	False	Suppose that (X,d) is a metric space such that d has range contained in the rationals ℚ. Question: is it true that X is ultrametrizable? Additional in
+open	55	mo-51680	386	False	
+open	55	mo-33841	389	False	Since ℝ and any 3-manifold N must be non-exotic, their product ℝ× N cannot possibly be diffeomorphic to exotic ℝ⁴, correct? Update: Andy Putman alread
+open	55	mo-245516	396	False	
+open	55	mo-440608	401	False	My question is Let G be an infinite, connected, locally finite, vertex-transitive graph. Must G have the following substructures? i) a leafless spanni
+open	55	mo-45714	413	False	I posted the following question in a comment at Are there non-reflexive vector spaces isomorphic to their bi-dual? and it got one upvote, but it didn'
+open	55	mo-42902	419	True	
+open	55	mo-61309	433	False	
+open	55	mo-343847	437	False	Recall that the Franel numbers are given by fₙ:=∑_(k=0)ⁿ C(n, k)³ (n=0,1,…). Question. How to prove my following conjecture? Conjecture. For each odd 
+open	55	mo-78026	459	False	
+open	55	mo-433479	523	False	DeclareMathOperator ∫intDeclareMathOperator diam diamDeclareMathOperator area areaDeclareMathOperator cl clDeclareMathOperator ran ranDeclareMathOpera
+open	55	mo-483874	554	False	In McDuff and Salamon's Introduction to Symplectic Topology, the following open problem is mentioned. Problem 50 (Standard-at-infinity) Let n ≥ 3 and 
+open	56	mo-476578	34	False	For any positive integer n, let σ(n) be the sum of all positive divisors of n. Clearly, σ(n)≥ n≥ φ(n) for all n∈ℤ_(≥ 1), where φ is Euler's totient fu
+open	56	mo-486328	46	False	Given two terms over the signature (+,×,factorial(·),0,1) with arbitrarily many variables, is there an algorithm to decide whether the two terms defin
+open	56	mo-314887	47	False	
+open	56	mo-278747	51	False	The starting point of this question is the observation that the smallest positive integers a,b,c satisfying (a)/(b+c) + (b)/(a+c) + (c)/(a+b) = 4 are 
+open	56	mo-393993	51	False	
+open	56	mo-405593	57	False	Define the Erdős polynomial to be fₙ(x):= ∑ limits _(0 ≤ i,j ≤ n)^()x^(ij) (the name is motivated by http://oeis.org/A027424). For example for n=5, th
+open	56	mo-277969	60	False	Is ∑_(n=1)^∞ (n!)/(nⁿ) rational? This question has been posted in MSE for two years without an answer. A094082 seems to suggest that it is not rationa
+open	56	mo-93997	60	True	
+open	56	mo-87393	66	False	The problem of counting combinatorial three-spheres with N simplices has implications for some partition functions in physics (see a paper by Benedett
+open	56	mo-268590	72	False	2017: Was initially asked on MSE - but wasn't solved or updated there since. Update 2019: I've returned to this problem, made some progress and update
+open	56	mo-242286	76	False	Is the number ∑_p primep⁻² known to be irrational? The limit exists, since ∑_p primep⁻²<∑_(i=1)^(∞)i⁻²=(π²)/(6).
+open	56	mo-514611	76	False	Let p be prime and set fₚ(x)=x(x-1)…(x-p+1)+1. Modulo p, fₚ(x)≡ x^p-x+1, which is irreducible over 𝔽ₚ. Hence fₚ is irreducible over ℚ. For every prime
+open	56	mo-195900	80	False	A unital C^ algebra is called a "Path connected algebra" if the spectrum of all its elements is a path connected subset of ℂ. What is an example of a 
+open	56	mse-1861380	80	True	
+open	56	mse-5008052	81	True	
+open	56	mo-232291	84	True	Let X be a Banach space, L(X) the space of all bounded linear operators on X. We say that A ∈ L(X) attains its norm if there exists x ∈ X such that \|
+open	56	mo-258842	88	False	Let P be the statement: Every subset of plane belongs to the sigma algebra generated by {A × B: A, B ⊆ ℝ}. Let Q be the statement: Every continuum-siz
+open	56	mo-263236	91	False	For integers n ≥ k ≥ 1 let H(n,k):= ∑_(1 ≤ i₁ < … < iₖ ≤ n) frac 1i₁ … iₖ be the k-th elementary symmetric function of tfrac 11,tfrac 12, …, tfrac 1n.
+open	56	mo-179790	96	False	
+open	56	mo-322491	97	False	This re-asks a question I posed on MSE: Q. Does this infinite product converge? 2/3·7/5·11/13·19/17·23/29·37/31 · …. I call this the primes snake-prod
+open	56	mo-99770	99	False	Let e₆(n) be the greatest number of edges in a simple graph with n vertices and girth at least 6. Let G₆(n) be the set of simple graphs of order n wit
+open	56	mo-230288	104	False	Facebook has a new tool to estimate the average path length between you and any other person on Facebook. An interesting aspect of their method is the
+open	56	mo-92421	109	False	The theorem of Robertson-Seymour about graph minors says that there exists no infinite family of graphs such that none of them is a minor of another o
+open	56	mo-212361	111	False	For a convex polygon P, draw all the diagonals of P and consider the intersection points made by those diagonals. Let f(n) be the minimal number of su
+open	56	mo-153426	117	False	
+open	56	mo-183108	120	False	Well, the title does not tell the whole story; the complete question is: Are there any primes of the form p=2n(n-1)+1, with integer n≥ 1, such that C(
+open	56	mo-273976	125	False	During my research I came across this question, I proposed it in the chat, but nobody could find a counterexample, so I allow myself to ask you: G a g
+open	56	mo-415442	134	False	DeclareMathOperator GL GLIt is known that every braid group Bₙ embeds as a subgroup of GL ₘ(ℤ[q^(± 1),t^(± 1)]), where m=n(n-1)/2 (see Krammer - Braid
+open	56	mo-18882	136	False	This may be related to solving f(f(x))=g(x). Let C(ℝ) be the linear space of all continuous functions from ℝ to ℝ, and let S:={g∈ C(ℝ); ∃ f∈ C(ℝ) s.t.
+open	56	mo-50661	136	False	
+open	56	mo-38971	154	False	It is known (Senge and Straus, 1971, see also C.L.Stewart, 1980) that for every natural a, not a power of 10, and every natural s, there are only fini
+open	56	mo-17058	155	False	
+open	56	mo-68094	164	False	Can you put a Ricci flat metric on the n-sphere, n>4?
+open	56	mo-60011	165	False	
+open	56	mo-145299	180	True	
+open	56	mo-114688	181	False	I've learned about the notion of topologizability from "On topologizable and non-topologizable groups" by Klyachko, Olshanskii and Osin (http://arxiv.
+open	56	mo-27861	184	False	
+open	56	mo-327031	196	False	All rings are commutative with unit. A ring R is called regular if it satisfies (Reg) Every finitely generated ideal of R has finite projective dimens
+open	56	mo-86220	198	False	For a compact set K in the complex plane, define the analytic capacity of K by γ(K):= sup |f'(∞)| where the supremum is taken over all functions f hol
+open	56	mo-26799	202	False	Let Pₙ denote the set of all monic polynomials of degree n with real or complex coefficients such that P∈ Pₙ if for all k∈lbrace 0,1,…,n-2rbrace the n
+open	56	mo-168426	220	False	Recall that a family of graphs (indexed by an infinite set, such as the primes, say) is called an expander family if there is a δ>0 such that, on ever
+open	56	mo-121719	232	True	Given a prime p and n ∈ ℕ, let fₚ(n) be the smallest number such that there is a group of order p^(fₚ(n)) which all groups of order pⁿ embed into. Wha
+open	56	mo-17313	236	False	
+open	56	mo-60684	241	False	Let {rᵢ}_(i ∈ ℕ) be a periodic sequence of integers. That is, there exists a t, such that, for all i ∈ ℕ, rᵢ = rᵢ₊ₜ. What I need is a large prime divi
+open	56	mo-73428	242	False	
+open	56	mo-203962	247	False	I've shopped the problem below around a bit and it seems like it might be known, or not that hard to resolve, but so far I've come up empty-handed. Sa
+open	56	mo-512896	252	False	Note: This post was once deleted and reposted on MSE, since the statement is fairly elementary (see the comments below). However, even with bounty and
+open	56	mo-153208	254	True	For n≥ 5, let Pₙ be the set of all isomorphism classes of graphs with n vertices. Give this set the poset structure given by G ≤ H if and only if G is
+open	56	mo-11316	266	False	
+open	56	mo-172530	288	False	There are three conjectures on group rings that bear the name of Kaplansky (see for example this question). The 'unit conjecture' in the title of the 
+open	56	mo-131233	297	False	Let p be a prime integer, and let (ℤ/pℤ)^ be the set of non-zero elements of ℤ/p ℤ. Denote by S((ℤ/p ℤ)^) the group of permutations of (ℤ/p ℤ)^. Say t
+open	56	mo-334853	301	False	For every positive integer n, is there some number field K and elliptic curve E/K such that E(K) has rank n? It's easy to show that the set of such n 
+open	56	mo-262745	309	False	Let Γ be a finite group of order pⁿ. Is there necessarily a unipotent algebraic group G of dimension n, defined over 𝔽ₚ, with Γ ≅ G(𝔽ₚ)? I have no rea
+open	56	mo-156344	315	False	There is a long-unsolved problem posed by Janos Pach, sometimes known as the enchanted forest problem, which asks if it is possible to block a point l
+open	56	mo-420865	315	False	The row of the character table of Sₙ corresponding to the trivial representation has all entries positive, and by orthogonality clearly it is the only
+open	56	mo-194181	331	False	Let's say that a real number has a simple trigonometric representation, if it can be represented as a product of zero or more rational powers of posit
+open	56	mo-316985	331	False	For a positive integer n, let Sₙ denote the set of n× n symmetric matrices over ℂ. As a complex vector space, this set has dimension dim(Sₙ)=C(n+1, 2)
+open	56	mo-221181	335	False	Question: Does there exist a finite subset F of ℓ₂ and an infinite-dimensional Banach space X such that F does not admit an isometric embedding into X
+open	56	mo-481323	360	False	This is the same question as here in SE. I have a conjecture, it is like this: Suppose there is a non-self-intersecting polygon lies inside a closed s
+open	56	mo-55788	382	False	Assume that • Ω is an open simply connected set in ℝⁿ • (two-convexity) if 3 faces of a 3-simplex belong to Ω then whole simplex in Ω. Is it true that
+open	56	mo-24352	395	False	
+open	56	mo-483011	437	False	I'd like to address the C^∗-rigidity problem for torsion-free groups (see this paper), which asks for non-isomorphic torsion-free groups with isomorph
+open	56	mo-379560	443	False	Can every 3-dimensional convex body be trapped in a tetrahedral cage? Although the question is fairly unambiguous, I give all relevant definitions: bu
+open	56	mo-97598	461	False	It is known that any closed topological manifold is homotopy equivalent to an open smooth manifold. Question 1. What can be said about the smallest di
+open	56	mo-106464	482	False	Suppose you are given two graphs G and H and are told that one of the following two situations occurs. Either they are isomorphic, or one of the graph
+open	56	mo-133797	487	False	More precisely: are there known manifolds which are homeomorphic, but not diffeomorphic to the standard 4-torus? Are there any nice invariants disting
+open	56	mo-328165	495	False	Is it decidable whether two given elements of rm GL(n,ℤ) generate a free group of rank 2? This is a simple question that I have been asking people for
+open	56	mo-58793	517	False	Is there an example of a smooth n-manifold M whose tangent bundle is nontrivial as a bundle but is nonetheless (abstractly) diffeomorphic to the trivi
+open	56	mo-156301	582	False	Let p and q be distinct primes. By the ring of pq-adic integers I mean the ring ℤ_(pq):= varprojlim ℤ/(pq)ⁿℤ which is obviously isomorphic to ℤₚ × ℤ_q
+open	56	mo-480802	722	False	In my recent research, I encountered the following problem about embeddings. Let M³ be a closed compact oriented smooth 3-dimensional submanifold of ℝ
+open	56	mo-105512	830	False	In the course of a physics problem (arXiv:1206.6687), I stumbled on a curious correspondence between the eigenvalue distributions of the matrix produc
+open	57	mo-113959	56	False	
+open	57	mo-479419	72	False	Define power tower using Knuth's arrow: auparrow uparrow b=.a^(a^(a^(...^a)))}b layers It can be proved that for any positive integers a, n, m, lim_(n
+open	57	mse-1061115	75	True	
+open	57	mo-93601	80	False	This question follows up on a comment I made on Joseph O'Rourke's recent question, one of several questions here on mathoverflow concerning surprising
+open	57	mo-164129	83	False	
+open	57	mo-511761	121	False	Let R= ℂ[x,y,z]. Prove or disprove: for any A,B,C,D∈ R, A²B²C²D² ∈ (A³,B³,C³,D³), where (-) denotes the generated ideal. Note: has been tried by sever
+open	57	mo-300118	143	False	Let (a₁,b₁), …, (aₖ,bₖ) be finitely many pairs of positive integers, and let Γ be the graph whose vertices are the prime numbers and in which two vert
+open	57	mo-282159	153	False	In a recent answer Max Alekseyev provided two recurrences of the form mentioned in the title which stay integer for a long time. However, they eventua
+open	57	mo-191889	160	False	I asked this question on the NMBRTHRY mailing list on 17 February 2014, but it remains unsolved as far as I know. Recall that a "powerful number" is a
+open	57	mo-425311	163	False	Let D₁,…,Dₙ ⊂ ℤ² be two-point sets, i.e. 'dominoes' (unlike common dominoes, these are not necessarily connected, but I couldn't come up with a better
+open	57	mo-114646	177	True	
+open	57	mo-298336	200	True	Update: As mentioned below, the answer to the original question is a strong No. However, the case of π₄ remains, and actually I think that this one wo
+open	57	mo-219860	304	True	Problem. Is there a partition ℝ²=Asqcup B of the Euclidean plane into two Lebesgue measurable sets such that for any disk D of the unit radius we get 
+open	57	mo-3307	396	False	
+open	57	mo-155196	508	False	Given a finite collection of lines L₁,…,Lₘ in bf R², let R₁,…,Rₙ be the connected components of bf R² ∖ (L₁ ∪ … ∪ Lₘ), and say that {L₁,…,Lₘ} is trian
+open	58	mo-338415	41	False	In this Numberphile video (from 3:36 to 7:41), Neil Sloane explains an amazing sequence: It is the lexicographically first among the sequences of posi
+open	58	mo-52552	179	False	
+open	58	mo-269387	580	False	The following is a question I've been asking people on and off for a few years, mostly out of idle curiosity, though I think it's pretty interesting. 
+open	59	mo-377545	169	False	Someone asked me if all finite abelian groups arise as homotopy groups of spheres. I strongly doubted it, and I bet ten bucks that ℤ₅ is not πₖ(Sⁿ) fo
+open	64	mo-3332	184	False	
+open	70	mo-9731	170	True	

@@ -1,0 +1,355 @@
+pid	main_len	new_len	shorten	n_deleted	chain_files	risks	in_top_table
+Erdos1052.erdos_1052.R1.H2.R3.H2.R2.H3.R2.H1	4896	200	0.959	14	Erdos1052.erdos_1052.R1.lean		yes
+Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H1.R2.H2	4941	229	0.954	14	Erdos1052.erdos_1052.R2.H2.R1.lean		yes
+Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H1.R3.H1.R1.H3	4647	309	0.933	12	Erdos1052.erdos_1052.R2.H2.R1.lean		yes
+Erdos875.erdos_875.variants.deshouillers_freiman.R1.H2.R1.H1.R1.H2	2858	279	0.902	1	Erdos875.erdos_875.variants.deshouillers_freiman.R1.lean	chain file Erdos875.erdos_875.variants.deshouillers_freiman.R1.lean has opens ['Finset Erdos875'] (statement elaborated there)	yes
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H1.R1.H1.R3.H1.R3.H2.R2.H1	4841	532	0.890	12	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		yes
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H2.R1.H1.R3.H1.R1.H1.R1.H1	4877	568	0.883	12	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R3.H2.R3.H3.R1.H2.R3.H1	5484	946	0.828	13	Erdos1052.erdos_1052.R1.lean		yes
+Erdos1052.erdos_1052.R1.H2.R3.H2.R1.H3.R1.H2.R3.H1	5484	946	0.828	13	Erdos1052.erdos_1052.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R3.H2.R2.H3.R1.H2.R3.H1	5484	946	0.828	13	Erdos1052.erdos_1052.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H1.R2.H3.R3.H1	5484	952	0.826	13	Erdos1052.erdos_1052.R1.H2.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H2.R2.H3.R3.H1	5484	952	0.826	13	Erdos1052.erdos_1052.R1.H2.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H1.R3.H3.R3.H1	5484	952	0.826	13	Erdos1052.erdos_1052.R1.H2.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R3.H2.R1.H1.R41.H2	5688	1011	0.822	14	Erdos1052.erdos_1052.R1.H2.R1.lean		
+Erdos1052.erdos_1052.R5.H2.R5.H2	5944	1248	0.790	14	Erdos1052.erdos_1052.R5.lean		yes
+Erdos1052.erdos_1052.R1.H2.R1.H2.R3.H1.R3.H3.R2.H2	4717	999	0.788	10	Erdos1052.erdos_1052.R1.H2.R1.lean	top-level local proper_eq_erase clashes with opened chain name; top-level local sum_udiv_eq_sum_proper_add clashes with opened chain name	
+Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H2.R3.H2.R1.H1	5508	1187	0.784	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R4.H2.R41.H2	5749	1245	0.783	13	Erdos1052.erdos_1052.R1.H2.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R3.H2.R1.H1.R41.H2	5785	1287	0.777	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R2.H3.R1.H1.R2.H2.R41.H2	5797	1299	0.776	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R41.H2	5797	1299	0.776	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R2.H1.R1.H1.R2.H3.R41.H2	5797	1299	0.776	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R3.H1.R41.H2	5797	1299	0.776	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H3.R1.H2.R1.H2.R2.H2.R41.H2	5797	1299	0.776	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H3.R1.H3.R2.H3.R41.H2	5797	1299	0.776	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H3.R1.H3.R2.H2.R41.H2	5797	1299	0.776	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H3.R1.H3.R2.H1.R41.H2	5797	1299	0.776	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R3.H1.R1.H2.R41.H2	5797	1299	0.776	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H2.R4.H1.R3.H3	5957	1343	0.775	13	Erdos1052.erdos_1052.R1.H2.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R41.H2	5821	1323	0.773	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H1.R2.H4.R3.H2.R2.H2.R41.H2	5833	1335	0.771	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R2.H1.R3.H1.R3.H3.R2.H3.R41.H2	5761	1440	0.750	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R3.H1.R2.H3.R3.H3.R41.H2	5761	1440	0.750	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R3.H1.R1.H3.R2.H3.R41.H2	5761	1440	0.750	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R2.H2.R3.H3.R1.H3.R41.H2	5761	1440	0.750	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R3.H1.R3.H3.R1.H3.R1.H2.R41.H2	5773	1452	0.749	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R2.H2.R1.H2.R3.H2.R1.H2.R41.H2	5773	1452	0.749	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R1.H2.R1.H2.R1.H3.R1.H2.R41.H2	5773	1452	0.749	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R1.H1.R3.H1.R2.H3.R1.H3.R41.H2	5773	1452	0.749	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R1.H1.R2.H2.R2.H3.R1.H2.R41.H2	5773	1452	0.749	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R1.H1.R2.H2.R2.H3.R1.H1.R41.H2	5773	1452	0.749	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H2.R2.H1.R1.H3.R41.H2	5773	1452	0.749	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H2.R3.H2.R2.H3.R1.H1.R41.H3	6033	1529	0.747	13	Erdos1052.erdos_1052.R1.H2.R1.lean		
+Erdos1052.erdos_1052.R2.H1.R1.H2.R2.H1.R1.H2.R1.H2.R1.H1.R1.H2	5889	1568	0.734	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H2.R2.H2.R1.H1.R3.H2.R3.H1	6012	1691	0.719	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R1.H1.R2.H1.R2.H3.R2.H1	6071	1750	0.712	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H1.R1.H1.R3.H1	6376	1872	0.706	13	Erdos1052.erdos_1052.R1.H2.R1.lean		
+Erdos1052.erdos_1052.R2.H1.R1.H2.R3.H2.R3.H3.R1.H1	6294	1973	0.686	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R2.H2.R1.H1.R3.H2.R2.H1	6376	2055	0.678	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R3.H2.R2.H1	4457	1514	0.660	8	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H2.R2.H3.R2.H1.R1.H2	6552	2237	0.659	12	Erdos1052.erdos_1052.R1.H2.R1.lean		
+Erdos1052.erdos_1052.R2.H2.R2.H2.R1.H1.R3.H3.R3.H2	6595	2274	0.655	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R2.H2.R1.H2.R1.H2.R1.H1	6903	2406	0.651	13	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H1.R1.H2.R1.H1.R1.H3.R1.H1.R41.H2	5427	1959	0.639	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean	top-level local prod_eq_two_mul clashes with opened chain name	
+Erdos1052.erdos_1052.R1.H2.R1.H2.R2.H2.R1.H3.R2.H3	7341	2837	0.614	13	Erdos1052.erdos_1052.R1.H2.R1.lean		
+Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R2.H2.R3.H2	7341	2848	0.612	13	Erdos1052.erdos_1052.R2.H2.R1.lean		
+Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R1.H1.R3.H2	7341	2848	0.612	13	Erdos1052.erdos_1052.R2.H2.R1.lean		
+Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R3.H2.R3.H2	7341	2848	0.612	13	Erdos1052.erdos_1052.R2.H2.R1.lean		
+Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R3.H2	7341	2848	0.612	13	Erdos1052.erdos_1052.R2.H2.R1.lean		
+Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H1.R3.H1.R3.H2	7341	2848	0.612	13	Erdos1052.erdos_1052.R2.H2.R1.lean		
+Erdos1052.erdos_1052.R2.H2.R1.H2.R1.H2.R3.H2.R3.H2	7341	2848	0.612	13	Erdos1052.erdos_1052.R2.H2.R1.lean		
+Erdos1052.erdos_1052.R2.H2.R1.H2.R1.H2.R2.H1.R3.H2	7341	2848	0.612	13	Erdos1052.erdos_1052.R2.H2.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R3.H2.R1.H3.R1.H2.R3.H3	7351	3014	0.590	12	Erdos1052.erdos_1052.R1.lean		
+Erdos1052.erdos_1052.R2.H1.R2.H1.R1.H1.R4.H1	7382	3027	0.590	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R1.H2.R2.H1.R2.H2.R2.H1	7556	3104	0.589	13	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R3.H2.R3.H1	7556	3104	0.589	13	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R1.H2.R2.H1.R2.H1.R3.H1	7556	3104	0.589	13	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H2.R2.H2.R3.H2.R3.H3.R1.H1	7339	3018	0.589	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H2.R2.H2.R3.H2.R1.H3.R1.H1	7339	3018	0.589	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H2.R2.H2.R3.H1.R2.H3.R1.H1	7339	3018	0.589	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H2.R3.H1.R2.H1.R2.H2.R2.H1	7340	3019	0.589	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H2.R2.H2.R1.H1.R3.H3.R3.H1	7340	3019	0.589	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R3.H2.R3.H3.R1.H2.R3.H2	7341	3020	0.589	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R3.H2.R2.H2.R3.H3.R3.H2	7341	3020	0.589	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R3.H2.R1.H1.R2.H3.R3.H2	7341	3020	0.589	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R1.H2.R3.H1.R3.H3.R3.H2	7341	3020	0.589	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R1.H1.R2.H2.R2.H3.R3.H2	7341	3020	0.589	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H2.R2.H2.R3.H1.R2.H3.R3.H2	7341	3020	0.589	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H2.R4.H2.R3.H2	7386	3071	0.584	12	Erdos1052.erdos_1052.R1.H2.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R2.H1.R1.H2	8292	3589	0.567	14	Erdos1052.erdos_1052.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R3.H2.R3.H3.R1.H2.R3.H2	8235	3588	0.564	14	Erdos1052.erdos_1052.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R3.H2.R2.H3.R1.H2.R3.H2	8235	3588	0.564	14	Erdos1052.erdos_1052.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R3.H2.R1.H3.R1.H2.R3.H2	8235	3588	0.564	14	Erdos1052.erdos_1052.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H2.R2.H3.R3.H2	8235	3594	0.564	14	Erdos1052.erdos_1052.R1.H2.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H1.R3.H3.R3.H2	8235	3594	0.564	14	Erdos1052.erdos_1052.R1.H2.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H1.R2.H3.R3.H2	8235	3594	0.564	14	Erdos1052.erdos_1052.R1.H2.R1.lean		
+Erdos1052.erdos_1052.R2.H1.R3.H1.R1.H1	8031	3566	0.556	13	Erdos1052.erdos_1052.R2.lean		
+Erdos142.erdos_142.variants.lower.R3.H2.R1.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1	6076	2709	0.554	4	Erdos142.erdos_142.variants.lower.R3.H2.R1.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1.lean	chain file Erdos142.erdos_142.variants.lower.R3.H2.R1.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1.lean has opens ['Erdos142Lifting Real MvPolynomial Set', 'Real MvPolynomial Set', 'scoped BigOperators'] (statement 	yes
+Erdos1052.erdos_1052.R2.H1.R1.H2.R2.H1.R1.H1.R1.H1.R2.H1	7996	3675	0.540	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R5.H2.R1.H1	8015	3694	0.539	12	Erdos1052.erdos_1052.R5.lean		
+Erdos1052.erdos_1052.R1.H2.R3.H2.R3.H3.R1.H2.R3.H3	8782	4141	0.528	14	Erdos1052.erdos_1052.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R3.H2.R2.H3.R1.H2.R3.H3	8782	4141	0.528	14	Erdos1052.erdos_1052.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H2.R2.H3.R3.H3	8782	4147	0.528	14	Erdos1052.erdos_1052.R1.H2.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H1.R3.H3.R3.H3	8782	4147	0.528	14	Erdos1052.erdos_1052.R1.H2.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H1.R2.H3.R3.H3	8782	4147	0.528	14	Erdos1052.erdos_1052.R1.H2.R1.lean		
+Erdos142.erdos_142.variants.lower.R3.H2.R3.H1.R1.H2.R1.H2.R1.H1	2378	1225	0.485	2	Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.lean has opens ['Asymptotics Erdos142 Filter', 'scoped Topology'] (statement elaborated there)	yes
+Erdos142.erdos_142.variants.lower.R3.H2.R2.H2.R1.H2.R3.H2.R2.H1	2378	1225	0.485	2	Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.lean has opens ['Asymptotics Erdos142 Filter', 'scoped Topology'] (statement elaborated there)	
+Erdos142.erdos_142.variants.lower.R3.H2.R2.H2.R1.H2.R3.H2.R1.H1	2378	1225	0.485	2	Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.lean has opens ['Asymptotics Erdos142 Filter', 'scoped Topology'] (statement elaborated there)	
+Erdos142.erdos_142.variants.lower.R3.H2.R2.H2.R1.H2.R2.H2.R2.H1	2378	1225	0.485	2	Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.lean has opens ['Asymptotics Erdos142 Filter', 'scoped Topology'] (statement elaborated there)	
+Erdos142.erdos_142.variants.lower.R3.H2.R2.H2.R1.H1.R3.H2.R3.H1	2378	1225	0.485	2	Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.lean has opens ['Asymptotics Erdos142 Filter', 'scoped Topology'] (statement elaborated there)	
+Erdos1052.erdos_1052.R2.H1.R1.H2.R2.H1.R1.H2.R3.H2.R1.H1	7154	3715	0.481	9	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R1.H2.R2.H2.R1.H2.R1.H2.R1.H1	7161	3722	0.480	9	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H2.R1.H1.R2.H2.R1.H1	7161	3722	0.480	9	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R3.H2.R1.H3.R2.H2	7149	3716	0.480	9	Erdos1052.erdos_1052.R1.H2.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R3.H1.R1.H3.R1.H3	7149	3716	0.480	9	Erdos1052.erdos_1052.R1.H2.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R3.H2.R3.H3.R1.H2.R2.H3	9846	5205	0.471	14	Erdos1052.erdos_1052.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R3.H2.R2.H3.R1.H2.R2.H3	9846	5205	0.471	14	Erdos1052.erdos_1052.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R3.H2.R3.H3.R1.H2.R2.H1	8480	4506	0.469	12	Erdos1052.erdos_1052.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R3.H2.R2.H3.R1.H2.R2.H1	8480	4506	0.469	12	Erdos1052.erdos_1052.R1.lean		
+Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R2.H2.R3.H2.R1.H1	2378	1285	0.460	2	Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R2.H2.R3.lean,Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.lean has opens ['Asymptotics Erdos142 Filter', 'scoped Topology'] (statement elaborated there); chain file Erdos142.erdos_142.variants.lower.R3.H2.R3.H2	
+Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R2.H1.R3.H2.R2.H1	2378	1285	0.460	2	Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R2.H1.R3.lean,Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.lean has opens ['Asymptotics Erdos142 Filter', 'scoped Topology'] (statement elaborated there); chain file Erdos142.erdos_142.variants.lower.R3.H2.R3.H2	
+Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R2.H1.R2.H2.R2.H1	2378	1285	0.460	2	Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R2.H1.R2.lean,Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.lean has opens ['Asymptotics Erdos142 Filter', 'scoped Topology'] (statement elaborated there); chain file Erdos142.erdos_142.variants.lower.R3.H2.R3.H2	
+Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H2.R3.H2.R2.H1	2378	1285	0.460	2	Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H2.R3.lean,Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.lean has opens ['Asymptotics Erdos142 Filter', 'scoped Topology'] (statement elaborated there); chain file Erdos142.erdos_142.variants.lower.R3.H2.R3.H2	
+Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H2.R3.H2.R1.H1	2378	1285	0.460	2	Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H2.R3.lean,Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.lean has opens ['Asymptotics Erdos142 Filter', 'scoped Topology'] (statement elaborated there); chain file Erdos142.erdos_142.variants.lower.R3.H2.R3.H2	
+Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H2.R2.H2.R2.H1	2378	1285	0.460	2	Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H2.R2.lean,Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.lean has opens ['Asymptotics Erdos142 Filter', 'scoped Topology'] (statement elaborated there); chain file Erdos142.erdos_142.variants.lower.R3.H2.R3.H2	
+Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H2.R2.H2.R1.H1	2378	1285	0.460	2	Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H2.R2.lean,Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.lean has opens ['Asymptotics Erdos142 Filter', 'scoped Topology'] (statement elaborated there); chain file Erdos142.erdos_142.variants.lower.R3.H2.R3.H2	
+Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H1.R3.H2.R2.H1	2378	1285	0.460	2	Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H1.R3.lean,Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.lean has opens ['Asymptotics Erdos142 Filter', 'scoped Topology'] (statement elaborated there); chain file Erdos142.erdos_142.variants.lower.R3.H2.R3.H2	
+Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H1.R2.H2.R2.H1	2378	1285	0.460	2	Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H1.R2.lean,Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H1.R2.lean has opens ['Filter Real Finset Erdos142', 'scoped BigOperators'] (statement elaborated there); chain file Erdos142.erdos_142.vari	
+Erdos1052.erdos_1052.R2.H1.R3.H1.R2.H1	10113	5648	0.442	13	Erdos1052.erdos_1052.R2.lean		
+Erdos142.erdos_142.variants.lower.R3.H2.R3.H1.R1.H2.R1.H2.R1.H2	2643	1490	0.436	2	Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.lean has opens ['Asymptotics Erdos142 Filter', 'scoped Topology'] (statement elaborated there)	
+Erdos142.erdos_142.variants.lower.R3.H2.R2.H2.R1.H2.R3.H2.R3.H1	2643	1490	0.436	2	Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.lean has opens ['Asymptotics Erdos142 Filter', 'scoped Topology'] (statement elaborated there)	
+Erdos142.erdos_142.variants.lower.R3.H2.R2.H2.R1.H2.R3.H2.R1.H2	2643	1490	0.436	2	Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.lean has opens ['Asymptotics Erdos142 Filter', 'scoped Topology'] (statement elaborated there)	
+Erdos142.erdos_142.variants.lower.R3.H2.R2.H2.R1.H2.R2.H2.R3.H1	2643	1490	0.436	2	Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.lean has opens ['Asymptotics Erdos142 Filter', 'scoped Topology'] (statement elaborated there)	
+Erdos142.erdos_142.variants.lower.R3.H2.R2.H2.R1.H2.R2.H2.R1.H2	2643	1490	0.436	2	Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.lean has opens ['Asymptotics Erdos142 Filter', 'scoped Topology'] (statement elaborated there)	
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R3.H1.R2.H1.R1.H1	10068	5759	0.428	12	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H1.R2.H2.R1.H1	2643	1550	0.413	2	Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H1.R2.lean,Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H1.R2.lean has opens ['Filter Real Finset Erdos142', 'scoped BigOperators'] (statement elaborated there); chain file Erdos142.erdos_142.vari	
+Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H2.R3.H2.R3.H1	2643	1550	0.413	2	Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H2.R3.lean,Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.lean has opens ['Asymptotics Erdos142 Filter', 'scoped Topology'] (statement elaborated there); chain file Erdos142.erdos_142.variants.lower.R3.H2.R3.H2	
+Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H2.R2.H2.R1.H2	2643	1550	0.413	2	Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H2.R2.lean,Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.lean has opens ['Asymptotics Erdos142 Filter', 'scoped Topology'] (statement elaborated there); chain file Erdos142.erdos_142.variants.lower.R3.H2.R3.H2	
+Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H1.R3.H2.R3.H1	2643	1550	0.413	2	Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H1.R3.lean,Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.lean has opens ['Asymptotics Erdos142 Filter', 'scoped Topology'] (statement elaborated there); chain file Erdos142.erdos_142.variants.lower.R3.H2.R3.H2	
+Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H1.R2.H2.R3.H1	2643	1550	0.413	2	Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H1.R2.lean,Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H1.R2.lean has opens ['Filter Real Finset Erdos142', 'scoped BigOperators'] (statement elaborated there); chain file Erdos142.erdos_142.vari	
+Erdos1052.erdos_1052.R2.H1.R1.H2.R2.H1.R1.H2.R1.H2.R1.H1.R3.H2	8458	4978	0.411	9	Erdos1052.erdos_1052.R2.lean		
+AlspachConjecture.alspach_conjecture.variants.even.R2.H3.R2.H3.R1.H2.R1.H1	4837	2847	0.411	2	AlspachConjecture.alspach_conjecture.variants.even.R2.lean	chain file AlspachConjecture.alspach_conjecture.variants.even.R2.lean has opens ['Finset', 'SimpleGraph AlspachConjecture', 'scoped Classical'] (statement elaborated there)	yes
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R2.H1.R3.H1	8568	5100	0.405	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean	top-level local prod_eq_two_mul clashes with opened chain name	
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R3.H2.R41.H1	11195	6697	0.402	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R2.H3.R1.H2.R1.H2.R41.H1	11243	6745	0.400	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R2.H2.R3.H2.R3.H1.R2.H2.R1.H1	11314	6862	0.394	13	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R3.H1.R2.H2	11029	6708	0.392	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R4.H2.R41.H1	11847	7343	0.380	13	Erdos1052.erdos_1052.R1.H2.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H3.R3.H1.R1.H1.R41.H1	11864	7366	0.379	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R3.H1.R1.H2.R41.H1	11876	7378	0.379	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R3.H1.R1.H1.R41.H1	11876	7378	0.379	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R2.H2.R1.H1.R41.H1	11876	7378	0.379	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H3.R3.H1.R1.H2.R41.H1	11883	7385	0.379	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H3.R1.H2.R2.H2.R41.H1	11883	7385	0.379	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R3.H3.R1.H2.R41.H1	11883	7385	0.379	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H2.R1.H2.R3.H1.R1.H1.R41.H1	11888	7390	0.378	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H2.R1.H2.R2.H2.R1.H1.R41.H1	11888	7390	0.378	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R2.H3.R2.H2.R1.H3.R41.H1	11895	7397	0.378	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R2.H3.R2.H1.R2.H2.R41.H1	11895	7397	0.378	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R2.H2.R1.H1.R1.H2.R41.H1	11895	7397	0.378	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R2.H1.R1.H1.R2.H3.R41.H1	11895	7397	0.378	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H3.R1.H2.R1.H1.R2.H2.R41.H1	11895	7397	0.378	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H3.R1.H3.R2.H2.R41.H1	11895	7397	0.378	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1.R2.H2.R41.H1	11895	7397	0.378	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1.R2.H1.R41.H1	11895	7397	0.378	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R3.H1.R1.H2.R41.H1	11895	7397	0.378	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R2.H2.R1.H2.R41.H1	11895	7397	0.378	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H2.R1.H2.R2.H2.R1.H2.R1.H2.R41.H1	11900	7402	0.378	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1.R41.H1	11900	7402	0.378	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R1.H2.R1.H2.R1.H1.R2.H1.R41.H1	11900	7402	0.378	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H3.R2.H2.R2.H2.R41.H1	11919	7421	0.377	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R41.H1	11919	7421	0.377	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R2.H1.R1.H1.R1.H3.R41.H1	11919	7421	0.377	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H1.R2.H4.R1.H1.R1.H1.R41.H1	11931	7433	0.377	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R2.H3.R1.H2.R1.H3.R41.H1	11931	7433	0.377	13	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R2.H1.R3.H1.R3.H3.R2.H3.R41.H1	11859	7538	0.364	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R3.H1.R2.H3.R2.H3.R41.H1	11859	7538	0.364	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R3.H1.R2.H3.R1.H3.R41.H1	11859	7538	0.364	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R3.H1.R1.H3.R3.H3.R41.H1	11859	7538	0.364	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R3.H1.R1.H3.R2.H3.R41.H1	11859	7538	0.364	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R2.H1.R3.H3.R2.H3.R41.H1	11859	7538	0.364	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R2.H1.R3.H3.R1.H3.R41.H1	11859	7538	0.364	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R2.H2.R1.H1.R3.H2.R1.H2.R41.H1	11865	7544	0.364	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R3.H1.R3.H3.R1.H3.R1.H2.R41.H1	11871	7550	0.364	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H2.R2.H1.R1.H3.R41.H1	11871	7550	0.364	12	Erdos1052.erdos_1052.R2.lean		
+Erdos142.erdos_142.variants.lower.R2.H1.R2.H3.R2.H1.R2.H1	2557	1632	0.362	1	Erdos142.erdos_142.variants.lower.R2.H1.R2.H3.R2.lean	chain file Erdos142.erdos_142.variants.lower.R2.H1.R2.H3.R2.lean has opens ['Erdos142 Filter Real'] (statement elaborated there)	
+Erdos142.erdos_142.variants.lower.R1.H2.R2.H1.R1.H2.R2.H1.R2.H2.R1.H1	2655	1748	0.342	1	Erdos142.erdos_142.variants.lower.R1.H2.R2.H1.R1.H2.R2.H1.R2.lean	chain file Erdos142.erdos_142.variants.lower.R1.H2.R2.H1.R1.H2.R2.H1.R2.lean has opens ['Filter Real Finset Erdos142', 'scoped BigOperators'] (statement elaborated there)	
+Erdos142.erdos_142.variants.lower.R1.H2.R2.H1.R1.H2.R1.H1.R2.H2.R1.H1	2655	1748	0.342	1	Erdos142.erdos_142.variants.lower.R1.H2.R2.H1.R1.H2.R1.H1.R2.lean	chain file Erdos142.erdos_142.variants.lower.R1.H2.R2.H1.R1.H2.R1.H1.R2.lean has opens ['Filter Real Finset Erdos142', 'scoped BigOperators'] (statement elaborated there)	
+Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R1.H1.R2.H3.R1.H2.R1.H1	12708	8393	0.340	12	Erdos1052.erdos_1052.R1.H2.R1.lean		
+Erdos1052.erdos_1052.R2.H1.R2.H1.R3.H2	12962	8641	0.333	12	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R2.H1.R3.H1	13904	9439	0.321	13	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R3.H1.R2.H3.R3.H3.R41.H1	14049	9597	0.317	13	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R2.H2.R1.H2.R3.H2.R1.H2.R41.H1	14061	9609	0.317	13	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R1.H2.R1.H2.R1.H3.R1.H2.R41.H1	14061	9609	0.317	13	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H2.R3.H2.R3.H2	17035	12400	0.272	14	Erdos1052.erdos_1052.R1.H2.R1.lean		
+Erdos1052.erdos_1052.R2.H2.R3.H2.R1.H1.R3.H2.R2.H1	16805	12353	0.265	13	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H2.R3.H2.R1.H2.R3.H2.R2.H1	16805	12353	0.265	13	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H2.R3.H2.R1.H1.R1.H3.R2.H1	16805	12353	0.265	13	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H2.R3.H1.R1.H1.R3.H2.R3.H1	16805	12353	0.265	13	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H2.R3.H2.R2.H2.R3.H2.R1.H2.R2.H1	16841	12389	0.264	13	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H2.R3.H2.R2.H1.R3.H2.R2.H1.R2.H1	16841	12389	0.264	13	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H2.R3.H2.R2.H1.R3.H2.R1.H2.R1.H1	16841	12389	0.264	13	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H2.R3.H2.R1.H1.R3.H2.R1.H2.R1.H1	16841	12389	0.264	13	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H2.R3.H2.R1.H1.R2.H2.R1.H2.R2.H1	16841	12389	0.264	13	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H2.R3.H1.R1.H2.R1.H1.R2.H1.R2.H1	16841	12389	0.264	13	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H2.R3.H1.R1.H2.R1.H1.R1.H1.R1.H1	16841	12389	0.264	13	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H2.R3.H1.R1.H1.R3.H1.R1.H1.R1.H1	16841	12389	0.264	13	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H2.R3.H1.R1.H1.R2.H2.R2.H1.R1.H1	16841	12389	0.264	13	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R2.H1.R4.H2.R1.H2.R1.H2	13368	9888	0.260	9	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.H1.R1.H2.R1.H2.R2.H4.R1.H4.R1.H4.R1.H4.R1.H1	18365	13651	0.257	14	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos556.erdos_556.variants.benevides_skokan_large_even.R2.H1.R1.H2.R1.H1	8780	6634	0.244	2	Erdos556.erdos_556.variants.benevides_skokan_large_even.R2.lean	chain file Erdos556.erdos_556.variants.benevides_skokan_large_even.R2.lean has opens ['Filter SimpleGraph', 'Finset', 'SimpleGraph'] (statement elaborated there)	
+Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H3.R1.H1	6089	4677	0.232	2	Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H3.R1.lean	chain file Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H3.R1.lean has opens ['Finset', 'scoped BigOperators'] (statement elaborated there)	yes
+Erdos723.erdos_723.variants.leq_11.R1.H2.R1.H4.R1.H2.R1.H3.R1.H1	6089	4677	0.232	2	Erdos723.erdos_723.variants.leq_11.R1.H2.R1.H4.R1.H2.R1.H3.R1.lean	chain file Erdos723.erdos_723.variants.leq_11.R1.H2.R1.H4.R1.H2.R1.H3.R1.lean has opens ['Finset', 'scoped BigOperators'] (statement elaborated there)	
+Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H4	6118	4706	0.231	2	Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H2.R1.lean	chain file Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H2.R1.lean has opens ['Finset', 'scoped BigOperators'] (statement elaborated there)	
+Erdos723.erdos_723.variants.leq_11.R1.H2.R1.H4.R1.H2.R1.H2.R1.H4	6118	4706	0.231	2	Erdos723.erdos_723.variants.leq_11.R1.H2.R1.H4.R1.H2.R1.H2.R1.lean	chain file Erdos723.erdos_723.variants.leq_11.R1.H2.R1.H4.R1.H2.R1.H2.R1.lean has opens ['Finset', 'scoped BigOperators'] (statement elaborated there)	
+Erdos396.erdos_396.R4.H2.R3.H2.R1.H1.R3.H1	3423	2645	0.227	1	Erdos396.erdos_396.R4.H2.R3.H2.R1.H1.R3.lean	chain file Erdos396.erdos_396.R4.H2.R3.H2.R1.H1.R3.lean has opens ['Finset', 'scoped Classical'] (statement elaborated there)	
+Erdos1052.erdos_1052.R1.H2.R2.H3.R2.H4.R2.H3	15333	11853	0.227	9	Erdos1052.erdos_1052.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R2.H2.R2.H4.R2.H3	15333	11853	0.227	9	Erdos1052.erdos_1052.R1.lean		
+Erdos1052.erdos_1052.R2.H1.R3.H1.R3.H3.R3.H3.R1.H3	15345	11865	0.227	9	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R3.H1.R3.H3.R1.H3.R2.H3	15345	11865	0.227	9	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R3.H1.R2.H3.R1.H3.R1.H3	15345	11865	0.227	9	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R2.H2.R3.H3.R3.H3.R1.H3	15345	11865	0.227	9	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R2.H2.R2.H3.R1.H3.R1.H3	15345	11865	0.227	9	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R2.H1.R2.H3.R1.H3.R1.H3	15345	11865	0.227	9	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R2.H2.R3.H4.R2.H3	15357	11889	0.226	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R2.H2.R3.H3.R3.H3	15357	11889	0.226	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R2.H2.R3.H2.R1.H3	15357	11889	0.226	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R2.H2.R3.H1.R1.H3	15357	11889	0.226	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R2.H1.R3.H4.R2.H3	15357	11889	0.226	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R2.H1.R2.H4.R1.H3	15357	11889	0.226	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R3.H2.R1.H3	15357	11889	0.226	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R3.H2.R2.H3	15357	11889	0.226	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R3.H1.R2.H3	15357	11889	0.226	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R2.H2.R1.H3	15357	11889	0.226	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R2.H1.R1.H3	15357	11889	0.226	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H3.R3.H3	15357	11889	0.226	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R3.H3.R2.H3	15357	11889	0.226	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R3.H2.R2.H3	15357	11889	0.226	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R2.H3.R1.H3	15357	11889	0.226	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R2.H2.R2.H3	15357	11889	0.226	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R3.H2.R1.H3	15369	11901	0.226	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R3.H1.R3.H3	15369	11901	0.226	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R2.H2.R2.H3	15369	11901	0.226	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R2.H1.R3.H3	15369	11901	0.226	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H3.R3.H1.R2.H3	15381	11913	0.226	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H3.R1.H3.R3.H3	15381	11913	0.226	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R3.H2.R2.H3	15381	11913	0.226	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1.R2.H2.R1.H3	15381	11913	0.226	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1.R2.H1.R1.H3	15381	11913	0.226	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos142.erdos_142.variants.lower.R3.H2.R3.H1.R1.H2.R1.H2.R2.H3	6227	4858	0.220	2	Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.lean has opens ['Asymptotics Erdos142 Filter', 'scoped Topology'] (statement elaborated there)	
+Erdos142.erdos_142.variants.lower.R3.H2.R2.H2.R1.H2.R3.H2.R2.H3	6227	4858	0.220	2	Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.lean has opens ['Asymptotics Erdos142 Filter', 'scoped Topology'] (statement elaborated there)	
+Erdos142.erdos_142.variants.lower.R3.H2.R2.H2.R1.H2.R2.H2.R2.H3	6227	4858	0.220	2	Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.lean has opens ['Asymptotics Erdos142 Filter', 'scoped Topology'] (statement elaborated there)	
+Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H2.R3.H2.R2.H3	6227	4876	0.217	2	Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H2.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H2.R3.lean has opens ['Filter Real Finset Erdos142', 'Finset', 'scoped BigOperators'] (statement elaborated there)	
+Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H1.R3.H2.R2.H3	6227	4876	0.217	2	Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H1.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H1.R3.lean has opens ['Filter Real Finset Erdos142', 'Finset', 'scoped BigOperators'] (statement elaborated there)	
+Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H1.R2.H2.R2.H3	6227	4876	0.217	2	Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H1.R2.lean	chain file Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H1.R2.lean has opens ['Filter Real Finset Erdos142', 'scoped BigOperators'] (statement elaborated there)	
+Erdos1052.erdos_1052.R1.H2.R2.H3.R2.H4.R2.H1	16080	12600	0.216	9	Erdos1052.erdos_1052.R1.lean		
+Erdos1052.erdos_1052.R2.H1.R3.H1.R3.H3.R3.H3.R1.H1	16092	12612	0.216	9	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R3.H1.R2.H3.R1.H3.R1.H1	16092	12612	0.216	9	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R2.H2.R3.H3.R3.H3.R1.H1	16092	12612	0.216	9	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R2.H1.R2.H3.R1.H3.R1.H1	16092	12612	0.216	9	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R2.H2.R3.H4.R2.H1	16104	12636	0.215	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R2.H2.R3.H3.R3.H1	16104	12636	0.215	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R2.H2.R3.H2.R1.H1	16104	12636	0.215	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R2.H2.R1.H1	16104	12636	0.215	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R2.H3.R1.H1	16104	12636	0.215	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R2.H2.R2.H1	16104	12636	0.215	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R2.H2.R2.H1	16116	12648	0.215	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H3.R1.H3.R3.H1	16128	12660	0.215	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1.R2.H1.R1.H1	16128	12660	0.215	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R3.H2.R1.H3.R3.H2	23306	18665	0.199	14	Erdos1052.erdos_1052.R1.lean		
+Erdos142.erdos_142.variants.lower.R3.H2.R1.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1	19093	15726	0.176	4	Erdos142.erdos_142.variants.lower.R3.H2.R1.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1.lean	chain file Erdos142.erdos_142.variants.lower.R3.H2.R1.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1.lean has opens ['Erdos142Lifting Real MvPolynomial Set', 'Real MvPolynomial Set', 'scoped BigOperators'] (statement 	
+KaplanskyUInvariant.u_invariant_values.variants.kaplansky_conjecture.R1.H2	99477	82977	0.166	8	KaplanskyUInvariant.u_invariant_values.variants.kaplansky_conjecture.R1.lean	chain file KaplanskyUInvariant.u_invariant_values.variants.kaplansky_conjecture.R1.lean has opens ['KaplanskyUInvariant QuadraticMap QuadraticForm', 'scoped TensorProduct'] (statement elaborated there	yes
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H3.R1.H2.R1.H1.R1.H2.R1.H1	32541	27174	0.165	3	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+WeierstrassCurve.Affine.Rat.weakBSD.R1.H2.R1.H2.R3.H2.R2.H2.R2.H2	31409	26308	0.162	1	WeierstrassCurve.Affine.Rat.weakBSD.R1.H2.R1.H2.R3.H2.R2.lean	chain file WeierstrassCurve.Affine.Rat.weakBSD.R1.H2.R1.H2.R3.H2.R2.lean has opens ['CategoryTheory ContinuousCohomology TopRep', 'WeierstrassCurve', 'WeierstrassCurve WeierstrassCurve.Affine Category	yes
+Erdos101.erdos_101.R3.H2.R1.H2.R1.H2.R3.H3.R1.H1	2608	2198	0.157	2	Erdos101.erdos_101.R3.H2.R1.lean	chain file Erdos101.erdos_101.R3.H2.R1.lean has opens ['EuclideanGeometry', 'scoped Classical'] (statement elaborated there)	
+Erdos1052.erdos_1052.R2.H1.R1.H1.R4.H1.R1.H1.R1.H1	55084	46621	0.154	16	Erdos1052.erdos_1052.R2.H1.R1.H1.R4.H1.R1.H1.R1.lean,Erdos1052.erdos_1052.R2.lean	chain file Erdos1052.erdos_1052.R2.H1.R1.H1.R4.H1.R1.H1.R1.lean has opens ['scoped BigOperators'] (statement elaborated there)	
+Green1.green_1.R1.H1	62927	53343	0.152	8	Green1.green_1.R1.lean	chain file Green1.green_1.R1.lean has opens ['AddCircle MeasureTheory', 'Filter Finset', 'Filter MeasureTheory Set'] (statement elaborated there)	
+Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H2.R1.H2.R2.H1.R2.H1	29397	25076	0.147	12	Erdos1052.erdos_1052.R2.lean		
+Erdos142.erdos_142.variants.lower.R3.H2.R3.H1.R1.H2.R1.H2.R2.H1	4287	3673	0.143	2	Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.lean has opens ['Asymptotics Erdos142 Filter', 'scoped Topology'] (statement elaborated there)	
+SymbolLengthMilnorKTheory.symbol_length_problem.variants.zero_mem_of_lt.R1.H2.R1.H1	20532	17629	0.141	10	SymbolLengthMilnorKTheory.symbol_length_problem.variants.zero_mem_of_lt.R1.lean	ambiguity: add_self_eq_zero exists in Mathlib/core; chain file SymbolLengthMilnorKTheory.symbol_length_problem.variants.zero_mem_of_lt.R1.lean has opens ['MilnorK', 'MilnorK MvPolynomial', 'MvPolynomi	
+Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H3	22095	19157	0.133	8	Erdos1052.erdos_1052.R2.H2.R1.lean		
+Erdos1052.erdos_1052.R2.H2.R1.H2.R1.H2.R3.H1.R1.H3	22095	19157	0.133	8	Erdos1052.erdos_1052.R2.H2.R1.lean		
+Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R2.H2.R3.H2.R2.H1	4287	3733	0.129	2	Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R2.H2.R3.lean,Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.lean has opens ['Asymptotics Erdos142 Filter', 'scoped Topology'] (statement elaborated there); chain file Erdos142.erdos_142.variants.lower.R3.H2.R3.H2	
+Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R2.H2.R2.H2.R1.H1	4287	3733	0.129	2	Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R2.H2.R2.lean,Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.lean has opens ['Asymptotics Erdos142 Filter', 'scoped Topology'] (statement elaborated there); chain file Erdos142.erdos_142.variants.lower.R3.H2.R3.H2	
+Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R2.H1.R1.H2.R1.H1	135461	119398	0.119	34	Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R2.H1.R1.H2.R1.lean,Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R2.H1.R1.lean,Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.lean	chain file Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R2.H1.R1.H2.R1.lean has opens ['Erdos1052.HigherCertificate', 'Erdos1052.PathEnvelope', 'Erdos1052.WeightedFiber'] (statement elabor	
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R2.H1.R1.H3.R2.H2.R1.H1	35476	31272	0.118	5	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R2.H1.R1.H3.R2.lean	chain file Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R2.H1.R1.H3.R2.lean has opens ['OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1 (facts path_bound tail_bound exists_child two_mul_le	
+Erdos142.erdos_142.variants.lower.R3.H2.R3.H1.R2.H2.R1.H4.R31.H2	2211	1951	0.118	2	Erdos142.erdos_142.variants.lower.R3.H2.R3.H1.R2.H2.R1.H4.R31.lean	chain file Erdos142.erdos_142.variants.lower.R3.H2.R3.H1.R2.H2.R1.H4.R31.lean has opens ['Filter Real Finset Erdos142', 'scoped BigOperators'] (statement elaborated there)	
+LennonPittel.lennon_pittel_conjecture.R3.H2.R1.H2.R1.H4	308671	272606	0.117	81	LennonPittel.lennon_pittel_conjecture.R3.H2.R1.H2.R1.lean	ambiguity: Filter.unique exists in Mathlib/core; ambiguity: Filter.unique exists in Mathlib/core; ambiguity: Filter.unique exists in Mathlib/core; ambiguity: Filter.unique exists in Mathlib/core; ambi	
+Green1.green_1.R1.H2	235793	208860	0.114	30	Green1.green_1.R1.lean	chain file Green1.green_1.R1.lean has opens ['AddCircle MeasureTheory', 'Filter Finset', 'Filter MeasureTheory Set'] (statement elaborated there)	
+ChebyshevBias.knapowski_turan_natural_density_false.R1.H3	284111	252968	0.110	15	ChebyshevBias.knapowski_turan_natural_density_false.R1.lean	chain file ChebyshevBias.knapowski_turan_natural_density_false.R1.lean has opens ['Filter Finset MeasureTheory Set', 'scoped Topology Classical'] (statement elaborated there)	
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R2.H1.R1.H4.R2.H2.R1.H1	40152	35948	0.105	5	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R2.H1.R1.H4.R2.lean	chain file Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R2.H1.R1.H4.R2.lean has opens ['OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1 (facts path_bound tail_bound exists_child two_mul_le	
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R2.H1.R1.H2.R2.H1.R1.H1	40819	36615	0.103	5	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R2.H1.R1.H2.R2.lean	chain file Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R2.H1.R1.H2.R2.lean has opens ['OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1 (facts path_bound tail_bound exists_child two_mul_le	
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R3.H2.R1.H1.R1.H1	40845	36641	0.103	5	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R3.H2.R1.lean	chain file Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R3.H2.R1.lean has opens ['OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1 (facts path_bound tail_bound exists_child two_mul_le B_ste	
+Erdos940.erdos_940.variants.large_integers.R1.H2.R1.H1	40453	36370	0.101	4	Erdos940.erdos_940.variants.large_integers.R1.H2.R1.lean	chain file Erdos940.erdos_940.variants.large_integers.R1.H2.R1.lean has opens ['Erdos940QuarticCanonicalKernel Finset Filter', 'Erdos940QuarticPrimeHarmonic Erdos940QuarticCanonicalKernel', 'Erdos940Q	
+Erdos142.erdos_142.variants.lower.R3.H2.R3.H1.R2.H2.R1.H4.R31.H1	2618	2358	0.099	2	Erdos142.erdos_142.variants.lower.R3.H2.R3.H1.R2.H2.R1.H4.R31.lean	chain file Erdos142.erdos_142.variants.lower.R3.H2.R3.H1.R2.H2.R1.H4.R31.lean has opens ['Filter Real Finset Erdos142', 'scoped BigOperators'] (statement elaborated there)	
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R2.H1.R1.H3.R2.H1.R1.H1	43143	38939	0.097	5	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R2.H1.R1.H3.R2.lean	chain file Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R2.H1.R1.H3.R2.lean has opens ['OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1 (facts path_bound tail_bound exists_child two_mul_le	
+Erdos1052.erdos_1052.R2.H1.R3.H1.R2.H3.R1.H3.R1.H2	35734	32254	0.097	9	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R2.H2.R2.H3.R1.H3.R1.H2	35734	32254	0.097	9	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R3.H1.R3.H3.R1.H3.R2.H2	35734	32254	0.097	9	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R2.H1.R2.H3.R1.H3.R1.H2	35734	32254	0.097	9	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R2.H1.R3.H1.R3.H3.R3.H3.R1.H2	35734	32254	0.097	9	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R1.H2.R2.H3.R2.H4.R2.H2	35722	32242	0.097	9	Erdos1052.erdos_1052.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R2.H2.R2.H2	35746	32278	0.097	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1.R2.H2.R1.H2	35770	32302	0.097	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H3.R3.H1.R2.H2	35770	32302	0.097	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H1.R2.H1.R1.H2	35770	32302	0.097	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R2.H2.R2.H2	35758	32290	0.097	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R3.H1.R3.H2	35758	32290	0.097	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R3.H2.R1.H2	35758	32290	0.097	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R2.H1.R2.H4.R1.H2	35746	32278	0.097	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R3.H2.R2.H2	35746	32278	0.097	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R2.H2.R1.H2	35746	32278	0.097	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R2.H2.R1.H1.R1.H2	35746	32278	0.097	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R3.H2.R1.H2	35746	32278	0.097	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R3.H2.R2.H2	35746	32278	0.097	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R3.H1.R2.H2	35746	32278	0.097	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R2.H1.R1.H2	35746	32278	0.097	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H3.R3.H2	35746	32278	0.097	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R3.H3.R2.H2	35746	32278	0.097	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R2.H3.R1.H2	35746	32278	0.097	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R2.H1.R3.H2.R2.H2.R1.H1	29409	26601	0.096	3	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R2.H1.R1.H2.R2.H2.R1.H1	44074	39870	0.095	5	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R2.H1.R1.H2.R2.lean	chain file Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R2.H1.R1.H2.R2.lean has opens ['OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1 (facts path_bound tail_bound exists_child two_mul_le	
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R3.H2.R1.H2.R1.H1	44100	39896	0.095	5	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R3.H2.R1.lean	chain file Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R3.H2.R1.lean has opens ['OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1 (facts path_bound tail_bound exists_child two_mul_le B_ste	
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R2.H1.R1.H4.R2.H1.R1.H1	44867	40663	0.094	5	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R2.H1.R1.H4.R2.lean	chain file Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R2.H1.R1.H4.R2.lean has opens ['OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1 (facts path_bound tail_bound exists_child two_mul_le	
+Erdos1052.erdos_1052.R2.H1.R2.H2.R3.H3.R3.H3.R1.H2	38173	34693	0.091	9	Erdos1052.erdos_1052.R2.lean		
+Erdos1052.erdos_1052.R1.H2.R2.H2.R2.H4.R2.H2	38161	34681	0.091	9	Erdos1052.erdos_1052.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H3.R1.H3.R3.H2	38209	34741	0.091	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R3.H2.R2.H2	38209	34741	0.091	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1.R2.H1.R3.H2	38197	34729	0.091	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R2.H2.R3.H1.R1.H2	38185	34717	0.091	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R2.H2.R3.H4.R2.H2	38185	34717	0.091	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R2.H2.R3.H3.R3.H2	38185	34717	0.091	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R2.H2.R3.H2.R1.H2	38185	34717	0.091	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R2.H1.R3.H4.R2.H2	38185	34717	0.091	9	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+oeis-a282986.R1.H1.R1.H2	6748	6205	0.081	3	oeis-a282986.R1.H1.R1.lean	chain file oeis-a282986.R1.H1.R1.lean has opens ['OMA.S_oeis_a282986'] (statement elaborated there)	
+Erdos142.erdos_142.variants.lower.R3.H2.R2.H1.R1.H1.R3.H2	14087	13028	0.075	2	Erdos142.erdos_142.variants.lower.R3.H2.R2.H1.R1.H1.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.H2.R2.H1.R1.H1.R3.lean has opens ['Filter Real Finset', 'scoped BigOperators NNReal'] (statement elaborated there)	
+Erdos142.erdos_142.variants.lower.R3.H2.R2.H2.R1.H2.R3.H2.R3.H3	12498	11567	0.074	1	Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.lean has opens ['Asymptotics Erdos142 Filter', 'scoped Topology'] (statement elaborated there)	
+Erdos142.erdos_142.variants.lower.R3.H2.R2.H2.R1.H2.R2.H2.R3.H3	12498	11567	0.074	1	Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.lean has opens ['Asymptotics Erdos142 Filter', 'scoped Topology'] (statement elaborated there)	
+Erdos142.erdos_142.variants.lower.R3.H2.R2.H2.R1.H1.R3.H2.R3.H3	12498	11567	0.074	1	Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.lean has opens ['Asymptotics Erdos142 Filter', 'scoped Topology'] (statement elaborated there)	
+Erdos142.erdos_142.variants.lower.R3.H2.R2.H2.R1.H1.R2.H2.R3.H3	12498	11567	0.074	1	Erdos142.erdos_142.variants.lower.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.lean has opens ['Asymptotics Erdos142 Filter', 'scoped Topology'] (statement elaborated there)	
+SumnerUniversalTournamentConjecture.sumner_conjecture.R1.H1	160267	148527	0.073	11	SumnerUniversalTournamentConjecture.sumner_conjecture.R1.lean	chain file SumnerUniversalTournamentConjecture.sumner_conjecture.R1.lean has opens ['SimpleGraph Digraph SumnerUniversalTournamentConjecture'] (statement elaborated there)	
+Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H1.R2.H2.R1.H3	12498	11585	0.073	1	Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H1.R2.lean	chain file Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H1.R2.lean has opens ['Filter Real Finset Erdos142', 'scoped BigOperators'] (statement elaborated there)	
+Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R2.H2.R2.H2.R3.H3	12498	11585	0.073	1	Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R2.H2.R2.lean	chain file Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R2.H2.R2.lean has opens ['Filter Real Finset Erdos142', 'scoped BigOperators'] (statement elaborated there)	
+Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R2.H1.R2.H2.R3.H3	12498	11585	0.073	1	Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R2.H1.R2.lean	chain file Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R2.H1.R2.lean has opens ['Filter Real Finset Erdos142', 'scoped BigOperators'] (statement elaborated there)	
+Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H2.R3.H2.R3.H3	12498	11585	0.073	1	Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H2.R3.lean	chain file Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H2.R3.lean has opens ['Filter Real Finset Erdos142', 'Finset', 'scoped BigOperators'] (statement elaborated there)	
+Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H2.R2.H2.R3.H3	12498	11585	0.073	1	Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H2.R2.lean	chain file Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H2.R2.lean has opens ['Filter Real Finset Erdos142', 'scoped BigOperators'] (statement elaborated there)	
+Erdos142.erdos_142.variants.lower.R1.H2.R2.H1.R1.H2.R2.H1.R2.H2.R1.H3	12510	11603	0.072	1	Erdos142.erdos_142.variants.lower.R1.H2.R2.H1.R1.H2.R2.H1.R2.lean	chain file Erdos142.erdos_142.variants.lower.R1.H2.R2.H1.R1.H2.R2.H1.R2.lean has opens ['Filter Real Finset Erdos142', 'scoped BigOperators'] (statement elaborated there)	
+Erdos142.erdos_142.variants.lower.R1.H2.R2.H1.R1.H2.R1.H1.R2.H2.R1.H3	12510	11603	0.072	1	Erdos142.erdos_142.variants.lower.R1.H2.R2.H1.R1.H2.R1.H1.R2.lean	chain file Erdos142.erdos_142.variants.lower.R1.H2.R2.H1.R1.H2.R1.H1.R2.lean has opens ['Filter Real Finset Erdos142', 'scoped BigOperators'] (statement elaborated there)	
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R3.H2.R1.H2.R1.H2.R2.H1	58635	54431	0.072	5	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R3.H2.R1.lean	chain file Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1.H2.R3.H2.R1.lean has opens ['OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1 (facts path_bound tail_bound exists_child two_mul_le B_ste	
+Erdos101.erdos_101.R3.H2.R4.H1	8730	8108	0.071	3	Erdos101.erdos_101.R3.H2.R4.lean	chain file Erdos101.erdos_101.R3.H2.R4.lean has opens ['EuclideanGeometry', 'scoped Classical'] (statement elaborated there)	
+Erdos1052.erdos_1052.R7.H2.R1.H1	11899	11061	0.070	3	Erdos1052.erdos_1052.R7.H2.R1.lean	chain file Erdos1052.erdos_1052.R7.H2.R1.lean has opens ['Finset', 'scoped BigOperators'] (statement elaborated there)	
+Erdos101.erdos_101.R1.H1.R6.H2.R1.H2.R1.H1	14721	13750	0.066	4	Erdos101.erdos_101.R1.H1.R6.H2.R1.H2.R1.lean,Erdos101.erdos_101.R1.lean	chain file Erdos101.erdos_101.R1.H1.R6.H2.R1.H2.R1.lean has opens ['EuclideanGeometry MvPolynomial', 'scoped Classical'] (statement elaborated there); chain file Erdos101.erdos_101.R1.lean has opens [	
+Erdos101.erdos_101.R1.H1.R2.H2.R2.H2.R2.H2	2889	2699	0.066	1	Erdos101.erdos_101.R1.lean	chain file Erdos101.erdos_101.R1.lean has opens ['EuclideanGeometry MvPolynomial Filter Asymptotics', 'scoped Classical Finset Polynomial'] (statement elaborated there)	
+Erdos142.erdos_142.variants.lower.R1.H2.R1.H1.R1.H2.R3.H2.R2.H1	2533	2369	0.065	1	Erdos142.erdos_142.variants.lower.R1.H2.R1.H1.R1.lean	chain file Erdos142.erdos_142.variants.lower.R1.H2.R1.H1.R1.lean has opens ['Erdos142 Filter Real', 'scoped Topology'] (statement elaborated there)	
+LennonPittel.lennon_pittel_conjecture.R3.H2.R1.H2.R1.H1.R1.H1	310497	290698	0.064	48	LennonPittel.lennon_pittel_conjecture.R3.H2.R1.H2.R1.H1.R1.lean,LennonPittel.lennon_pittel_conjecture.R3.H2.R1.H2.R1.lean	ambiguity: Filter.unique exists in Mathlib/core; ambiguity: Filter.unique exists in Mathlib/core; ambiguity: Filter.unique exists in Mathlib/core; ambiguity: Filter.unique exists in Mathlib/core; ambi	
+LennonPittel.lennon_pittel_conjecture.R3.H2.R1.H2.R1.H1.R1.H2	285815	267627	0.064	36	LennonPittel.lennon_pittel_conjecture.R3.H2.R1.H2.R1.H1.R1.lean	ambiguity: Filter.unique exists in Mathlib/core; ambiguity: Filter.unique exists in Mathlib/core; ambiguity: Filter.unique exists in Mathlib/core; ambiguity: Filter.unique exists in Mathlib/core; ambi	
+Erdos173.erdos_173.R1.H2.R1.H2.R1.H1.R1.H1.R1.H1.R1.H1	35770	33589	0.061	16	Erdos173.erdos_173.R1.H2.R1.H2.R1.H1.R1.H1.R1.lean	chain file Erdos173.erdos_173.R1.H2.R1.H2.R1.H1.R1.H1.R1.lean has opens ['AlgebraicCayley GeneralPosition', 'EuclideanFiveColor EuclideanFiveColor.VectorMeasure EuclideanFiveColor.CommutingSpectral', 	
+Erdos173.erdos_173.R1.H2.R1.H1.R1.H2.R1.H1.R1.H1	35758	33577	0.061	16	Erdos173.erdos_173.R1.H2.R1.H1.R1.H2.R1.H1.R1.lean	chain file Erdos173.erdos_173.R1.H2.R1.H1.R1.H2.R1.H1.R1.lean has opens ['EuclideanFiveColor EuclideanFiveColor.VectorMeasure EuclideanFiveColor.CommutingSpectral', 'Filter Topology', 'MeasureTheory']	
+LennonPittel.lennon_pittel_conjecture.R3.H2.R1.H2.R1.H3.R1.H2	15252	14384	0.057	5	LennonPittel.lennon_pittel_conjecture.R3.H2.R1.H2.R1.H3.R1.lean	chain file LennonPittel.lennon_pittel_conjecture.R3.H2.R1.H2.R1.H3.R1.lean has opens ['Equiv Equiv.Perm', 'Equiv Equiv.Perm Finset StableMarriage', 'Equiv.Perm Finset'] (statement elaborated there)	
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R2.H1.R3.H2.R2.H1	102654	96951	0.056	6	Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean		
+LennonPittel.lennon_pittel_conjecture.R3.H2.R1.H2.R1.H2.R1.H1	340900	322250	0.055	41	LennonPittel.lennon_pittel_conjecture.R3.H2.R1.H2.R1.H2.R1.lean,LennonPittel.lennon_pittel_conjecture.R3.H2.R1.H2.R1.lean	ambiguity: Filter.unique exists in Mathlib/core; ambiguity: Filter.unique exists in Mathlib/core; ambiguity: Filter.unique exists in Mathlib/core; ambiguity: Filter.unique exists in Mathlib/core; ambi	
+Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R2.H1.R2.H2.R2.H1	37308	35268	0.055	3	Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R2.H1.R2.lean	chain file Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R2.H1.R2.lean has opens ['OMA.R_Erdos1052_erdos_1052_R1_H2_R1 hiding H1 H2 main', 'OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H2_R1_H1_R1 hiding 	
+SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.H1.R1.H1	163094	154316	0.054	24	SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.lean	ambiguity: add_self_eq_zero exists in Mathlib/core; chain file SymbolLengthMilnorKTheory.symbol_length_problem.variants.uniform.R1.lean has opens ['MilnorK', 'MilnorK MvPolynomial', 'MvPolynomial'] (s	
+Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R1.H1.R3.H2.R1.H2	10111	9580	0.052	1	Erdos142.erdos_142.variants.lower.R2.lean	chain file Erdos142.erdos_142.variants.lower.R2.lean has opens ['Asymptotics Erdos142 Filter Real', 'scoped Topology'] (statement elaborated there)	
+WrittenOnTheWallII.GraphConjecture189.conjecture189.R2.H2.R1.H2.R1.H4.R1.H3.R1.H1	22590	21445	0.051	1	WrittenOnTheWallII.GraphConjecture189.conjecture189.R2.lean	chain file WrittenOnTheWallII.GraphConjecture189.conjecture189.R2.lean has opens ['SimpleGraph'] (statement elaborated there)	

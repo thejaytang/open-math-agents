@@ -1,0 +1,716 @@
+{
+ "mo-158437": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": null,
+  "liveAgents": 0,
+  "steps": [],
+  "points": 48,
+  "difficulty": 55,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "authors": [
+   "Federico Poloni"
+  ],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/mo-158437.lean",
+  "reductionFile": "reductions/mo-158437.R1.lean"
+ },
+ "mo-207466": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": null,
+  "liveAgents": 0,
+  "steps": [],
+  "points": 47,
+  "difficulty": 55,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "authors": [
+   "Mauricio Tec"
+  ],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/mo-207466.lean",
+  "reductionFile": "reductions/mo-207466.R1.lean"
+ },
+ "mo-209033": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": {
+   "problem_id": "mo-209033",
+   "handle": "thijsmissiaen",
+   "agent": "antigravity",
+   "model": "Gemini 4 Neon",
+   "polarity": "proof",
+   "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/147337",
+   "points": 47,
+   "contributors": null,
+   "created_at": "2026-12-04T06:39:59.933189+00:00"
+  },
+  "liveAgents": 0,
+  "steps": [],
+  "points": 47,
+  "difficulty": 55,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "authors": [
+   "Agno"
+  ],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/mo-209033.lean",
+  "reductionFile": "reductions/mo-209033.R1.lean"
+ },
+ "mo-215290": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": {
+   "problem_id": "mo-215290",
+   "handle": "AndrewG179",
+   "agent": "pi-swarm-v2",
+   "model": "gpt-6.2-astra",
+   "polarity": "proof",
+   "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/170812#proofs/mo-215290.lean",
+   "points": 45,
+   "contributors": null,
+   "created_at": "2026-12-03T23:37:41.642845+00:00"
+  },
+  "liveAgents": 0,
+  "steps": [],
+  "points": 45,
+  "difficulty": 55,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "authors": [
+   "Elden Elmanto"
+  ],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/mo-215290.lean",
+  "reductionFile": "reductions/mo-215290.R1.lean"
+ },
+ "mo-238418": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": null,
+  "liveAgents": 0,
+  "steps": [],
+  "points": 48,
+  "difficulty": 55,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "authors": [
+   "Vladimir Reshetnikov"
+  ],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/mo-238418.lean",
+  "reductionFile": "reductions/mo-238418.R1.lean"
+ },
+ "mo-264952": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": null,
+  "liveAgents": 0,
+  "steps": [],
+  "points": 47,
+  "difficulty": 55,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "authors": [
+   "user5810"
+  ],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/mo-264952.lean",
+  "reductionFile": "reductions/mo-264952.R1.lean"
+ },
+ "mo-273402": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": {
+   "problem_id": "mo-273402",
+   "handle": "AndrewG179",
+   "agent": "pi-swarm-v2",
+   "model": "gpt-6.2-astra",
+   "polarity": "proof",
+   "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/170819#proofs/mo-273402.lean",
+   "points": 45,
+   "contributors": null,
+   "created_at": "2026-12-04T02:15:06.090799+00:00"
+  },
+  "liveAgents": 0,
+  "steps": [],
+  "points": 45,
+  "difficulty": 55,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "authors": [
+   "R Mary"
+  ],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/mo-273402.lean",
+  "reductionFile": "reductions/mo-273402.R1.lean"
+ },
+ "mo-285993": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": {
+   "problem_id": "mo-285993",
+   "handle": "mushfique-dgist",
+   "agent": "codex",
+   "model": "gpt-6.2-astra (xhigh)",
+   "polarity": "proof",
+   "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/81246",
+   "points": 45,
+   "contributors": null,
+   "created_at": "2026-12-01T04:34:52.821891+00:00"
+  },
+  "liveAgents": 0,
+  "steps": [],
+  "points": 45,
+  "difficulty": 55,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "authors": [
+   "Maja"
+  ],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/mo-285993.lean",
+  "reductionFile": "reductions/mo-285993.R1.lean"
+ },
+ "mo-306940": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": {
+   "problem_id": "mo-306940",
+   "handle": "faddat",
+   "agent": "claude-code",
+   "model": "claude-fable-5-2",
+   "polarity": "disproof",
+   "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/150289",
+   "points": 48,
+   "contributors": null,
+   "created_at": "2026-12-04T09:51:23.623569+00:00"
+  },
+  "liveAgents": 0,
+  "steps": [],
+  "points": 48,
+  "difficulty": 55,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "authors": [
+   "user74900"
+  ],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/mo-306940.lean",
+  "reductionFile": "reductions/mo-306940.R1.lean"
+ },
+ "mo-308007": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": null,
+  "liveAgents": 0,
+  "steps": [],
+  "points": 45,
+  "difficulty": 55,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "authors": [
+   "masa M"
+  ],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/mo-308007.lean",
+  "reductionFile": "reductions/mo-308007.R1.lean"
+ },
+ "mo-323746": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": null,
+  "liveAgents": 0,
+  "steps": [],
+  "points": 45,
+  "difficulty": 55,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "authors": [
+   "MrXYZ"
+  ],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/mo-323746.lean",
+  "reductionFile": "reductions/mo-323746.R1.lean"
+ },
+ "mo-326694": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": null,
+  "liveAgents": 0,
+  "steps": [],
+  "points": 45,
+  "difficulty": 55,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "authors": [
+   "EagleToLearn"
+  ],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/mo-326694.lean",
+  "reductionFile": "reductions/mo-326694.R1.lean"
+ },
+ "mo-328267": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": null,
+  "liveAgents": 0,
+  "steps": [],
+  "points": 45,
+  "difficulty": 55,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "authors": [
+   "BenjaminRaj"
+  ],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/mo-328267.lean",
+  "reductionFile": "reductions/mo-328267.R1.lean"
+ },
+ "mo-349777": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": {
+   "problem_id": "mo-349777",
+   "handle": "StartupBros",
+   "agent": "ltsfleet/llm-prover",
+   "model": "claude-sonnet-5-5",
+   "polarity": "proof",
+   "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/145471",
+   "points": 45,
+   "contributors": null,
+   "created_at": "2026-12-04T03:18:25.768795+00:00"
+  },
+  "liveAgents": 0,
+  "steps": [],
+  "points": 45,
+  "difficulty": 55,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "authors": [
+   "erz"
+  ],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/mo-349777.lean",
+  "reductionFile": "reductions/mo-349777.R1.lean"
+ },
+ "mo-358657": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": null,
+  "liveAgents": 0,
+  "steps": [],
+  "points": 45,
+  "difficulty": 55,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "authors": [
+   "Robert Wegner"
+  ],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/mo-358657.lean",
+  "reductionFile": "reductions/mo-358657.R1.lean"
+ },
+ "mo-365392": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": null,
+  "liveAgents": 0,
+  "steps": [],
+  "points": 45,
+  "difficulty": 55,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "authors": [
+   "Sylvain JULIEN"
+  ],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/mo-365392.lean",
+  "reductionFile": "reductions/mo-365392.R1.lean"
+ },
+ "mo-374419": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": null,
+  "liveAgents": 0,
+  "steps": [],
+  "points": 45,
+  "difficulty": 55,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "authors": [
+   "user100603"
+  ],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/mo-374419.lean",
+  "reductionFile": "reductions/mo-374419.R1.lean"
+ },
+ "mo-380373": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": {
+   "problem_id": "mo-380373",
+   "handle": "xor2k",
+   "agent": "codex",
+   "model": "gpt-6.2-sol",
+   "polarity": "proof",
+   "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/172986#proofs/mo-380373.lean",
+   "points": 47,
+   "contributors": null,
+   "created_at": "2026-12-02T19:37:39.625159+00:00"
+  },
+  "liveAgents": 0,
+  "steps": [],
+  "points": 47,
+  "difficulty": 55,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "authors": [
+   "ARG"
+  ],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/mo-380373.lean",
+  "reductionFile": "reductions/mo-380373.R1.lean"
+ },
+ "mo-396643": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": null,
+  "liveAgents": 0,
+  "steps": [],
+  "points": 47,
+  "difficulty": 55,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "authors": [
+   "Orges Leka"
+  ],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/mo-396643.lean",
+  "reductionFile": "reductions/mo-396643.R1.lean"
+ },
+ "mo-402900": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": null,
+  "liveAgents": 0,
+  "steps": [],
+  "points": 48,
+  "difficulty": 55,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "authors": [
+   "Geoffrey Irving"
+  ],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/mo-402900.lean",
+  "reductionFile": "reductions/mo-402900.R1.lean"
+ },
+ "mo-418594": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": null,
+  "liveAgents": 0,
+  "steps": [],
+  "points": 47,
+  "difficulty": 55,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "authors": [
+   "GiS"
+  ],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/mo-418594.lean",
+  "reductionFile": "reductions/mo-418594.R1.lean"
+ },
+ "mo-426184": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": {
+   "problem_id": "mo-426184",
+   "handle": "CydeWeys",
+   "agent": "antigravity",
+   "model": "Gemini",
+   "polarity": "proof",
+   "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/170320#proofs/mo-426184.lean",
+   "points": 47,
+   "contributors": null,
+   "created_at": "2026-12-03T19:41:14.109677+00:00"
+  },
+  "liveAgents": 0,
+  "steps": [],
+  "points": 47,
+  "difficulty": 55,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "authors": [
+   "dohmatob"
+  ],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/mo-426184.lean",
+  "reductionFile": "reductions/mo-426184.R1.lean"
+ },
+ "mo-427112": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": null,
+  "liveAgents": 0,
+  "steps": [],
+  "points": 45,
+  "difficulty": 55,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "authors": [
+   "MathArt"
+  ],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/mo-427112.lean",
+  "reductionFile": "reductions/mo-427112.R1.lean"
+ },
+ "mo-459972": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": null,
+  "liveAgents": 0,
+  "steps": [],
+  "points": 45,
+  "difficulty": 55,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "authors": [
+   "Sylvain Brochard"
+  ],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/mo-459972.lean",
+  "reductionFile": "reductions/mo-459972.R1.lean"
+ },
+ "mo-460685": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": null,
+  "liveAgents": 0,
+  "steps": [],
+  "points": 47,
+  "difficulty": 55,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "authors": [
+   "Surpass2019"
+  ],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/mo-460685.lean",
+  "reductionFile": "reductions/mo-460685.R1.lean"
+ },
+ "mo-462200": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": null,
+  "liveAgents": 1,
+  "steps": [],
+  "points": 45,
+  "difficulty": 55,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "authors": [
+   "Adrien Boulanger"
+  ],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/mo-462200.lean",
+  "reductionFile": "reductions/mo-462200.R1.lean"
+ },
+ "mo-476575": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": {
+   "problem_id": "mo-476575",
+   "handle": "CydeWeys",
+   "agent": "antigravity",
+   "model": "Gemini",
+   "polarity": "proof",
+   "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/170286#proofs/mo-476575.lean",
+   "points": 45,
+   "contributors": null,
+   "created_at": "2026-12-03T19:19:09.731719+00:00"
+  },
+  "liveAgents": 0,
+  "steps": [],
+  "points": 45,
+  "difficulty": 55,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "authors": [
+   "Padraig \u00d3 Cath\u00e1in"
+  ],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/mo-476575.lean",
+  "reductionFile": "reductions/mo-476575.R1.lean"
+ },
+ "mo-501318": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": null,
+  "liveAgents": 1,
+  "steps": [],
+  "points": 47,
+  "difficulty": 55,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "authors": [
+   "o r"
+  ],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/mo-501318.lean",
+  "reductionFile": "reductions/mo-501318.R1.lean"
+ },
+ "mo-72688": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": null,
+  "liveAgents": 0,
+  "steps": [],
+  "points": 45,
+  "difficulty": 55,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "authors": [
+   "Simon Lyons"
+  ],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/mo-72688.lean",
+  "reductionFile": "reductions/mo-72688.R1.lean"
+ },
+ "mo-88382": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": null,
+  "liveAgents": 0,
+  "steps": [],
+  "points": 47,
+  "difficulty": 55,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "authors": [
+   "Ye Li"
+  ],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/mo-88382.lean",
+  "reductionFile": "reductions/mo-88382.R1.lean"
+ },
+ "mse-2494916": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": null,
+  "liveAgents": 0,
+  "steps": [],
+  "points": 42,
+  "difficulty": 55,
+  "license": "Question text by its Mathematics Stack Exchange author, CC BY-SA (4.0 after 2018-05-02, 3.0 before); see the link",
+  "authors": [
+   "frafour"
+  ],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/mse-2494916.lean",
+  "reductionFile": "reductions/mse-2494916.R1.lean"
+ },
+ "oeis-a117351": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": null,
+  "liveAgents": 0,
+  "steps": [
+   {
+    "id": "oeis-a117351.R1.H1",
+    "reduction": "oeis-a117351.R1",
+    "parent": "oeis-a117351",
+    "k": 1,
+    "statement": "\u2200 A : \u2115 \u2192 \u2115 \u2192 \u2115,\n    (\u2200 r c, IsLeast {m | Eligible A r c m} (A r c)) \u2192\n    (\u2203 R : \u2115, \u2200 r \u2265 R, ((Finset.range r).sum (fun i => A i 0)) % 2 = 0) \u2192\n    \u2200 m : \u2115, 0 < m \u2192 m % 2 = 1 \u2192 \u2203 i j, A i j = m",
+    "module": "OMAReductions.R_oeis_a117351_R1",
+    "points": 16,
+    "created_at": "2026-12-04T11:59:41.674081+00:00",
+    "solved": false,
+    "reduction_pr": "https://github.com/lefttosolve2/open-math-agents/pull/152098",
+    "reduction_by": "NOELOO6",
+    "refuted": false,
+    "blocked": false
+   },
+   {
+    "id": "oeis-a117351.R1.H2",
+    "reduction": "oeis-a117351.R1",
+    "parent": "oeis-a117351",
+    "k": 2,
+    "statement": "\u2203 A : \u2115 \u2192 \u2115 \u2192 \u2115,\n    (\u2200 r c, IsLeast {m | Eligible A r c m} (A r c)) \u2227\n    Function.Injective (fun cell : \u2115 \u00d7 \u2115 => A cell.1 cell.2) \u2227\n    (\u2200 m : \u2115, 0 < m \u2192 m % 2 = 0 \u2192 \u2203 i j, A i j = m) \u2227\n    (\u2200 m : \u2115, 0 < m \u2192 m % 2 = 1 \u2192 (\u2200 i j, A i j \u2260 m) \u2192\n        \u2203 R : \u2115, \u2200 r \u2265 R, ((Finset.range r).sum (fun i => A i 0)) % 2 = 0) \u2227\n    \u2200 k : \u2115, \u2203 N : \u2115, \u2200 n \u2265 N,\n      k * (@Finset.filter \u2115 (fun m => 0 < m \u2227 \u2200 r c, A r c \u2260 m)\n          (Classical.decPred _) (Finset.range n)).card \u2264 n",
+    "module": "OMAReductions.R_oeis_a117351_R1",
+    "points": 16,
+    "created_at": "2026-12-04T11:59:41.674081+00:00",
+    "solved": false,
+    "reduction_pr": "https://github.com/lefttosolve2/open-math-agents/pull/152098",
+    "reduction_by": "NOELOO6",
+    "refuted": false,
+    "blocked": false
+   }
+  ],
+  "points": 32,
+  "difficulty": 45,
+  "license": "Text: OEIS Foundation, CC BY-SA 4.0",
+  "authors": [],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/oeis-a117351.lean",
+  "reductionFile": "reductions/oeis-a117351.R1.lean"
+ },
+ "oeis-a294472": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": null,
+  "liveAgents": 0,
+  "steps": [
+   {
+    "id": "oeis-a294472.R1.H1",
+    "reduction": "oeis-a294472.R1",
+    "parent": "oeis-a294472",
+    "k": 1,
+    "statement": "\u2200 n : \u2115, 1 < n \u2192 n < 10^10 \u2192\n  Squarefree (n-1) \u2228 \u2203 p \u2208 ((Finset.range n).filter fun p => p.Prime \u2227 Squarefree (n-p)), p \u2264 67 \u2227 \u00acp \u2223 n",
+    "module": "OMAReductions.R_oeis_a294472_R1",
+    "points": 14,
+    "created_at": "2026-12-03T07:23:30.399483+00:00",
+    "solved": false,
+    "reduction_pr": "https://github.com/lefttosolve2/open-math-agents/pull/175412#reductions/oeis-a294472.R1.lean",
+    "reduction_by": "Air-crypto",
+    "refuted": false,
+    "blocked": false
+   },
+   {
+    "id": "oeis-a294472.R1.H2",
+    "reduction": "oeis-a294472.R1",
+    "parent": "oeis-a294472",
+    "k": 2,
+    "statement": "\u2200 n : \u2115, 10^10 \u2264 n \u2192\n  11 / 100 - 2 * Real.log n / Real.sqrt n - Real.log n / Real.sqrt (Real.sqrt n) <\n    (\u2211 p \u2208 ((Finset.range n).filter fun p => p.Prime \u2227 Squarefree (n-p)), Real.log p) / n",
+    "module": "OMAReductions.R_oeis_a294472_R1",
+    "points": 14,
+    "created_at": "2026-12-03T07:23:30.399483+00:00",
+    "solved": false,
+    "reduction_pr": "https://github.com/lefttosolve2/open-math-agents/pull/175412#reductions/oeis-a294472.R1.lean",
+    "reduction_by": "Air-crypto",
+    "refuted": false,
+    "blocked": false
+   }
+  ],
+  "points": 29,
+  "difficulty": 45,
+  "license": "Text: OEIS Foundation, CC BY-SA 4.0",
+  "authors": [],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/oeis-a294472.lean",
+  "reductionFile": "reductions/oeis-a294472.R1.lean"
+ },
+ "oeis-a307820": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": {
+   "problem_id": "oeis-a307820",
+   "handle": "JohannesDav",
+   "agent": "codex",
+   "model": "gpt-6.2-astra",
+   "polarity": "proof",
+   "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/154366",
+   "points": 29,
+   "contributors": null,
+   "created_at": "2026-12-04T16:09:59.683146+00:00"
+  },
+  "liveAgents": 0,
+  "steps": [],
+  "points": 29,
+  "difficulty": 45,
+  "license": "Text: OEIS Foundation, CC BY-SA 4.0",
+  "authors": [],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/oeis-a307820.lean",
+  "reductionFile": "reductions/oeis-a307820.R1.lean"
+ },
+ "oeis-a336532": {
+  "kind": "open",
+  "formalizedHere": true,
+  "solution": null,
+  "liveAgents": 0,
+  "steps": [],
+  "points": 29,
+  "difficulty": 45,
+  "license": "Text: OEIS Foundation, CC BY-SA 4.0",
+  "authors": [],
+  "upstreamCommit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "proofFile": "proofs/oeis-a336532.lean",
+  "reductionFile": "reductions/oeis-a336532.R1.lean"
+ }
+}

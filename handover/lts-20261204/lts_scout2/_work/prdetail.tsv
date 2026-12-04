@@ -1,0 +1,24 @@
+167016	OPEN	2026-12-01T12:32:22Z	xor2k		1	proofs/oeis-a093328.R1.H2.R1.H1.lean
+192794	OPEN	2026-12-04T16:53:24Z	eraZnus		2	proofs/oeis-a023887.R1.H2.R1.H2.R1.H1.R1.H1.lean proofs/oeis-a023887.R1.H2.R1.H2.R1.H2.R1.H1.lean
+192837	OPEN	2026-12-04T17:13:28Z	timlantin		12	proofs/Erdos396.erdos_396.R1.H2.R4.H3.R1.H2.R3.H1.lean proofs/Erdos51.erdos_51.R1.H2.R1.H1.lean proofs/Gilbreath.gilbreath_conjecture.R1.H2.R1.H1.lean
+155262	OPEN	2026-11-30T13:08:17Z	ehsanmok		1	proofs/mo-235733.R1.H2.lean
+157495	OPEN	2026-11-30T14:29:19Z	faddat		1	proofs/oeis-a002981.R1.H1.lean
+90046	CLOSED	2026-11-29T12:36:42Z	julianibarz	filed-early	1	proofs/oeis-a002981.R1.H1.lean
+174742	CLOSED	2026-12-01T22:06:23Z	aribradshaw		1	proofs/oeis-a002981.R1.H1.lean
+189989	OPEN	2026-12-04T04:29:04Z	Value-DD		1	proofs/oeis-a087564.R1.H2.lean
+144757	CLOSED	2026-11-30T08:13:49Z	joaonevess		1	proofs/oeis-a087564.R1.H2.lean
+171069	OPEN	2026-12-01T15:58:06Z	shakayami		1	proofs/mo-207236.R1.H1.lean
+101827	CLOSED	2026-11-29T15:34:00Z	shakayami		1	proofs/mo-207236.R1.H1.lean
+191583	OPEN	2026-12-04T08:55:16Z	PythonProgrammer77		2	proofs/Erdos393.erdos_393.R1.H2.R1.H1.lean
+183275	OPEN	2026-12-02T10:52:52Z	vince-gonzalez		1	proofs/Erdos470.erdos_470.parts.i.R2.H2.R3.H1.lean
+183122	OPEN	2026-12-02T10:24:46Z	vadimloginov		6	proofs/Erdos213.erdos_213.R1.H2.R1.H1.lean proofs/Erdos470.erdos_470.parts.i.R2.H2.R3.H1.lean proofs/mo-253899.R1.H3.lean
+183221	OPEN	2026-12-02T10:45:47Z	animeinc		10	proofs/Erdos470.erdos_470.parts.i.R1.H1.R1.H1.lean proofs/Erdos470.erdos_470.parts.i.R2.H2.R1.H2.R1.H1.lean proofs/Erdos470.erdos_470.parts.i.R2.H2.R2.H2.R1.H1.lean
+188099	OPEN	2026-12-03T21:37:02Z	faddat		5	proofs/arxiv-2205.03760.lean proofs/mo-470935.lean proofs/mo-488172.lean
+188380	OPEN	2026-12-03T23:25:30Z	timlantin		4	proofs/oeis-a253647.R1.H1.lean proofs/oeis-a261306.R1.H1.lean proofs/oeis-a343950.R1.H1.lean
+cannot iterate over: null
+183072	OPEN	2026-12-02T10:12:56Z	xor2k		1	proofs/oeis-a214922.R1.H2.lean
+192685	OPEN	2026-12-04T16:07:56Z	IgorShishkin12		1	proofs/RiemannZetaMoments.moment_isEquiv-115.R1.H2.lean
+179219	OPEN	2026-12-02T04:28:15Z	faddat		1	proofs/RiemannZetaMoments.moment_isEquiv-115.R1.H2.lean
+128082	OPEN	2026-11-30T00:48:04Z	ehsanmok		1	proofs/RiemannZetaMoments.moment_isEquiv-115.R1.H2.lean
+156105	OPEN	2026-11-30T13:34:26Z	gvisniuc		1	proofs/WeierstrassCurve.Affine.Rat.weakBSD.R3.H3.R2.H3.R1.H1.R1.H2.lean
+155957	OPEN	2026-11-30T13:29:09Z	goncalomsdias		1	proofs/WeierstrassCurve.Affine.Rat.weakBSD.R3.H3.R2.H3.R1.H1.R1.H2.lean

@@ -1,0 +1,178 @@
+[
+ {
+  "pid": "Erdos142.erdos_142.variants.lower.R42.H3",
+  "lemma": "OMA.R_Erdos142_erdos_142_variants_lower_R42.two_littleO",
+  "loc": "reductions/Erdos142.erdos_142.variants.lower.R42.lean:349",
+  "decl": "lemma two_littleO :",
+  "private": false,
+  "L0": 1653,
+  "L1": 182,
+  "ratio": 0.89,
+  "ok": true
+ },
+ {
+  "pid": "Erdos101.erdos_101.R1.H2.R1.H1.R3.H2.R3.H3.R2.H2",
+  "lemma": "OMA.R_Erdos101_erdos_101_R1.four_lines_finite",
+  "loc": "reductions/Erdos101.erdos_101.R1.lean:48",
+  "decl": "lemma four_lines_finite (S : Finset ℝ²) :",
+  "private": false,
+  "L0": 348,
+  "L1": 188,
+  "ratio": 0.46,
+  "ok": true
+ },
+ {
+  "pid": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H1.R1.H2.R3.H1",
+  "lemma": "OMA.R_Erdos101_erdos_101_R1.four_lines_finite",
+  "loc": "reductions/Erdos101.erdos_101.R1.lean:48",
+  "decl": "lemma four_lines_finite (S : Finset ℝ²) :",
+  "private": false,
+  "L0": 348,
+  "L1": 188,
+  "ratio": 0.46,
+  "ok": true
+ },
+ {
+  "pid": "Erdos1132.erdos_1132.parts.i.R1.H2",
+  "lemma": "OMA.R_Erdos1132_erdos_1132_parts_i_R1.baire_extract",
+  "loc": "reductions/Erdos1132.erdos_1132.parts.i.R1.lean:60",
+  "decl": "lemma baire_extract (f : ℕ → ℝ → ℝ) (hfcont : ∀ n : ℕ, Continuous (f n))",
+  "private": false,
+  "L0": 883,
+  "L1": 166,
+  "ratio": 0.812,
+  "ok": true
+ },
+ {
+  "pid": "Erdos101.erdos_101.R1.H2.R2.H2.R2.H2.R1.H3.R3.H2.R1.H2",
+  "lemma": "OMA.R_Erdos101_erdos_101_R1.pair_bound",
+  "loc": "reductions/Erdos101.erdos_101.R1.lean:102",
+  "decl": "lemma pair_bound {S : Finset ℝ²} {A : Finset (AffineSubspace ℝ ℝ²)}",
+  "private": false,
+  "L0": 2594,
+  "L1": 194,
+  "ratio": 0.925,
+  "ok": true
+ },
+ {
+  "pid": "Erdos101.erdos_101.R1.H2.R2.H2.R2.H2.R1.H3.R2.H3.R1.H2",
+  "lemma": "OMA.R_Erdos101_erdos_101_R1.pair_bound",
+  "loc": "reductions/Erdos101.erdos_101.R1.lean:102",
+  "decl": "lemma pair_bound {S : Finset ℝ²} {A : Finset (AffineSubspace ℝ ℝ²)}",
+  "private": false,
+  "L0": 2594,
+  "L1": 194,
+  "ratio": 0.925,
+  "ok": true
+ },
+ {
+  "pid": "Erdos101.erdos_101.R1.H2.R2.H2.R2.H2.R1.H3.R1.H3.R3.H2",
+  "lemma": "OMA.R_Erdos101_erdos_101_R1.pair_bound",
+  "loc": "reductions/Erdos101.erdos_101.R1.lean:102",
+  "decl": "lemma pair_bound {S : Finset ℝ²} {A : Finset (AffineSubspace ℝ ℝ²)}",
+  "private": false,
+  "L0": 2594,
+  "L1": 194,
+  "ratio": 0.925,
+  "ok": true
+ },
+ {
+  "pid": "Erdos101.erdos_101.R1.H2.R2.H2.R2.H2.R4.H2.R1.H2",
+  "lemma": "OMA.R_Erdos101_erdos_101_R1.pair_bound",
+  "loc": "reductions/Erdos101.erdos_101.R1.lean:102",
+  "decl": "lemma pair_bound {S : Finset ℝ²} {A : Finset (AffineSubspace ℝ ℝ²)}",
+  "private": false,
+  "L0": 2582,
+  "L1": 182,
+  "ratio": 0.93,
+  "ok": true
+ },
+ {
+  "pid": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H1.R1.H2.R3.H3",
+  "lemma": "OMA.R_Erdos101_erdos_101_R1.pair_bound",
+  "loc": "reductions/Erdos101.erdos_101.R1.lean:102",
+  "decl": "lemma pair_bound {S : Finset ℝ²} {A : Finset (AffineSubspace ℝ ℝ²)}",
+  "private": false,
+  "L0": 1869,
+  "L1": 191,
+  "ratio": 0.898,
+  "ok": true
+ },
+ {
+  "pid": "Erdos101.erdos_101.R1.H1.R2.H2.R3.H4.R3.H2",
+  "lemma": "OMA.R_Erdos101_erdos_101_R1.pair_bound",
+  "loc": "reductions/Erdos101.erdos_101.R1.lean:102",
+  "decl": "lemma pair_bound {S : Finset ℝ²} {A : Finset (AffineSubspace ℝ ℝ²)}",
+  "private": false,
+  "L0": 1122,
+  "L1": 179,
+  "ratio": 0.84,
+  "ok": true
+ },
+ {
+  "pid": "Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R4.H2.R1.H2.R2.H2.R1.H1",
+  "lemma": "OMA.R_Erdos142_erdos_142_variants_lower_R1_H2_R3_H1_R4_H2_R1_H2_R2_H2_R1.second_moment",
+  "loc": "reductions/Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R4.H2.R1.H2.R2.H2.R1.lean:80",
+  "decl": "theorem second_moment (K M : ℕ) (T : Finset ℕ) (hT : T ⊆ Icc 1 K) (hm : 0 < M) :",
+  "private": false,
+  "L0": 1243,
+  "L1": 271,
+  "ratio": 0.782,
+  "ok": true
+ },
+ {
+  "pid": "InscribedSquare.inscribed_square_problem.R1.H1",
+  "lemma": "OMA.R_InscribedSquare_inscribed_square_problem_R1.positive_area_overlap",
+  "loc": "reductions/InscribedSquare.inscribed_square_problem.R1.lean:52",
+  "decl": "theorem positive_area_overlap (K : Set ℝ²) (hK : IsCompact K) (hm : 0 < volume K) :",
+  "private": false,
+  "L0": 1773,
+  "L1": 210,
+  "ratio": 0.882,
+  "ok": true
+ },
+ {
+  "pid": "Erdos1052.erdos_1052.R3.H2.R2.H2.R3.H3.R1.H1",
+  "lemma": "OMA.R_Erdos1052_erdos_1052_R3_H2_R2.ucnt1052_formula",
+  "loc": "reductions/Erdos1052.erdos_1052.R3.H2.R2.lean:165",
+  "decl": "theorem ucnt1052_formula (n : ℕ) (h : Erdos1052.IsUnitaryPerfect n) :",
+  "private": false,
+  "L0": 4780,
+  "L1": 187,
+  "ratio": 0.961,
+  "ok": true
+ },
+ {
+  "pid": "Erdos141.erdos_141.R1.H2.R1.H2",
+  "lemma": "OMA.R_Erdos141_erdos_141_R1.cpap",
+  "loc": "reductions/Erdos141.erdos_141.R1.lean:68",
+  "decl": "lemma cpap {p d k : ℕ} (hd : 0 < d) (hprime : ∀ n < k, (p + n * d).Prime)",
+  "private": false,
+  "L0": 1872,
+  "L1": 139,
+  "ratio": 0.926,
+  "ok": true
+ },
+ {
+  "pid": "Arxiv.1601.03081.crystals_components_unique.R1.H2.R1.H1",
+  "lemma": "OMA.R_Arxiv_1601_03081_crystals_components_unique_R1_H2_R1.normalized_shared_divisor",
+  "loc": "reductions/Arxiv.1601.03081.crystals_components_unique.R1.H2.R1.lean:19",
+  "decl": "theorem normalized_shared_divisor {a b c d : ℕ}",
+  "private": false,
+  "L0": 794,
+  "L1": 242,
+  "ratio": 0.695,
+  "ok": true
+ },
+ {
+  "pid": "Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R3.H1.R3.H2.R1.H1.R1.H1",
+  "lemma": "OMA.R_Erdos142_erdos_142_variants_lower_R2_H1_R1_H2_R2_H1_R3_H1_R3_H2_R1_H1_R1.ternary_lift",
+  "loc": "reductions/Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R3.H1.R3.H2.R1.H1.R1.lean:34",
+  "decl": "theorem ternary_lift (n : ℕ) : 2 * r 3 n ≤ r 3 (3 * n) := by",
+  "private": false,
+  "L0": 301,
+  "L1": 288,
+  "ratio": 0.043,
+  "ok": false
+ }
+]

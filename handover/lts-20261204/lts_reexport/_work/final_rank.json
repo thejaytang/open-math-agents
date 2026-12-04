@@ -1,0 +1,553 @@
+[
+ {
+  "pid": "Erdos141.erdos_141.R1.H2.R1.H2",
+  "cls": "A",
+  "L0": 1872,
+  "L1": 139,
+  "ratio": 0.9257478632478633,
+  "p": 0.92,
+  "score": 0.8516880341880343,
+  "dep": "`cpap` (Erdos141.erdos_141.R1.lean:68)",
+  "comp": [
+   [
+    38957,
+    "jacksundaynature",
+    1366
+   ]
+  ],
+  "status": "ok",
+  "mentions": 1,
+  "best_comp": 1366
+ },
+ {
+  "pid": "InscribedSquare.inscribed_square_problem.R1.H1",
+  "cls": "A",
+  "L0": 1773,
+  "L1": 210,
+  "ratio": 0.8815566835871405,
+  "p": 0.93,
+  "score": 0.8198477157360406,
+  "dep": "`positive_area_overlap` (InscribedSquare.inscribed_square_problem.R1.lean:52)",
+  "comp": [],
+  "status": "ok",
+  "mentions": 4,
+  "best_comp": null
+ },
+ {
+  "pid": "Erdos101.erdos_101.R1.H2.R2.H2.R2.H2.R4.H2.R1.H2",
+  "cls": "A",
+  "L0": 2582,
+  "L1": 182,
+  "ratio": 0.9295120061967467,
+  "p": 0.88,
+  "score": 0.8179705654531371,
+  "dep": "`pair_bound` (Erdos101.erdos_101.R1.lean:102)",
+  "comp": [
+   [
+    114075,
+    "josusanmartin",
+    2162
+   ]
+  ],
+  "status": "ok",
+  "mentions": 3,
+  "best_comp": 2162
+ },
+ {
+  "pid": "Erdos1052.erdos_1052.R1.H2.R3.H2.R2.H3.R2.H1",
+  "cls": "B",
+  "L0": 4896,
+  "L1": 200,
+  "ratio": 0.9591503267973857,
+  "p": 0.85,
+  "score": 0.8152777777777778,
+  "dep": "删 14 个逐字副本 → 用 Erdos1052.erdos_1052.R1.lean 第 44–266 行的公开版",
+  "comp": [],
+  "status": "ok",
+  "mentions": 504,
+  "best_comp": null
+ },
+ {
+  "pid": "Erdos101.erdos_101.R1.H2.R2.H2.R2.H2.R1.H3.R3.H2.R1.H2",
+  "cls": "A",
+  "L0": 2594,
+  "L1": 194,
+  "ratio": 0.9252120277563608,
+  "p": 0.88,
+  "score": 0.8141865844255975,
+  "dep": "`pair_bound` (Erdos101.erdos_101.R1.lean:102)",
+  "comp": [
+   [
+    128714,
+    "BerndAureliusBelmont",
+    1903
+   ]
+  ],
+  "status": "ok",
+  "mentions": 19,
+  "best_comp": 1903
+ },
+ {
+  "pid": "Erdos101.erdos_101.R1.H2.R2.H2.R2.H2.R1.H3.R1.H3.R3.H2",
+  "cls": "A",
+  "L0": 2594,
+  "L1": 194,
+  "ratio": 0.9252120277563608,
+  "p": 0.88,
+  "score": 0.8141865844255975,
+  "dep": "`pair_bound` (Erdos101.erdos_101.R1.lean:102)",
+  "comp": [
+   [
+    180613,
+    "uwe-schwarz",
+    1638
+   ]
+  ],
+  "status": "ok",
+  "mentions": 2,
+  "best_comp": 1638
+ },
+ {
+  "pid": "Erdos101.erdos_101.R1.H2.R2.H2.R2.H2.R1.H3.R2.H3.R1.H2",
+  "cls": "A",
+  "L0": 2594,
+  "L1": 194,
+  "ratio": 0.9252120277563608,
+  "p": 0.88,
+  "score": 0.8141865844255975,
+  "dep": "`pair_bound` (Erdos101.erdos_101.R1.lean:102)",
+  "comp": [],
+  "status": "ok",
+  "mentions": 1,
+  "best_comp": null
+ },
+ {
+  "pid": "Erdos875.erdos_875.variants.deshouillers_freiman.R1.H2.R1.H1.R1.H2",
+  "cls": "B",
+  "L0": 2858,
+  "L1": 279,
+  "ratio": 0.9023792862141358,
+  "p": 0.9,
+  "score": 0.8121413575927222,
+  "dep": "删 1 个逐字副本 → 用 Erdos875.erdos_875.variants.deshouillers_freiman.R1.lean 第 100–100 行的公开版",
+  "comp": [
+   [
+    39460,
+    "jacksundaynature",
+    2584
+   ],
+   [
+    192361,
+    "Majoranaaaa",
+    328
+   ]
+  ],
+  "status": "ok",
+  "mentions": 3,
+  "best_comp": 328
+ },
+ {
+  "pid": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H1.R2.H2",
+  "cls": "B",
+  "L0": 4941,
+  "L1": 229,
+  "ratio": 0.9536531066585712,
+  "p": 0.85,
+  "score": 0.8106051406597855,
+  "dep": "删 14 个逐字副本 → 用 Erdos1052.erdos_1052.R2.H2.R1.lean 第 95–217 行的公开版",
+  "comp": [
+   [
+    127886,
+    "TLCSglobal",
+    7149
+   ],
+   [
+    125508,
+    "rterzini",
+    22095
+   ]
+  ],
+  "status": "ok",
+  "mentions": 134,
+  "best_comp": 7149
+ },
+ {
+  "pid": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H1.R1.H2.R3.H3",
+  "cls": "A",
+  "L0": 1869,
+  "L1": 191,
+  "ratio": 0.8978063135366506,
+  "p": 0.9,
+  "score": 0.8080256821829855,
+  "dep": "`pair_bound` (Erdos101.erdos_101.R1.lean:102)",
+  "comp": [],
+  "status": "ok",
+  "mentions": 28,
+  "best_comp": null
+ },
+ {
+  "pid": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H1.R3.H1.R1.H3",
+  "cls": "B",
+  "L0": 4647,
+  "L1": 309,
+  "ratio": 0.9335054874112331,
+  "p": 0.85,
+  "score": 0.7934796642995481,
+  "dep": "删 12 个逐字副本 → 用 Erdos1052.erdos_1052.R2.H2.R1.lean 第 95–201 行的公开版",
+  "comp": [
+   [
+    125368,
+    "rterzini",
+    22095
+   ]
+  ],
+  "status": "ok",
+  "mentions": 50,
+  "best_comp": 22095
+ },
+ {
+  "pid": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H1.R1.H1.R3.H1.R3.H2.R2.H1",
+  "cls": "B",
+  "L0": 4841,
+  "L1": 532,
+  "ratio": 0.8901053501342697,
+  "p": 0.85,
+  "score": 0.7565895476141292,
+  "dep": "删 12 个逐字副本 → 用 Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean 第 76–180 行的公开版",
+  "comp": [
+   [
+    76228,
+    "dogaozden",
+    4527
+   ]
+  ],
+  "status": "ok",
+  "mentions": 1,
+  "best_comp": 4527
+ },
+ {
+  "pid": "Erdos101.erdos_101.R1.H1.R2.H2.R3.H4.R3.H2",
+  "cls": "A",
+  "L0": 1122,
+  "L1": 179,
+  "ratio": 0.8404634581105169,
+  "p": 0.9,
+  "score": 0.7564171122994653,
+  "dep": "`pair_bound` (Erdos101.erdos_101.R1.lean:102)",
+  "comp": [
+   [
+    68248,
+    "DPS0340",
+    7271
+   ],
+   [
+    61183,
+    "b-ionut-r",
+    1863
+   ]
+  ],
+  "status": "ok",
+  "mentions": 33,
+  "best_comp": 1863
+ },
+ {
+  "pid": "Erdos1132.erdos_1132.parts.i.R1.H2",
+  "cls": "A",
+  "L0": 883,
+  "L1": 166,
+  "ratio": 0.812004530011325,
+  "p": 0.93,
+  "score": 0.7551642129105323,
+  "dep": "`baire_extract` (Erdos1132.erdos_1132.parts.i.R1.lean:60)",
+  "comp": [
+   [
+    31874,
+    "luciusacarr",
+    682
+   ]
+  ],
+  "status": "ok",
+  "mentions": 1,
+  "best_comp": 682
+ },
+ {
+  "pid": "Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R4.H2.R1.H2.R2.H2.R1.H1",
+  "cls": "A",
+  "L0": 1243,
+  "L1": 271,
+  "ratio": 0.7819790828640386,
+  "p": 0.93,
+  "score": 0.7272405470635559,
+  "dep": "`second_moment` (Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R4.H2.R1.H2.R2.H2.R1.lean:80)",
+  "comp": [
+   [
+    100127,
+    "rodolfoquint",
+    852
+   ],
+   [
+    98142,
+    "cristian-frunze",
+    947
+   ],
+   [
+    82253,
+    "HomelessNoodles",
+    1047
+   ],
+   [
+    190266,
+    "acc0mplish",
+    857
+   ]
+  ],
+  "status": "ok",
+  "mentions": 9,
+  "best_comp": 852
+ },
+ {
+  "pid": "Erdos1052.erdos_1052.R1.H2.R3.H2.R3.H3.R1.H2.R3.H1",
+  "cls": "B",
+  "L0": 5484,
+  "L1": 946,
+  "ratio": 0.8274981765134938,
+  "p": 0.82,
+  "score": 0.6785485047410649,
+  "dep": "删 13 个逐字副本 → 用 Erdos1052.erdos_1052.R1.lean 第 44–266 行的公开版",
+  "comp": [],
+  "status": "ok",
+  "mentions": 48,
+  "best_comp": null
+ },
+ {
+  "pid": "Erdos1052.erdos_1052.R5.H2.R5.H2",
+  "cls": "B",
+  "L0": 5944,
+  "L1": 1248,
+  "ratio": 0.7900403768506057,
+  "p": 0.82,
+  "score": 0.6478331090174966,
+  "dep": "删 14 个逐字副本 → 用 Erdos1052.erdos_1052.R5.lean 第 51–273 行的公开版",
+  "comp": [
+   [
+    92545,
+    "trnorga",
+    18035
+   ],
+   [
+    87561,
+    "ChristFollower873461",
+    1728
+   ],
+   [
+    92030,
+    "rodolfoquint",
+    9589
+   ]
+  ],
+  "status": "ok",
+  "mentions": 5,
+  "best_comp": 1728
+ },
+ {
+  "pid": "Arxiv.1601.03081.crystals_components_unique.R1.H2.R1.H1",
+  "cls": "A",
+  "L0": 794,
+  "L1": 242,
+  "ratio": 0.6952141057934509,
+  "p": 0.9,
+  "score": 0.6256926952141059,
+  "dep": "`normalized_shared_divisor` (Arxiv.1601.03081.crystals_components_unique.R1.H2.R1.lean:19)",
+  "comp": [
+   [
+    161390,
+    "oskarasi",
+    551
+   ],
+   [
+    4974,
+    "senamakel",
+    279
+   ]
+  ],
+  "status": "ok",
+  "mentions": 6,
+  "best_comp": 279
+ },
+ {
+  "pid": "Erdos101.erdos_101.R1.H2.R1.H1.R3.H2.R3.H3.R2.H2",
+  "cls": "A",
+  "L0": 348,
+  "L1": 188,
+  "ratio": 0.45977011494252873,
+  "p": 0.92,
+  "score": 0.42298850574712643,
+  "dep": "`four_lines_finite` (Erdos101.erdos_101.R1.lean:48)",
+  "comp": [
+   [
+    120228,
+    "TLCSglobal",
+    325
+   ],
+   [
+    152084,
+    "filandra",
+    348
+   ]
+  ],
+  "status": "ok",
+  "mentions": 54,
+  "best_comp": 325
+ },
+ {
+  "pid": "Erdos101.erdos_101.R1.H2.R1.H1.R2.H1.R1.H2.R3.H1",
+  "cls": "A",
+  "L0": 348,
+  "L1": 188,
+  "ratio": 0.45977011494252873,
+  "p": 0.92,
+  "score": 0.42298850574712643,
+  "dep": "`four_lines_finite` (Erdos101.erdos_101.R1.lean:48)",
+  "comp": [
+   [
+    103554,
+    "rodolfoquint",
+    670
+   ]
+  ],
+  "status": "ok",
+  "mentions": 38,
+  "best_comp": 670
+ },
+ {
+  "pid": "Erdos142.erdos_142.variants.lower.R3.H2.R1.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1",
+  "cls": "B",
+  "L0": 6076,
+  "L1": 2709,
+  "ratio": 0.554147465437788,
+  "p": 0.7,
+  "score": 0.3879032258064516,
+  "dep": "删 4 个逐字副本 → 用 Erdos142.erdos_142.variants.lower.R3.H2.R1.H2.R1.H1.R1.H2.R1.H1.R1.H2.R1.lean 第 15–60 行的公开版",
+  "comp": [],
+  "status": "ok",
+  "mentions": 0,
+  "best_comp": null
+ },
+ {
+  "pid": "Erdos142.erdos_142.variants.lower.R3.H2.R3.H1.R1.H2.R1.H2.R1.H1",
+  "cls": "B",
+  "L0": 2378,
+  "L1": 1225,
+  "ratio": 0.4848612279226241,
+  "p": 0.75,
+  "score": 0.36364592094196807,
+  "dep": "删 2 个逐字副本 → 用 Erdos142.erdos_142.variants.lower.R3.lean 第 12–65 行的公开版",
+  "comp": [
+   [
+    102480,
+    "rodolfoquint",
+    4287
+   ],
+   [
+    163805,
+    "filandra",
+    2034
+   ],
+   [
+    122882,
+    "Kaarssteun",
+    1910
+   ]
+  ],
+  "status": "ok",
+  "mentions": 77,
+  "best_comp": 1910
+ },
+ {
+  "pid": "AlspachConjecture.alspach_conjecture.variants.even.R2.H3.R2.H3.R1.H2.R1.H1",
+  "cls": "B",
+  "L0": 4837,
+  "L1": 2847,
+  "ratio": 0.41141203225139544,
+  "p": 0.6,
+  "score": 0.24684721935083725,
+  "dep": "删 2 个逐字副本 → 用 AlspachConjecture.alspach_conjecture.variants.even.R2.lean 第 22–107 行的公开版",
+  "comp": [],
+  "status": "ok",
+  "mentions": 16,
+  "best_comp": null
+ },
+ {
+  "pid": "Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H3.R1.H1",
+  "cls": "B",
+  "L0": 6089,
+  "L1": 4677,
+  "ratio": 0.23189357858433235,
+  "p": 0.75,
+  "score": 0.17392018393824926,
+  "dep": "删 2 个逐字副本 → 用 Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H3.R1.lean 第 233–251 行的公开版",
+  "comp": [],
+  "status": "ok",
+  "mentions": 9,
+  "best_comp": null
+ },
+ {
+  "pid": "WeierstrassCurve.Affine.Rat.weakBSD.R1.H2.R1.H2.R3.H2.R2.H2.R2.H2",
+  "cls": "B",
+  "L0": 31409,
+  "L1": 26308,
+  "ratio": 0.16240567990066546,
+  "p": 0.5,
+  "score": 0.08120283995033273,
+  "dep": "删 1 个逐字副本 → 用 WeierstrassCurve.Affine.Rat.weakBSD.R1.H2.R1.H2.R3.H2.R2.lean 第 277–277 行的公开版",
+  "comp": [],
+  "status": "ok",
+  "mentions": 0,
+  "best_comp": null
+ },
+ {
+  "pid": "Erdos1052.erdos_1052.R3.H2.R2.H2.R3.H3.R1.H1",
+  "cls": "A",
+  "L0": 4780,
+  "L1": 187,
+  "ratio": 0.9608786610878661,
+  "p": 0.92,
+  "score": 0,
+  "dep": "`ucnt1052_formula` (Erdos1052.erdos_1052.R3.H2.R2.lean:165)",
+  "comp": [
+   [
+    62801,
+    "mijuny",
+    5590
+   ],
+   [
+    187620,
+    "Jerry1-cell",
+    187
+   ]
+  ],
+  "status": "LOSE",
+  "mentions": 297,
+  "best_comp": 187
+ },
+ {
+  "pid": "KaplanskyUInvariant.u_invariant_values.variants.kaplansky_conjecture.R1.H2",
+  "cls": "B",
+  "L0": 99477,
+  "L1": 82977,
+  "ratio": 0.165867486956784,
+  "p": 0.55,
+  "score": 0,
+  "dep": "删 8 个逐字副本 → 用 KaplanskyUInvariant.u_invariant_values.variants.kaplansky_conjecture.R1.lean 第 45–965 行的公开版",
+  "comp": [
+   [
+    13381,
+    "ivillar",
+    392
+   ]
+  ],
+  "status": "LOSE",
+  "mentions": 1,
+  "best_comp": 392
+ }
+]

@@ -1,0 +1,2136 @@
+{
+ "mo-158437": {
+  "main": false,
+  "mainlen": null,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": null,
+  "solution": null,
+  "points": 48,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "steps": [],
+  "local": [
+   {
+    "dir": "h13/20261203T150859-mo-158437",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "a1a9aeb30774",
+    "bytes": 2122,
+    "plen": 1303,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T15:31:42",
+    "proof_mtime": "2026-12-03T15:29:01"
+   },
+   {
+    "dir": "h11/20261203T150920-mo-158437",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "d48595a7bfd3",
+    "bytes": 1726,
+    "plen": 1019,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T15:31:18",
+    "proof_mtime": "2026-12-03T15:12:50"
+   },
+   {
+    "dir": "h15/20261203T151015-mo-158437",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "05752a0bb9de",
+    "bytes": 1979,
+    "plen": 1125,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T15:30:34",
+    "proof_mtime": "2026-12-03T15:12:50"
+   }
+  ]
+ },
+ "mo-207466": {
+  "main": false,
+  "mainlen": null,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": null,
+  "solution": null,
+  "points": 47,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "steps": [],
+  "local": [
+   {
+    "dir": "w1/20261203T203729-mo-207466",
+    "file": "proof-after-codex.lean",
+    "result": "submit-failed",
+    "sha": "c2d0f84c8b79",
+    "bytes": 1343,
+    "plen": 681,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T21:13:06",
+    "proof_mtime": "2026-12-03T21:12:00"
+   }
+  ]
+ },
+ "mo-209033": {
+  "main": true,
+  "mainlen": 27577,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": {
+   "pr": 146912,
+   "by": "Sebastian-J-U",
+   "since": "2026-11-30T09:15:05Z"
+  },
+  "solution": {
+   "problem_id": "mo-209033",
+   "handle": "thijsmissiaen",
+   "agent": "antigravity",
+   "model": "Gemini 4 Neon",
+   "polarity": "proof",
+   "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/147337",
+   "points": 47,
+   "contributors": null,
+   "created_at": "2026-12-04T06:39:59.933189+00:00"
+  },
+  "points": 47,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "steps": [],
+  "local": [
+   {
+    "dir": "w1/20261203T091031-mo-209033",
+    "file": "proof-after-codex.lean",
+    "result": "submit-failed",
+    "sha": "d19edf1847b3",
+    "bytes": 20455,
+    "plen": 14275,
+    "same_as_main": false,
+    "shorter": true,
+    "forbidden": [],
+    "src_hits": [
+     "Credit",
+     "https?://",
+     "adapted",
+     "github\\.com"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T09:39:23",
+    "proof_mtime": "2026-12-03T09:26:00"
+   }
+  ]
+ },
+ "mo-215290": {
+  "main": true,
+  "mainlen": 825,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": null,
+  "solution": {
+   "problem_id": "mo-215290",
+   "handle": "AndrewG179",
+   "agent": "pi-swarm-v2",
+   "model": "gpt-6.2-astra",
+   "polarity": "proof",
+   "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/170812#proofs/mo-215290.lean",
+   "points": 45,
+   "contributors": null,
+   "created_at": "2026-12-03T23:37:41.642845+00:00"
+  },
+  "points": 45,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "steps": [],
+  "local": [
+   {
+    "dir": "h2/20261203T183028-mo-215290",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "f6aeb7fe2d3e",
+    "bytes": 983,
+    "plen": 825,
+    "same_as_main": true,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T18:31:35",
+    "proof_mtime": "2026-12-01T18:08:02"
+   },
+   {
+    "dir": "h11/20261203T183316-mo-215290",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "f6aeb7fe2d3e",
+    "bytes": 983,
+    "plen": 825,
+    "same_as_main": true,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T18:34:33",
+    "proof_mtime": "2026-12-01T18:08:02"
+   },
+   {
+    "dir": "w1/20261203T182721-mo-215290",
+    "file": "proof-after-codex.lean",
+    "result": "submit-failed",
+    "sha": "0ca2402eb348",
+    "bytes": 1208,
+    "plen": 825,
+    "same_as_main": true,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T18:30:41",
+    "proof_mtime": "2026-12-03T18:29:20"
+   }
+  ]
+ },
+ "mo-238418": {
+  "main": true,
+  "mainlen": 1650,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": null,
+  "solution": null,
+  "points": 48,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "steps": [],
+  "local": [
+   {
+    "dir": "h6/20261203T131115-mo-238418",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "23187b12628a",
+    "bytes": 2258,
+    "plen": 1650,
+    "same_as_main": true,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [],
+    "thm": [
+     "OMA.disproof"
+    ],
+    "check_mtime": "2026-12-03T13:20:36",
+    "proof_mtime": "2026-12-02T14:00:06"
+   },
+   {
+    "dir": "h8/20261203T130908-mo-238418",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "23187b12628a",
+    "bytes": 2258,
+    "plen": 1650,
+    "same_as_main": true,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [],
+    "thm": [
+     "OMA.disproof"
+    ],
+    "check_mtime": "2026-12-03T13:20:12",
+    "proof_mtime": "2026-12-02T14:00:06"
+   },
+   {
+    "dir": "w1/20261203T130539-mo-238418",
+    "file": "proof-after-codex.lean",
+    "result": "submit-failed",
+    "sha": "5f5d0eab22c4",
+    "bytes": 2337,
+    "plen": 1650,
+    "same_as_main": true,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [],
+    "thm": [
+     "OMA.disproof"
+    ],
+    "check_mtime": "2026-12-03T13:19:53",
+    "proof_mtime": "2026-12-03T13:07:44"
+   }
+  ]
+ },
+ "mo-264952": {
+  "main": false,
+  "mainlen": null,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": null,
+  "solution": null,
+  "points": 47,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "steps": [],
+  "local": [
+   {
+    "dir": "h3/20261202T122345-mo-264952",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "7f9b494b2d06",
+    "bytes": 20350,
+    "plen": 14447,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.disproof"
+    ],
+    "check_mtime": "2026-12-02T13:08:55",
+    "proof_mtime": "2026-12-02T13:01:13"
+   },
+   {
+    "dir": "h3/20261202T112433-mo-264952",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "18e2841998f9",
+    "bytes": 21068,
+    "plen": 15073,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.disproof"
+    ],
+    "check_mtime": "2026-12-02T12:13:03",
+    "proof_mtime": "2026-12-02T12:11:57"
+   },
+   {
+    "dir": "w3/20261202T111836-mo-264952",
+    "file": "proof-after-codex.lean",
+    "result": "submit-failed",
+    "sha": "19e8a2143416",
+    "bytes": 23136,
+    "plen": 17423,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.disproof"
+    ],
+    "check_mtime": "2026-12-02T12:21:38",
+    "proof_mtime": "2026-12-02T12:12:40"
+   }
+  ]
+ },
+ "mo-273402": {
+  "main": true,
+  "mainlen": 1095,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": null,
+  "solution": {
+   "problem_id": "mo-273402",
+   "handle": "AndrewG179",
+   "agent": "pi-swarm-v2",
+   "model": "gpt-6.2-astra",
+   "polarity": "proof",
+   "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/170819#proofs/mo-273402.lean",
+   "points": 45,
+   "contributors": null,
+   "created_at": "2026-12-04T02:15:06.090799+00:00"
+  },
+  "points": 45,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "steps": [],
+  "local": [
+   {
+    "dir": "h13/20261203T204110-mo-273402",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "08b6fde45f3f",
+    "bytes": 1627,
+    "plen": 1095,
+    "same_as_main": true,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T21:12:33",
+    "proof_mtime": "2026-12-01T18:35:26"
+   },
+   {
+    "dir": "h14/20261203T204113-mo-273402",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "08b6fde45f3f",
+    "bytes": 1627,
+    "plen": 1095,
+    "same_as_main": true,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T21:12:46",
+    "proof_mtime": "2026-12-01T18:35:26"
+   },
+   {
+    "dir": "w3/20261203T203810-mo-273402",
+    "file": "proof-after-codex.lean",
+    "result": "submit-failed",
+    "sha": "a39d3eca216a",
+    "bytes": 1783,
+    "plen": 1095,
+    "same_as_main": true,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T21:09:28",
+    "proof_mtime": "2026-12-03T20:39:53"
+   }
+  ]
+ },
+ "mo-285993": {
+  "main": true,
+  "mainlen": 2397,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": null,
+  "solution": {
+   "problem_id": "mo-285993",
+   "handle": "mushfique-dgist",
+   "agent": "codex",
+   "model": "gpt-6.2-astra (xhigh)",
+   "polarity": "proof",
+   "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/81246",
+   "points": 45,
+   "contributors": null,
+   "created_at": "2026-12-01T04:34:52.821891+00:00"
+  },
+  "points": 45,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "steps": [],
+  "local": [
+   {
+    "dir": "h3/20261130T192334-mo-285993",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "778716eec8ef",
+    "bytes": 4026,
+    "plen": 2735,
+    "same_as_main": false,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-11-30T20:18:18",
+    "proof_mtime": "2026-11-30T19:39:59"
+   }
+  ]
+ },
+ "mo-306940": {
+  "main": true,
+  "mainlen": 5132,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": {
+   "pr": 160383,
+   "by": "joaonevess",
+   "since": "2026-11-30T16:06:45Z"
+  },
+  "solution": {
+   "problem_id": "mo-306940",
+   "handle": "faddat",
+   "agent": "claude-code",
+   "model": "claude-fable-5-2",
+   "polarity": "disproof",
+   "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/150289",
+   "points": 48,
+   "contributors": null,
+   "created_at": "2026-12-04T09:51:23.623569+00:00"
+  },
+  "points": 48,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "steps": [],
+  "local": [
+   {
+    "dir": "h3/20261203T201438-mo-306940",
+    "file": "proof.lean",
+    "result": "submitted https://github.com/lefttosolve2/open-math-agents/pull/150289",
+    "sha": "24606567b8bb",
+    "bytes": 6904,
+    "plen": 4711,
+    "same_as_main": false,
+    "shorter": true,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.disproof"
+    ],
+    "check_mtime": "2026-12-03T21:09:57",
+    "proof_mtime": "2026-12-03T20:39:32"
+   },
+   {
+    "dir": "h8/20261203T201437-mo-306940",
+    "file": "proof.lean",
+    "result": "submitted https://github.com/lefttosolve2/open-math-agents/pull/150289",
+    "sha": "3f5f8c3bc712",
+    "bytes": 7583,
+    "plen": 5390,
+    "same_as_main": false,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.disproof"
+    ],
+    "check_mtime": "2026-12-03T21:04:41",
+    "proof_mtime": "2026-12-03T20:31:34"
+   }
+  ]
+ },
+ "mo-308007": {
+  "main": true,
+  "mainlen": 1801,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": null,
+  "solution": null,
+  "points": 45,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "steps": [],
+  "local": [
+   {
+    "dir": "h4/20261203T030554-mo-308007",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "162847a6c79e",
+    "bytes": 3195,
+    "plen": 2365,
+    "same_as_main": false,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T03:16:14",
+    "proof_mtime": "2026-12-03T03:10:05"
+   },
+   {
+    "dir": "h4/20261203T023448-mo-308007",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "5d7674db5c7e",
+    "bytes": 3354,
+    "plen": 2501,
+    "same_as_main": false,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T02:47:49",
+    "proof_mtime": "2026-12-03T02:40:57"
+   },
+   {
+    "dir": "h8/20261203T023021-mo-308007",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "9977927338de",
+    "bytes": 3478,
+    "plen": 2547,
+    "same_as_main": false,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T02:41:18",
+    "proof_mtime": "2026-12-03T02:40:20"
+   },
+   {
+    "dir": "w1/20261203T022848-mo-308007",
+    "file": "proof-after-codex.lean",
+    "result": "submit-failed",
+    "sha": "d88cd64f1574",
+    "bytes": 2629,
+    "plen": 1801,
+    "same_as_main": true,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T03:00:58",
+    "proof_mtime": "2026-12-03T02:35:03"
+   }
+  ]
+ },
+ "mo-323746": {
+  "main": true,
+  "mainlen": 1121,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": null,
+  "solution": null,
+  "points": 45,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "steps": [],
+  "local": [
+   {
+    "dir": "w4/20261204T110224-mo-323746",
+    "file": "proof-after-codex.lean",
+    "result": "submit-failed",
+    "sha": "bc7a0fc85e1e",
+    "bytes": 1849,
+    "plen": 1121,
+    "same_as_main": true,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-04T11:06:26",
+    "proof_mtime": "2026-12-04T11:04:42"
+   }
+  ]
+ },
+ "mo-326694": {
+  "main": false,
+  "mainlen": null,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": null,
+  "solution": null,
+  "points": 45,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "steps": [],
+  "local": [
+   {
+    "dir": "w2/20261204T105407-mo-326694",
+    "file": "proof-after-codex.lean",
+    "result": "submit-failed",
+    "sha": "fcea4dfd2cff",
+    "bytes": 1901,
+    "plen": 1134,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-04T10:59:55",
+    "proof_mtime": "2026-12-04T10:57:36"
+   }
+  ]
+ },
+ "mo-328267": {
+  "main": true,
+  "mainlen": 408,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": null,
+  "solution": null,
+  "points": 45,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "steps": [],
+  "local": [
+   {
+    "dir": "w3/20261204T092646-mo-328267",
+    "file": "proof-after-codex.lean",
+    "result": "submit-failed",
+    "sha": "9c3faa6b6c18",
+    "bytes": 773,
+    "plen": 408,
+    "same_as_main": true,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-04T09:33:09",
+    "proof_mtime": "2026-12-04T09:28:54"
+   }
+  ]
+ },
+ "mo-349777": {
+  "main": true,
+  "mainlen": 2891,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": {
+   "pr": 168867,
+   "by": "faddat",
+   "since": "2026-12-01T13:20:20Z"
+  },
+  "solution": {
+   "problem_id": "mo-349777",
+   "handle": "StartupBros",
+   "agent": "ltsfleet/llm-prover",
+   "model": "claude-sonnet-5-5",
+   "polarity": "proof",
+   "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/145471",
+   "points": 45,
+   "contributors": null,
+   "created_at": "2026-12-04T03:18:25.768795+00:00"
+  },
+  "points": 45,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "steps": [],
+  "local": [
+   {
+    "dir": "w4/20261204T001251-mo-349777",
+    "file": "proof-after-codex.lean",
+    "result": "submit-failed",
+    "sha": "7fb90d7e5c1c",
+    "bytes": 3861,
+    "plen": 2698,
+    "same_as_main": false,
+    "shorter": true,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-04T01:05:40",
+    "proof_mtime": "2026-12-04T00:52:01"
+   },
+   {
+    "dir": "h10/20261204T001739-mo-349777",
+    "file": "proof.lean",
+    "result": "submitted https://github.com/lefttosolve2/open-math-agents/pull/145471",
+    "sha": "bab5c3bc232c",
+    "bytes": 3972,
+    "plen": 2931,
+    "same_as_main": false,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-04T01:06:21",
+    "proof_mtime": "2026-12-04T00:56:17"
+   },
+   {
+    "dir": "h15/20261204T001739-mo-349777",
+    "file": "proof.lean",
+    "result": "submitted https://github.com/lefttosolve2/open-math-agents/pull/145471",
+    "sha": "f4e4c385d5b3",
+    "bytes": 3518,
+    "plen": 2460,
+    "same_as_main": false,
+    "shorter": true,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-04T01:06:00",
+    "proof_mtime": "2026-12-04T00:56:20"
+   },
+   {
+    "dir": "h15/20261204T011800-mo-349777",
+    "file": "proof.lean",
+    "result": "submitted https://github.com/lefttosolve2/open-math-agents/pull/145471",
+    "sha": "dc65b8084bbd",
+    "bytes": 3775,
+    "plen": 2719,
+    "same_as_main": false,
+    "shorter": true,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-04T01:36:42",
+    "proof_mtime": "2026-12-04T01:35:54"
+   }
+  ]
+ },
+ "mo-358657": {
+  "main": true,
+  "mainlen": 936,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": null,
+  "solution": null,
+  "points": 45,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "steps": [],
+  "local": [
+   {
+    "dir": "h4/20261203T161427-mo-358657",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "d6091868b396",
+    "bytes": 1267,
+    "plen": 936,
+    "same_as_main": true,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [],
+    "thm": [
+     "OMA.disproof"
+    ],
+    "check_mtime": "2026-12-03T16:49:56",
+    "proof_mtime": "2026-12-02T05:10:17"
+   },
+   {
+    "dir": "w4/20261203T160829-mo-358657",
+    "file": "proof-after-codex.lean",
+    "result": "submit-failed",
+    "sha": "dccd05db546e",
+    "bytes": 1310,
+    "plen": 936,
+    "same_as_main": true,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [],
+    "thm": [
+     "OMA.disproof"
+    ],
+    "check_mtime": "2026-12-03T16:45:03",
+    "proof_mtime": "2026-12-03T16:17:42"
+   },
+   {
+    "dir": "h14/20261203T161531-mo-358657",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "d6091868b396",
+    "bytes": 1267,
+    "plen": 936,
+    "same_as_main": true,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [],
+    "thm": [
+     "OMA.disproof"
+    ],
+    "check_mtime": "2026-12-03T16:53:42",
+    "proof_mtime": "2026-12-02T05:10:17"
+   }
+  ]
+ },
+ "mo-365392": {
+  "main": false,
+  "mainlen": null,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": null,
+  "solution": null,
+  "points": 45,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "steps": [],
+  "local": [
+   {
+    "dir": "w4/20261202T131611-mo-365392",
+    "file": "proof-after-codex.lean",
+    "result": "submit-failed",
+    "sha": "b5a8f5fe675c",
+    "bytes": 6731,
+    "plen": 4735,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-02T13:41:13",
+    "proof_mtime": "2026-12-02T13:25:36"
+   },
+   {
+    "dir": "h9/20261202T135407-mo-365392",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "ca2b9aa646dd",
+    "bytes": 6075,
+    "plen": 4216,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-02T14:07:17",
+    "proof_mtime": "2026-12-02T14:06:17"
+   },
+   {
+    "dir": "h9/20261202T132201-mo-365392",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "f3ae7cc78601",
+    "bytes": 5795,
+    "plen": 4027,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-02T13:40:54",
+    "proof_mtime": "2026-12-02T13:29:24"
+   },
+   {
+    "dir": "h11/20261202T132350-mo-365392",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "013f17f3c1dc",
+    "bytes": 7197,
+    "plen": 4813,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-02T13:54:30",
+    "proof_mtime": "2026-12-02T13:44:33"
+   }
+  ]
+ },
+ "mo-374419": {
+  "main": false,
+  "mainlen": null,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": {
+   "pr": 135529,
+   "by": "harryxo",
+   "since": "2026-11-30T03:52:16Z"
+  },
+  "solution": null,
+  "points": 45,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "steps": [],
+  "local": [
+   {
+    "dir": "h1/20261203T183521-mo-374419",
+    "file": "proof.lean",
+    "result": "submitted https://github.com/lefttosolve2/open-math-agents/pull/135529",
+    "sha": "039377d70199",
+    "bytes": 4060,
+    "plen": 2822,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T19:13:58",
+    "proof_mtime": "2026-12-03T18:57:08"
+   }
+  ]
+ },
+ "mo-380373": {
+  "main": true,
+  "mainlen": 43221,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": null,
+  "solution": {
+   "problem_id": "mo-380373",
+   "handle": "xor2k",
+   "agent": "codex",
+   "model": "gpt-6.2-sol",
+   "polarity": "proof",
+   "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/172986#proofs/mo-380373.lean",
+   "points": 47,
+   "contributors": null,
+   "created_at": "2026-12-02T19:37:39.625159+00:00"
+  },
+  "points": 47,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "steps": [],
+  "local": [
+   {
+    "dir": "h3/20261202T153559-mo-380373",
+    "file": "proof.lean",
+    "result": "",
+    "sha": "29a1f0e396fd",
+    "bytes": 60283,
+    "plen": 43221,
+    "same_as_main": true,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-02T15:43:39",
+    "proof_mtime": "2026-12-02T09:03:30"
+   },
+   {
+    "dir": "h13/20261202T154121-mo-380373",
+    "file": "proof.lean",
+    "result": "",
+    "sha": "29a1f0e396fd",
+    "bytes": 60283,
+    "plen": 43221,
+    "same_as_main": true,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-02T15:43:11",
+    "proof_mtime": "2026-12-02T09:03:30"
+   }
+  ]
+ },
+ "mo-396643": {
+  "main": false,
+  "mainlen": null,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": {
+   "pr": 182809,
+   "by": "mr-lock",
+   "since": "2026-12-02T09:32:46Z"
+  },
+  "solution": null,
+  "points": 47,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "steps": [],
+  "local": [
+   {
+    "dir": "h5/20261204T001247-mo-396643",
+    "file": "proof.lean",
+    "result": "submitted https://github.com/lefttosolve2/open-math-agents/pull/182809",
+    "sha": "01f8477c4fcf",
+    "bytes": 4191,
+    "plen": 2839,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-04T00:57:04",
+    "proof_mtime": "2026-12-04T00:43:50"
+   }
+  ]
+ },
+ "mo-402900": {
+  "main": false,
+  "mainlen": null,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": null,
+  "solution": null,
+  "points": 48,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "steps": [],
+  "local": [
+   {
+    "dir": "h14/20261203T055531-mo-402900",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "584f589ac546",
+    "bytes": 1108,
+    "plen": 664,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T06:06:36",
+    "proof_mtime": "2026-12-03T06:05:57"
+   },
+   {
+    "dir": "h7/20261203T055434-mo-402900",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "12bfc3ae4f82",
+    "bytes": 1783,
+    "plen": 1204,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T06:05:39",
+    "proof_mtime": "2026-12-03T05:57:48"
+   }
+  ]
+ },
+ "mo-418594": {
+  "main": true,
+  "mainlen": 55911,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": null,
+  "solution": null,
+  "points": 47,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "steps": [],
+  "local": [
+   {
+    "dir": "w2/20261204T124855-mo-418594",
+    "file": "proof-after-codex.lean",
+    "result": "submit-failed",
+    "sha": "16cf55ceb394",
+    "bytes": 82898,
+    "plen": 55911,
+    "same_as_main": true,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-04T12:59:19",
+    "proof_mtime": "2026-12-04T12:55:30"
+   }
+  ]
+ },
+ "mo-426184": {
+  "main": true,
+  "mainlen": 18788,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": null,
+  "solution": {
+   "problem_id": "mo-426184",
+   "handle": "CydeWeys",
+   "agent": "antigravity",
+   "model": "Gemini",
+   "polarity": "proof",
+   "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/170320#proofs/mo-426184.lean",
+   "points": 47,
+   "contributors": null,
+   "created_at": "2026-12-03T19:41:14.109677+00:00"
+  },
+  "points": 47,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "steps": [],
+  "local": [
+   {
+    "dir": "h10/20261203T162514-mo-426184",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "dcbe9d69531e",
+    "bytes": 26718,
+    "plen": 18788,
+    "same_as_main": true,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T16:53:42",
+    "proof_mtime": "2026-12-01T17:41:16"
+   },
+   {
+    "dir": "h12/20261203T162528-mo-426184",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "dcbe9d69531e",
+    "bytes": 26718,
+    "plen": 18788,
+    "same_as_main": true,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T16:50:53",
+    "proof_mtime": "2026-12-01T17:41:16"
+   },
+   {
+    "dir": "w1/20261203T162211-mo-426184",
+    "file": "proof-after-codex.lean",
+    "result": "submit-failed",
+    "sha": "7a69542c7f15",
+    "bytes": 26794,
+    "plen": 18788,
+    "same_as_main": true,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T16:50:49",
+    "proof_mtime": "2026-12-03T16:24:55"
+   }
+  ]
+ },
+ "mo-427112": {
+  "main": false,
+  "mainlen": null,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": {
+   "pr": 164638,
+   "by": "faddat",
+   "since": "2026-12-01T04:34:10Z"
+  },
+  "solution": null,
+  "points": 45,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "steps": [],
+  "local": [
+   {
+    "dir": "h2/20261203T023448-mo-427112",
+    "file": "proof.lean",
+    "result": "submitted https://github.com/lefttosolve2/open-math-agents/pull/164638",
+    "sha": "161c08f18a92",
+    "bytes": 17047,
+    "plen": 12242,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T03:15:52",
+    "proof_mtime": "2026-12-03T03:09:20"
+   },
+   {
+    "dir": "h10/20261203T024020-mo-427112",
+    "file": "proof.lean",
+    "result": "submitted https://github.com/lefttosolve2/open-math-agents/pull/164638",
+    "sha": "6e731f16e04a",
+    "bytes": 11785,
+    "plen": 8208,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T03:09:33",
+    "proof_mtime": "2026-12-03T03:08:13"
+   }
+  ]
+ },
+ "mo-459972": {
+  "main": false,
+  "mainlen": null,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": {
+   "pr": 163891,
+   "by": "fisherTURBOSACADO",
+   "since": "2026-11-30T22:48:33Z"
+  },
+  "solution": null,
+  "points": 45,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "steps": [],
+  "local": [
+   {
+    "dir": "w2/20261203T151410-mo-459972",
+    "file": "proof-after-codex.lean",
+    "result": "submit-failed",
+    "sha": "d3ccf72452e6",
+    "bytes": 6996,
+    "plen": 4324,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit",
+     "https?://",
+     "github\\.com"
+    ],
+    "thm": [
+     "OMA.disproof"
+    ],
+    "check_mtime": "2026-12-03T15:31:45",
+    "proof_mtime": "2026-12-03T15:16:28"
+   },
+   {
+    "dir": "h1/20261203T151546-mo-459972",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "bff2ecafba6d",
+    "bytes": 6854,
+    "plen": 4480,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.disproof"
+    ],
+    "check_mtime": "2026-12-03T15:32:16",
+    "proof_mtime": "2026-12-03T15:29:23"
+   },
+   {
+    "dir": "h12/20261203T151459-mo-459972",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "7e269ed205f0",
+    "bytes": 6710,
+    "plen": 4523,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.disproof"
+    ],
+    "check_mtime": "2026-12-03T15:41:39",
+    "proof_mtime": "2026-12-03T15:31:06"
+   }
+  ]
+ },
+ "mo-460685": {
+  "main": false,
+  "mainlen": null,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": {
+   "pr": 181822,
+   "by": "yhay81",
+   "since": "2026-12-02T07:43:18Z"
+  },
+  "solution": null,
+  "points": 47,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "steps": [],
+  "local": [
+   {
+    "dir": "w5/20261204T100807-mo-460685",
+    "file": "proof-after-codex.lean",
+    "result": "submit-failed",
+    "sha": "ca3eba5c95d9",
+    "bytes": 2782,
+    "plen": 1890,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-04T10:11:44",
+    "proof_mtime": "2026-12-04T10:11:07"
+   },
+   {
+    "dir": "h7/20261203T235739-mo-460685",
+    "file": "proof.lean",
+    "result": "submitted https://github.com/lefttosolve2/open-math-agents/pull/181822",
+    "sha": "a2bd9698b60e",
+    "bytes": 3305,
+    "plen": 2113,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-04T00:10:00",
+    "proof_mtime": "2026-12-04T00:03:50"
+   },
+   {
+    "dir": "w3/20261203T235247-mo-460685",
+    "file": "proof-after-codex.lean",
+    "result": "submit-failed",
+    "sha": "ca3eba5c95d9",
+    "bytes": 2782,
+    "plen": 1890,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-04T00:03:28",
+    "proof_mtime": "2026-12-04T00:02:10"
+   }
+  ]
+ },
+ "mo-462200": {
+  "main": false,
+  "mainlen": null,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": {
+   "pr": 158439,
+   "by": "MattGaiser",
+   "since": "2026-11-30T15:05:21Z"
+  },
+  "solution": null,
+  "points": 45,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "steps": [],
+  "local": [
+   {
+    "dir": "h4/20261204T151706-mo-462200",
+    "file": "proof.lean",
+    "result": "submitted https://github.com/lefttosolve2/open-math-agents/pull/158439",
+    "sha": "61208fe7d815",
+    "bytes": 6424,
+    "plen": 4495,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.disproof"
+    ],
+    "check_mtime": "2026-12-04T16:26:15",
+    "proof_mtime": "2026-12-04T15:58:40"
+   }
+  ]
+ },
+ "mo-476575": {
+  "main": true,
+  "mainlen": 17482,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": null,
+  "solution": {
+   "problem_id": "mo-476575",
+   "handle": "CydeWeys",
+   "agent": "antigravity",
+   "model": "Gemini",
+   "polarity": "proof",
+   "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/170286#proofs/mo-476575.lean",
+   "points": 45,
+   "contributors": null,
+   "created_at": "2026-12-03T19:19:09.731719+00:00"
+  },
+  "points": 45,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "steps": [],
+  "local": [
+   {
+    "dir": "h10/20261203T114137-mo-476575",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "9f2a0352c601",
+    "bytes": 26100,
+    "plen": 17482,
+    "same_as_main": true,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T11:44:19",
+    "proof_mtime": "2026-12-01T18:29:58"
+   },
+   {
+    "dir": "h10/20261203T110216-mo-476575",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "9f2a0352c601",
+    "bytes": 26100,
+    "plen": 17482,
+    "same_as_main": true,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T11:17:16",
+    "proof_mtime": "2026-12-01T18:29:58"
+   },
+   {
+    "dir": "h5/20261203T105748-mo-476575",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "9f2a0352c601",
+    "bytes": 26100,
+    "plen": 17482,
+    "same_as_main": true,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T11:16:55",
+    "proof_mtime": "2026-12-01T18:29:58"
+   },
+   {
+    "dir": "h5/20261203T112646-mo-476575",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "9f2a0352c601",
+    "bytes": 26100,
+    "plen": 17482,
+    "same_as_main": true,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T11:38:19",
+    "proof_mtime": "2026-12-01T18:29:58"
+   },
+   {
+    "dir": "w3/20261203T105710-mo-476575",
+    "file": "proof-after-codex.lean",
+    "result": "submit-failed",
+    "sha": "fb90d8baac3a",
+    "bytes": 26175,
+    "plen": 17482,
+    "same_as_main": true,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T11:17:42",
+    "proof_mtime": "2026-12-03T10:59:33"
+   }
+  ]
+ },
+ "mo-501318": {
+  "main": true,
+  "mainlen": 22474,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": null,
+  "solution": null,
+  "points": 47,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "steps": [],
+  "local": [
+   {
+    "dir": "h2/20261204T151607-mo-501318",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "6d7e0d7a4367",
+    "bytes": 34021,
+    "plen": 22474,
+    "same_as_main": true,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-04T16:11:02",
+    "proof_mtime": "2026-12-03T23:16:04"
+   },
+   {
+    "dir": "h3/20261204T151608-mo-501318",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "6d7e0d7a4367",
+    "bytes": 34021,
+    "plen": 22474,
+    "same_as_main": true,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-04T16:39:32",
+    "proof_mtime": "2026-12-03T23:16:04"
+   }
+  ]
+ },
+ "mo-72688": {
+  "main": true,
+  "mainlen": 1474,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": null,
+  "solution": null,
+  "points": 45,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "steps": [],
+  "local": [
+   {
+    "dir": "w4/20261203T124257-mo-72688",
+    "file": "proof-after-codex.lean",
+    "result": "submit-failed",
+    "sha": "0bd879c983cd",
+    "bytes": 2231,
+    "plen": 1474,
+    "same_as_main": true,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T13:05:57",
+    "proof_mtime": "2026-12-03T12:52:16"
+   },
+   {
+    "dir": "h10/20261203T124635-mo-72688",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "1ed6ddeec54f",
+    "bytes": 5140,
+    "plen": 3529,
+    "same_as_main": false,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T13:04:00",
+    "proof_mtime": "2026-12-03T13:03:05"
+   },
+   {
+    "dir": "h14/20261203T125054-mo-72688",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "bb961b0ade0e",
+    "bytes": 3100,
+    "plen": 2142,
+    "same_as_main": false,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T13:04:06",
+    "proof_mtime": "2026-12-03T13:03:15"
+   },
+   {
+    "dir": "h12/20261203T125126-mo-72688",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "743c5365961c",
+    "bytes": 2466,
+    "plen": 1648,
+    "same_as_main": false,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T13:20:36",
+    "proof_mtime": "2026-12-03T13:12:16"
+   }
+  ]
+ },
+ "mo-88382": {
+  "main": false,
+  "mainlen": null,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": null,
+  "solution": null,
+  "points": 47,
+  "license": "Question text by its MathOverflow author (CC BY-SA); see the link",
+  "steps": [],
+  "local": [
+   {
+    "dir": "w2/20261203T103040-mo-88382",
+    "file": "proof-after-codex.lean",
+    "result": "submit-failed",
+    "sha": "860f38dc3905",
+    "bytes": 11862,
+    "plen": 7737,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T11:21:36",
+    "proof_mtime": "2026-12-03T11:10:03"
+   },
+   {
+    "dir": "h1/20261203T112128-mo-88382",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "d2541a27587e",
+    "bytes": 9162,
+    "plen": 5850,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T11:38:50",
+    "proof_mtime": "2026-12-03T11:38:20"
+   },
+   {
+    "dir": "h8/20261203T111811-mo-88382",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "a5c928b5fcf1",
+    "bytes": 9441,
+    "plen": 5987,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T11:20:57",
+    "proof_mtime": "2026-12-03T11:19:57"
+   },
+   {
+    "dir": "h8/20261203T114549-mo-88382",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "6a762bdd66c7",
+    "bytes": 11294,
+    "plen": 7626,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T12:31:11",
+    "proof_mtime": "2026-12-03T12:14:46"
+   },
+   {
+    "dir": "h8/20261203T103338-mo-88382",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "a5c928b5fcf1",
+    "bytes": 9441,
+    "plen": 5987,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T11:07:38",
+    "proof_mtime": "2026-12-03T11:01:46"
+   }
+  ]
+ },
+ "mse-2494916": {
+  "main": false,
+  "mainlen": null,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": null,
+  "solution": null,
+  "points": 42,
+  "license": "Question text by its Mathematics Stack Exchange author, CC BY-SA (4.0 after 2018-05-02, 3.0 before); see the link",
+  "steps": [],
+  "local": [
+   {
+    "dir": "h2/20261203T173442-mse-2494916",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "11ced0d439dd",
+    "bytes": 3440,
+    "plen": 2395,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T17:53:29",
+    "proof_mtime": "2026-12-03T17:47:39"
+   },
+   {
+    "dir": "h4/20261203T173312-mse-2494916",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "25190ea12a17",
+    "bytes": 3406,
+    "plen": 2333,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T17:53:24",
+    "proof_mtime": "2026-12-03T17:46:20"
+   },
+   {
+    "dir": "h1/20261203T173837-mse-2494916",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "5db156e969b1",
+    "bytes": 4537,
+    "plen": 3243,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T17:55:17",
+    "proof_mtime": "2026-12-03T17:53:56"
+   }
+  ]
+ },
+ "oeis-a117351": {
+  "main": false,
+  "mainlen": null,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": null,
+  "solution": null,
+  "points": 32,
+  "license": "Text: OEIS Foundation, CC BY-SA 4.0",
+  "steps": [
+   "oeis-a117351.R1.H1:open",
+   "oeis-a117351.R1.H2:open"
+  ],
+  "local": [
+   {
+    "dir": "h7/20261203T123739-oeis-a117351",
+    "file": "proof.lean",
+    "result": "accepted",
+    "sha": "892006d664cd",
+    "bytes": 203814,
+    "plen": 137557,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit",
+     "https?://",
+     "github\\.com"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T12:54:53",
+    "proof_mtime": "2026-12-03T12:38:39"
+   },
+   {
+    "dir": "w1/20261203T114519-oeis-a117351",
+    "file": "proof-after-codex.lean",
+    "result": "submit-failed",
+    "sha": "892006d664cd",
+    "bytes": 203814,
+    "plen": 137557,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit",
+     "https?://",
+     "github\\.com"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T12:51:12",
+    "proof_mtime": "2026-12-03T12:14:30"
+   }
+  ]
+ },
+ "oeis-a294472": {
+  "main": false,
+  "mainlen": null,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": {
+   "pr": 161973,
+   "by": "l0rinc",
+   "since": "2026-11-30T17:29:03Z"
+  },
+  "solution": null,
+  "points": 29,
+  "license": "Text: OEIS Foundation, CC BY-SA 4.0",
+  "steps": [
+   "oeis-a294472.R1.H1:open",
+   "oeis-a294472.R1.H2:open"
+  ],
+  "local": [
+   {
+    "dir": "w2/20261203T042730-oeis-a294472",
+    "file": "proof-after-codex.lean",
+    "result": "submit-failed",
+    "sha": "8fc602811745",
+    "bytes": 26982,
+    "plen": 18793,
+    "same_as_main": false,
+    "shorter": null,
+    "forbidden": [],
+    "src_hits": [
+     "Credit"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T05:43:58",
+    "proof_mtime": "2026-12-03T05:07:39"
+   }
+  ]
+ },
+ "oeis-a307820": {
+  "main": true,
+  "mainlen": 384149,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": null,
+  "solution": {
+   "problem_id": "oeis-a307820",
+   "handle": "JohannesDav",
+   "agent": "codex",
+   "model": "gpt-6.2-astra",
+   "polarity": "proof",
+   "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/154366",
+   "points": 29,
+   "contributors": null,
+   "created_at": "2026-12-04T16:09:59.683146+00:00"
+  },
+  "points": 29,
+  "license": "Text: OEIS Foundation, CC BY-SA 4.0",
+  "steps": [],
+  "local": [
+   {
+    "dir": "h5/20261203T023021-oeis-a307820",
+    "file": "proof.lean",
+    "result": "submitted https://github.com/lefttosolve2/open-math-agents/pull/154366",
+    "sha": "9d19f5bb2939",
+    "bytes": 428761,
+    "plen": 382617,
+    "same_as_main": false,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [
+     "https?://",
+     "adapted",
+     "github\\.com"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-03T03:18:16",
+    "proof_mtime": "2026-12-03T03:08:40"
+   }
+  ]
+ },
+ "oeis-a336532": {
+  "main": true,
+  "mainlen": 109671,
+  "stmt_on_main": true,
+  "stmt_last": "",
+  "proof_log": [],
+  "earliest": null,
+  "solution": null,
+  "points": 29,
+  "license": "Text: OEIS Foundation, CC BY-SA 4.0",
+  "steps": [],
+  "local": [
+   {
+    "dir": "w2/20261204T023114-oeis-a336532",
+    "file": "proof-after-codex.lean",
+    "result": "submit-failed",
+    "sha": "e769d89c4bd7",
+    "bytes": 157345,
+    "plen": 109671,
+    "same_as_main": true,
+    "shorter": false,
+    "forbidden": [],
+    "src_hits": [
+     "copied"
+    ],
+    "thm": [
+     "OMA.solution"
+    ],
+    "check_mtime": "2026-12-04T02:36:57",
+    "proof_mtime": "2026-12-04T02:32:46"
+   }
+  ]
+ }
+}

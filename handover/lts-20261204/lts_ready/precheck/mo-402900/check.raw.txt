@@ -1,0 +1,6 @@
+== precheck id=mo-402900 start 2026-12-04 20:25:42 CET
+src=/opt/lefttosolve/runs/h14/20261203T055531-mo-402900/proof.lean
+sha256 584f589ac5466c691200486e51ef165164f994e8b8a65d3d4bfdf6f6300614e0  /workspace/handover/lts_ready/precheck/mo-402900/proof.lean
+prooflen 664
+sorry_in_code: False
+mem avail 9982MB; waiting for check.lock 20:25:42

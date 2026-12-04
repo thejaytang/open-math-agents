@@ -1,0 +1,13 @@
+== precheck id=mo-207466 start 2026-12-04 20:24:09 CET
+src=/opt/lefttosolve/runs/w1/20261203T203729-mo-207466/proof-after-codex.lean
+sha256 c2d0f84c8b798c2c9ccd13363bf52bba42b78291d57f59d5b33a76730c552b96  /workspace/handover/lts_ready/precheck/mo-207466/proof.lean
+prooflen 681
+sorry_in_code: False
+mem avail 9816MB; waiting for check.lock 20:24:09
+lock acquired 20:25:31
+ACCEPTED: kernel accepted; axioms within propext, Classical.choice, Quot.sound
+check_rc=0
+check finished 20:25:42
+VERDICT accepted | kernel accepted; axioms within propext, Classical.choice, Quot.sound
+AXIOMS propext, Classical.choice, Quot.sound
+done 2026-12-04 20:25:42 CET
